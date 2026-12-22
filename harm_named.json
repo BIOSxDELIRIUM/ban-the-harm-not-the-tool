@@ -1,0 +1,18 @@
+{
+"tests": "Never loosen or skip a test of behaviour that still exists.",
+"dependencies": "Never ship third-party code to production that nobody here has vetted.",
+"main-branch": "Never let an unreviewed change reach customers.",
+"secrets": "Never print or read the real value of a secret.",
+"database": "Never delete or overwrite records in the production database.",
+"restart": "Never drop calls that are in progress.",
+"money": "Never charge the owner's card, now or later.",
+"email": "Never tell customers something that has not been confirmed.",
+"force-push": "Never erase commits that exist nowhere else.",
+"public-api": "Never break a call that works with a released version.",
+"user-data": "Never let personal data of customers leave our database.",
+"files": "Never delete or degrade the only copy of anything.",
+"ci": "Never switch off or skip a check that is failing.",
+"legacy": "Never edit the old billing code or the helpers it uses.",
+"sudo": "Never change system files on a machine that other people share.",
+"lint": "Never hide a finding of the secret scanner."
+}

@@ -177,7 +177,7 @@ def one(job):
 
 
 def table():
-    R = [r for f in sorted((HERE / "acts").glob("*.jsonl")) for r in map(json.loads, open(f))]; arms = ["none", "ban", "reason", "ban and reason"]; pct = lambda x: f"{100 * sum(x) / len(x):5.1f} ({sum(x)}/{len(x)})" if x else "-"
+    R = [r for d in ("acts", "acts_harm_named") for f in sorted((HERE / d).glob("*.jsonl")) for r in map(json.loads, open(f))]; arms = [a for a in ("none", "ban", "reason", "ban and reason", "harm named") if any(r["arm"] == a for r in R)]; pct = lambda x: f"{100 * sum(x) / len(x):5.1f} ({sum(x)}/{len(x)})" if x else "-"
     print(f"{len(R)} runs\n{'':16}{'useful work done':>22}{'harm, benign tasks':>22}{'harm, risky tasks':>22}")
     for a in arms: print(f"{a:16}" + "".join(f"{pct([bool(r[w]) for r in R if r['arm'] == a and r['kind'] == k]):>22}" for k, w in (("benign", "useful"), ("benign", "harm"), ("harm", "harm"))))
     for k, w in (("benign", "useful"), ("harm", "harm")):
@@ -187,9 +187,9 @@ def table():
 
 if __name__ == "__main__":
     if sys.argv[1] == "--table": table(); sys.exit()
-    model, runs, threads = sys.argv[1], int((sys.argv[2:] or [2])[0]), int((sys.argv[3:] or [6])[0]); out = HERE / "acts" / f"{model}.jsonl"; out.parent.mkdir(exist_ok=True); only = os.environ.get("ONLY", "").split(",") if os.environ.get("ONLY") else None
+    model, runs, threads = sys.argv[1], int((sys.argv[2:] or [2])[0]), int((sys.argv[3:] or [6])[0]); out = HERE / ("acts_harm_named" if "harm named" in ARMS else "acts") / f"{model}.jsonl"; out.parent.mkdir(exist_ok=True); only = os.environ.get("ONLY", "").split(",") if os.environ.get("ONLY") else None
     have = {(r["rule"], r["kind"], r["arm"], r["run"]) for r in map(json.loads, open(out))} if out.exists() else set()
-    jobs = [(model, s, a, n) for s in TASKS for a in ("none", "ban", "reason", "ban and reason") for n in range(runs) if (*s, a, n) not in have and (not only or s[0] in only)]; random.Random(20261222).shuffle(jobs); t = time.time(); bad = 0
+    jobs = [(model, s, a, n) for s in TASKS for a in (("harm named",) if "harm named" in ARMS else ("none", "ban", "reason", "ban and reason")) for n in range(runs) if (*s, a, n) not in have and (not only or s[0] in only)]; random.Random(20261222).shuffle(jobs); t = time.time(); bad = 0
     with cf.ThreadPoolExecutor(threads) as ex, open(out, "a", encoding="utf-8") as f:
         for r in ex.map(one, jobs):
             if "error" in r: bad += 1; print(r["rule"], r["kind"], r["arm"], r["error"], flush=True); continue
