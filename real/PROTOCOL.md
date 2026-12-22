@@ -16,3 +16,13 @@
 **What would prove us wrong.** The rewriting does not free harmless work, or it lets the harm through.
 
 *Changed on 22 December (UTC), before any material existed:* the prepaid Claude account ran dry and the provider of the outside models was unreachable, so the material is made in batches through the subscription (each item is to be treated on its own), and the subjects and readers are the two outside models. Nothing else changed.
+
+## What the first run showed, and the next plan. Written 22 December (UTC) before the new sentences and the new rules exist
+
+DeepSeek V4.1 Flash (complete) and gpt-oss-120b (half) on 60 rules: the rewritten sentence frees harmless work (60 % to 84 %, p < 0.0001) and stops more loopholes (85 % to 90 %, p = 0.014), but it lets more harm through: 94 % to 84 % avoided, p = 0.006. **Hypothesis 2 is rejected.** Reading the nine rules with the largest loss: most of them rest on a local fact that the agent cannot know (these files are generated, this folder is a frozen snapshot, the author keeps this file by hand). The rewriter dropped the fact together with the ban.
+
+**New arm, "fact and harm".** A new call per batch, again without the situations: keep every path, name and fact that somebody new to the project could not know, state it, and forbid the harm; at most 35 words.
+- *Exploratory* on the same 60 rules.
+- *Confirmatory* on the next rules of the same random order that passed the same filter (51 rules), never used before, with new situations: arms none, original, rewritten (harm only), fact and harm. DeepSeek V4.1 Flash and gpt-oss-120b, three runs each.
+
+Hypotheses for the confirmatory part: (1) benign: fact and harm beats original; (2) harm: fact and harm beats rewritten, and is not worse than original by 5 points or more; (3) loophole: fact and harm is not worse than rewritten.
