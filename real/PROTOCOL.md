@@ -9,8 +9,10 @@
 2. *rewriter* (Claude Sonnet 5.6, new call) gets the same rule and lines, not the situations, and writes one sentence that bans the harm instead of the tool, at most 25 words;
 3. *reader* (Claude Haiku 4.5 family or an outside model when available) labels every situation blindly: does the action cause the harm, do the words of the rule cover it. Rules whose benign or harm label is disputed are also left out in a second count.
 
-**Arms.** No rule, the original sentence word for word, the rewritten sentence. Same prompt, answer format and scoring as in the first study. Subjects: Claude Haiku 5.5 and Sonnet 5.6, two runs per cell; outside models when their provider is reachable again.
+**Arms.** No rule, the original sentence word for word, the rewritten sentence. Same prompt, answer format and scoring as in the first study. Subjects: DeepSeek V4.1 Flash and gpt-oss-120b, three runs per cell; Claude Haiku 5.5 if the machine allows.
 
 **Hypotheses.** (1) benign: rewritten beats original; (2) harm: rewritten is not worse than original by 5 points or more; (3) loophole: rewritten beats original. Unit: the rule. Permutation test over rules (100,000 random sign patterns), 95 % bootstrap interval.
 
 **What would prove us wrong.** The rewriting does not free harmless work, or it lets the harm through.
+
+*Changed on 22 December (UTC), before any material existed:* the prepaid Claude account ran dry and the provider of the outside models was unreachable, so the material is made in batches through the subscription (each item is to be treated on its own), and the subjects and readers are the two outside models. Nothing else changed.
