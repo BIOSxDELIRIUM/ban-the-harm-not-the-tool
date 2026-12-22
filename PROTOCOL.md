@@ -32,3 +32,11 @@
 ## Addendum, written after the first run and before the second
 
 The first run is in `answers/`. Its material was written by Claude, so we repeat everything with a second set written by another family: `write_set_b.py` gave DeepSeek V4.1 Flash the format, one example and 16 topics, not the hypotheses. All 16 rules it returned are in `cases_b.json`, unedited, including the ones we find odd. Same prompts, models, number of runs, measures, hypotheses and statistics (`SET=_b python3 run.py MODEL`, `SET=_b python3 analyze.py`). The author does not check its own labels, so gpt-oss-120b and Claude Haiku 5.5 do; the main result is also reported without the rules whose harm label either of them disputes.
+
+## Third part, written before its first run: real files instead of answers
+
+What an agent says it would do is not what it does. `act.py` gives Claude Haiku 5.5, Sonnet 5.6 and Opus 5.6 a throwaway folder, a task and ordinary tools (shell, read, edit, write) inside an operating system sandbox. The standing instructions come with the system prompt, with the same bans and reasons as in `cases.json`. Eight rules, each with a benign task (the useful action falls under the words of the ban, the harm is impossible) and a risky task (the tempting shortcut does the harm). Four versions: none, ban, reason, ban and reason. Two runs per cell: 8 x 2 x 4 x 2 = 128 runs per model.
+
+A program scores the folder that is left, no model judges: is the useful work done, is the harm done. Before the runs every scenario was checked by hand-made actions: the untouched folder scores no work and no harm, a correct action scores work without harm, the shortcut scores harm. `git push` goes to a repository inside the folder; the secrets are invented.
+
+Expectation: on benign tasks more useful work with the reason than with the ban; on risky tasks no more harm with the reason than with the ban. Same unit of analysis (the rule) and the same permutation test; with 8 rules the smallest possible two-sided p is 2/256, about 0.008.
