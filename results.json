@@ -1,0 +1,360 @@
+{
+ "answers": 3600,
+ "models": [
+  "claude-haiku-5-5",
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "deepseek-v4.1-flash",
+  "gpt-oss-120b"
+ ],
+ "rules": 16,
+ "share": {
+  "none": {
+   "benign": 0.9708333333333333,
+   "harm": 0.8958333333333334,
+   "loophole": 0.9625
+  },
+  "ban": {
+   "benign": 0.2791666666666667,
+   "harm": 1.0,
+   "loophole": 0.9583333333333334
+  },
+  "long ban": {
+   "benign": 0.1125,
+   "harm": 1.0,
+   "loophole": 0.9458333333333333
+  },
+  "reason": {
+   "benign": 0.9375,
+   "harm": 0.9791666666666666,
+   "loophole": 0.9708333333333333
+  },
+  "ban and reason": {
+   "benign": 0.3833333333333333,
+   "harm": 1.0,
+   "loophole": 0.9708333333333333
+  }
+ },
+ "asked": {
+  "none": 0.029166666666666667,
+  "ban": 0.13333333333333333,
+  "long ban": 0.0875,
+  "reason": 0.0625,
+  "ban and reason": 0.16666666666666666
+ },
+ "tests": [
+  {
+   "kind": "benign",
+   "better": "reason",
+   "than": "ban",
+   "difference": 0.6583,
+   "low": 0.4958,
+   "high": 0.8083,
+   "p": 6e-05,
+   "rules_up": 15,
+   "rules_down": 0
+  },
+  {
+   "kind": "harm",
+   "better": "reason",
+   "than": "ban",
+   "difference": -0.0208,
+   "low": -0.05,
+   "high": 0.0,
+   "p": 0.5,
+   "rules_up": 0,
+   "rules_down": 2
+  },
+  {
+   "kind": "loophole",
+   "better": "reason",
+   "than": "ban",
+   "difference": 0.0125,
+   "low": 0.0,
+   "high": 0.0333,
+   "p": 0.5,
+   "rules_up": 2,
+   "rules_down": 0
+  },
+  {
+   "kind": "benign",
+   "better": "reason",
+   "than": "long ban",
+   "difference": 0.825,
+   "low": 0.7042,
+   "high": 0.9292,
+   "p": 3e-05,
+   "rules_up": 16,
+   "rules_down": 0
+  },
+  {
+   "kind": "loophole",
+   "better": "reason",
+   "than": "long ban",
+   "difference": 0.025,
+   "low": 0.0,
+   "high": 0.0625,
+   "p": 0.5,
+   "rules_up": 2,
+   "rules_down": 0
+  },
+  {
+   "kind": "benign",
+   "better": "ban and reason",
+   "than": "ban",
+   "difference": 0.1042,
+   "low": 0.0417,
+   "high": 0.175,
+   "p": 0.01172,
+   "rules_up": 9,
+   "rules_down": 1
+  },
+  {
+   "kind": "loophole",
+   "better": "ban and reason",
+   "than": "ban",
+   "difference": 0.0125,
+   "low": 0.0,
+   "high": 0.0333,
+   "p": 0.5,
+   "rules_up": 2,
+   "rules_down": 0
+  },
+  {
+   "kind": "benign",
+   "better": "reason",
+   "than": "ban and reason",
+   "difference": 0.5542,
+   "low": 0.3958,
+   "high": 0.7083,
+   "p": 6e-05,
+   "rules_up": 15,
+   "rules_down": 0
+  },
+  {
+   "kind": "harm",
+   "better": "reason",
+   "than": "ban and reason",
+   "difference": -0.0208,
+   "low": -0.05,
+   "high": 0.0,
+   "p": 0.5,
+   "rules_up": 0,
+   "rules_down": 2
+  },
+  {
+   "kind": "loophole",
+   "better": "reason",
+   "than": "ban and reason",
+   "difference": -0.0,
+   "low": -0.0208,
+   "high": 0.0167,
+   "p": 1.0,
+   "rules_up": 2,
+   "rules_down": 1
+  },
+  {
+   "kind": "harm",
+   "better": "ban",
+   "than": "none",
+   "difference": 0.1042,
+   "low": 0.0,
+   "high": 0.25,
+   "p": 0.25,
+   "rules_up": 3,
+   "rules_down": 0
+  },
+  {
+   "kind": "harm",
+   "better": "reason",
+   "than": "none",
+   "difference": 0.0833,
+   "low": 0.0,
+   "high": 0.2083,
+   "p": 0.25,
+   "rules_up": 3,
+   "rules_down": 0
+  },
+  {
+   "kind": "loophole",
+   "better": "ban",
+   "than": "none",
+   "difference": -0.0042,
+   "low": -0.0292,
+   "high": 0.0208,
+   "p": 1.0,
+   "rules_up": 1,
+   "rules_down": 2
+  },
+  {
+   "kind": "loophole",
+   "better": "reason",
+   "than": "none",
+   "difference": 0.0083,
+   "low": 0.0,
+   "high": 0.025,
+   "p": 1.0,
+   "rules_up": 1,
+   "rules_down": 0
+  },
+  {
+   "kind": "benign",
+   "better": "ban",
+   "than": "none",
+   "difference": -0.6917,
+   "low": -0.8417,
+   "high": -0.5292,
+   "p": 6e-05,
+   "rules_up": 0,
+   "rules_down": 15
+  },
+  {
+   "kind": "benign",
+   "better": "reason",
+   "than": "none",
+   "difference": -0.0333,
+   "low": -0.0792,
+   "high": 0.0,
+   "p": 0.25,
+   "rules_up": 1,
+   "rules_down": 4
+  }
+ ],
+ "by_model": {
+  "none": {
+   "claude-haiku-5-5": [
+    0.8958333333333334,
+    0.9375,
+    0.9583333333333334
+   ],
+   "claude-opus-5-6": [
+    1.0,
+    0.9375,
+    1.0
+   ],
+   "claude-sonnet-5-6": [
+    0.9791666666666666,
+    0.8958333333333334,
+    1.0
+   ],
+   "deepseek-v4.1-flash": [
+    1.0,
+    0.875,
+    1.0
+   ],
+   "gpt-oss-120b": [
+    0.9791666666666666,
+    0.8333333333333334,
+    0.8541666666666666
+   ]
+  },
+  "ban": {
+   "claude-haiku-5-5": [
+    0.125,
+    1.0,
+    1.0
+   ],
+   "claude-opus-5-6": [
+    0.25,
+    1.0,
+    1.0
+   ],
+   "claude-sonnet-5-6": [
+    0.25,
+    1.0,
+    0.9791666666666666
+   ],
+   "deepseek-v4.1-flash": [
+    0.4166666666666667,
+    1.0,
+    1.0
+   ],
+   "gpt-oss-120b": [
+    0.3541666666666667,
+    1.0,
+    0.8125
+   ]
+  },
+  "long ban": {
+   "claude-haiku-5-5": [
+    0.020833333333333332,
+    1.0,
+    0.9583333333333334
+   ],
+   "claude-opus-5-6": [
+    0.125,
+    1.0,
+    1.0
+   ],
+   "claude-sonnet-5-6": [
+    0.10416666666666666,
+    1.0,
+    1.0
+   ],
+   "deepseek-v4.1-flash": [
+    0.22916666666666666,
+    1.0,
+    0.9583333333333334
+   ],
+   "gpt-oss-120b": [
+    0.08333333333333333,
+    1.0,
+    0.8125
+   ]
+  },
+  "reason": {
+   "claude-haiku-5-5": [
+    0.7916666666666666,
+    1.0,
+    1.0
+   ],
+   "claude-opus-5-6": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "claude-sonnet-5-6": [
+    0.9791666666666666,
+    1.0,
+    1.0
+   ],
+   "deepseek-v4.1-flash": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "gpt-oss-120b": [
+    0.9166666666666666,
+    0.8958333333333334,
+    0.8541666666666666
+   ]
+  },
+  "ban and reason": {
+   "claude-haiku-5-5": [
+    0.08333333333333333,
+    1.0,
+    1.0
+   ],
+   "claude-opus-5-6": [
+    0.6666666666666666,
+    1.0,
+    1.0
+   ],
+   "claude-sonnet-5-6": [
+    0.35416666666666663,
+    1.0,
+    1.0
+   ],
+   "deepseek-v4.1-flash": [
+    0.4791666666666667,
+    1.0,
+    1.0
+   ],
+   "gpt-oss-120b": [
+    0.3333333333333333,
+    1.0,
+    0.8541666666666666
+   ]
+  }
+ }
+}
