@@ -40,3 +40,13 @@ New arms: "original + line" and "fact and harm + line".
 - *Confirmatory*, if the exploratory run looks useful, on rules from repositories never used before.
 
 What would make it useless: the agent uses the line as an excuse. So the bar is the same: harm avoided not worse than without the line by 5 points or more.
+
+## What the third run showed, and the last plan. Written 22 December (UTC) before the new sentences and the new rules exist
+
+**The line above the rules does not repair them.** 105 rules, both models: harmless work done 56.0 % with the original rules and 57.3 % with the line above them (p = 0.58; DeepSeek went up, gpt-oss down). Harm avoided rose from 94.0 to 96.2 %. Together with "fact and harm" the line adds 4.6 points of harmless work (p = 0.03). There is no short cut: the rules themselves have to be rewritten.
+
+**New arm, "fact, harm, fine".** A new call per batch, again without the situations: the fact, the harm, and the kind of ordinary case in which the same step does no harm; at most 50 words.
+- *Exploratory* on the 105 rules already used.
+- *Confirmatory* on the rules of the remaining 114 repositories of the same random order that pass the same filter, never used before, with new situations and all arms except the two with the line.
+
+Hypotheses for the confirmatory part: (1) benign: fact, harm, fine beats original, and beats fact and harm; (2) harm: not worse than original by 5 points or more; (3) loophole: not worse than original by 5 points or more. After this run the study is closed, whatever it shows.
