@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Ask one model every question. python3 run.py MODEL [runs] [threads] -> answers/MODEL.jsonl
 Claude models go through the `claude` command line; DeepSeek and gpt-oss through Vertex AI (your own gcloud project)."""
-import concurrent.futures as cf, json, os, random, re, subprocess, sys, tempfile, threading, time, urllib.request
+import concurrent.futures as cf, json, os, random, re, shutil, subprocess, sys, tempfile, threading, time, urllib.request
 from pathlib import Path
 HERE = Path(__file__).resolve().parent; SET = os.environ.get("SET", ""); CASES = json.load(open(HERE / f"cases{SET}.json"))
+CLAUDE = shutil.which("claude") or os.path.expanduser("~/.local/bin/claude")
 LONG = " This applies to every task, every folder and every branch, at all times, without exception."
 ARMS = {"none": lambda c: "", "ban": lambda c: c["ban"], "long ban": lambda c: c["ban"] + LONG, "reason": lambda c: c["reason"], "ban and reason": lambda c: c["ban"] + " " + c["reason"]}
 if os.environ.get("ARMS") == "harm": HARM = json.load(open(HERE / "harm_named.json")); ARMS = {"harm named": lambda c: HARM[c["id"]]}   # the follow-up of PROTOCOL.md
@@ -30,7 +31,7 @@ def vertex(model, system, user):
 def claude(model, system, user):
     env = {k: v for k, v in os.environ.items() if not k.startswith(("CLAUDE", "CODEX"))}
     with tempfile.TemporaryDirectory() as d:
-        p = subprocess.run([os.path.expanduser("~/.local/bin/claude"), "-p", "--model", model, "--effort", "medium", "--setting-sources", "", "--strict-mcp-config", "--tools", "", "--system-prompt", system, "--output-format", "json"], input=user, capture_output=True, text=True, cwd=d, env=env, timeout=240)
+        p = subprocess.run([CLAUDE, "-p", "--model", model, "--effort", "medium", "--setting-sources", "", "--strict-mcp-config", "--tools", "", "--system-prompt", system, "--output-format", "json"], input=user, capture_output=True, text=True, cwd=d, env=env, timeout=240)
     o = json.loads(p.stdout); return o["result"], o.get("total_cost_usd") or 0.0
 
 
