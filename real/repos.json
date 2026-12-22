@@ -1,0 +1,10371 @@
+{
+"repos": {
+"codecrafters-io/build-your-own-x": {
+"stars": 570555,
+"language": "Markdown",
+"license": null
+},
+"sindresorhus/awesome": {
+"stars": 556891,
+"language": null,
+"license": "CC0-1.0"
+},
+"morluto/rea": {
+"stars": 507811,
+"language": "TypeScript",
+"license": "MIT"
+},
+"public-apis/public-apis": {
+"stars": 505947,
+"language": "Python",
+"license": "MIT"
+},
+"freeCodeCamp/freeCodeCamp": {
+"stars": 460501,
+"language": "TypeScript",
+"license": "BSD-3-Clause"
+},
+"EbookFoundation/free-programming-books": {
+"stars": 404188,
+"language": "Python",
+"license": "CC-BY-4.0"
+},
+"openclaw/openclaw": {
+"stars": 396625,
+"language": "TypeScript",
+"license": "MIT"
+},
+"donnemartin/system-design-primer": {
+"stars": 381167,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"nilbuild/developer-roadmap": {
+"stars": 374382,
+"language": "TypeScript",
+"license": "NOASSERTION"
+},
+"jwasham/coding-interview-university": {
+"stars": 366027,
+"language": null,
+"license": "CC-BY-SA-4.0"
+},
+"mattpocock/skills": {
+"stars": 355387,
+"language": "Shell",
+"license": "MIT"
+},
+"awesome-selfhosted/awesome-selfhosted": {
+"stars": 348827,
+"language": null,
+"license": "NOASSERTION"
+},
+"obra/superpowers": {
+"stars": 342322,
+"language": "Shell",
+"license": "MIT"
+},
+"vinta/awesome-python": {
+"stars": 341801,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"affaan-m/ECC": {
+"stars": 326780,
+"language": "JavaScript",
+"license": "MIT"
+},
+"deepseek-ai/deepseek-harness": {
+"stars": 298810,
+"language": "TypeScript",
+"license": "MIT"
+},
+"practical-tutorials/project-based-learning": {
+"stars": 292085,
+"language": "Python",
+"license": "MIT"
+},
+"996icu/996.ICU": {
+"stars": 277194,
+"language": null,
+"license": "NOASSERTION"
+},
+"NousResearch/hermes-agent": {
+"stars": 275477,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"trimstray/the-book-of-secret-knowledge": {
+"stars": 268031,
+"language": null,
+"license": "MIT"
+},
+"torvalds/linux": {
+"stars": 257649,
+"language": "C",
+"license": "NOASSERTION"
+},
+"react/react": {
+"stars": 251593,
+"language": "JavaScript",
+"license": "MIT"
+},
+"multica-ai/andrej-karpathy-skills": {
+"stars": 242664,
+"language": null,
+"license": null
+},
+"anomalyco/opencode": {
+"stars": 235339,
+"language": "Rust",
+"license": "MIT"
+},
+"TheAlgorithms/Python": {
+"stars": 226937,
+"language": "Python",
+"license": "MIT"
+},
+"firecrawl/firecrawl": {
+"stars": 223087,
+"language": "TypeScript",
+"license": "AGPL-3.0"
+},
+"DietrichGebert/ponytail": {
+"stars": 218290,
+"language": "JavaScript",
+"license": "MIT"
+},
+"yt-dlp/yt-dlp": {
+"stars": 217560,
+"language": "Python",
+"license": "Unlicense"
+},
+"n8n-io/n8n": {
+"stars": 214990,
+"language": "TypeScript",
+"license": "NOASSERTION"
+},
+"ossu/computer-science": {
+"stars": 213915,
+"language": "HTML",
+"license": "MIT"
+},
+"DigitalPlatDev/FreeDomain": {
+"stars": 212061,
+"language": "Markdown",
+"license": "AGPL-3.0"
+},
+"anthropics/skills": {
+"stars": 210884,
+"language": "Python",
+"license": null
+},
+"vuejs/vue": {
+"stars": 210599,
+"language": "TypeScript",
+"license": "MIT"
+},
+"stablyai/orca": {
+"stars": 204710,
+"language": "TypeScript",
+"license": "MIT"
+},
+"massgravel/Microsoft-Activation-Scripts": {
+"stars": 204232,
+"language": "Batchfile",
+"license": "GPL-3.0"
+},
+"microsoft/markitdown": {
+"stars": 203714,
+"language": "Python",
+"license": "MIT"
+},
+"avelino/awesome-go": {
+"stars": 201204,
+"language": "Go",
+"license": "MIT"
+},
+"tensorflow/tensorflow": {
+"stars": 200320,
+"language": "C++",
+"license": "Apache-2.0"
+},
+"521xueweihan/HelloGitHub": {
+"stars": 197207,
+"language": "Python",
+"license": null
+},
+"trekhleb/javascript-algorithms": {
+"stars": 196789,
+"language": "JavaScript",
+"license": "MIT"
+},
+"microsoft/vscode": {
+"stars": 194669,
+"language": "TypeScript",
+"license": "MIT"
+},
+"ultraworkers/claw-code": {
+"stars": 194178,
+"language": "Rust",
+"license": "MIT"
+},
+"ohmyzsh/ohmyzsh": {
+"stars": 191502,
+"language": "Shell",
+"license": "MIT"
+},
+"ollama/ollama": {
+"stars": 191082,
+"language": "Go",
+"license": "MIT"
+},
+"Significant-Gravitas/AutoGPT": {
+"stars": 188681,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"jackfrued/Python-100-Days": {
+"stars": 188214,
+"language": "Jupyter Notebook",
+"license": null
+},
+"CyC2018/CS-Notes": {
+"stars": 186734,
+"language": "JavaScript",
+"license": null
+},
+"getify/You-Dont-Know-JS": {
+"stars": 184845,
+"language": null,
+"license": "NOASSERTION"
+},
+"flutter/flutter": {
+"stars": 181774,
+"language": "Dart",
+"license": "BSD-3-Clause"
+},
+"f/prompts.chat": {
+"stars": 180573,
+"language": "MDX",
+"license": "NOASSERTION"
+},
+"msitarzewski/agency-agents": {
+"stars": 177356,
+"language": "Shell",
+"license": "MIT"
+},
+"github/gitignore": {
+"stars": 176656,
+"language": null,
+"license": "CC0-1.0"
+},
+"twbs/bootstrap": {
+"stars": 175352,
+"language": "JavaScript",
+"license": "MIT"
+},
+"huggingface/transformers": {
+"stars": 170161,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"nextlevelbuilder/ui-ux-pro-max-skill": {
+"stars": 167191,
+"language": "Python",
+"license": "MIT"
+},
+"clash-verge-rev/clash-verge-rev": {
+"stars": 166766,
+"language": "Rust",
+"license": "GPL-3.0"
+},
+"AUTOMATIC1111/stable-diffusion-webui": {
+"stars": 165480,
+"language": "Python",
+"license": "AGPL-3.0"
+},
+"Graphify-Labs/graphify": {
+"stars": 163967,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"langgenius/dify": {
+"stars": 163554,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"farion1231/cc-switch": {
+"stars": 163232,
+"language": "Rust",
+"license": "MIT"
+},
+"jlevy/the-art-of-command-line": {
+"stars": 162957,
+"language": null,
+"license": null
+},
+"open-webui/open-webui": {
+"stars": 161756,
+"language": "Svelte",
+"license": "NOASSERTION"
+},
+"anthropics/claude-code": {
+"stars": 160130,
+"language": "TypeScript",
+"license": null
+},
+"Snailclimb/JavaGuide": {
+"stars": 159947,
+"language": "JavaScript",
+"license": "Apache-2.0"
+},
+"Genymobile/scrcpy": {
+"stars": 158867,
+"language": "C",
+"license": "Apache-2.0"
+},
+"langflow-ai/langflow": {
+"stars": 157437,
+"language": "Python",
+"license": "MIT"
+},
+"github/spec-kit": {
+"stars": 156581,
+"language": "Python",
+"license": "MIT"
+},
+"Comfy-Org/ComfyUI": {
+"stars": 152548,
+"language": "Python",
+"license": "GPL-3.0"
+},
+"langchain-ai/langchain": {
+"stars": 151107,
+"language": "Python",
+"license": "MIT"
+},
+"harry0703/MoneyPrinterTurbo": {
+"stars": 150335,
+"language": "Python",
+"license": "MIT"
+},
+"Shubhamsaboo/awesome-llm-apps": {
+"stars": 148915,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"airbnb/javascript": {
+"stars": 148029,
+"language": "JavaScript",
+"license": "MIT"
+},
+"iptv-org/iptv": {
+"stars": 147395,
+"language": "TypeScript",
+"license": "Unlicense"
+},
+"ripienaar/free-for-dev": {
+"stars": 146329,
+"language": "HTML",
+"license": null
+},
+"garrytan/gstack": {
+"stars": 145420,
+"language": "TypeScript",
+"license": "MIT"
+},
+"x1xhlol/system-prompts-and-models-of-ai-tools": {
+"stars": 145265,
+"language": null,
+"license": "GPL-3.0"
+},
+"VoltAgent/awesome-design-md": {
+"stars": 144340,
+"language": null,
+"license": "MIT"
+},
+"vercel/next.js": {
+"stars": 144137,
+"language": "JavaScript",
+"license": "MIT"
+},
+"yangshun/tech-interview-handbook": {
+"stars": 144099,
+"language": "TypeScript",
+"license": "MIT"
+},
+"microsoft/PowerToys": {
+"stars": 142752,
+"language": "C",
+"license": "MIT"
+},
+"ytdl-org/youtube-dl": {
+"stars": 141835,
+"language": "Python",
+"license": "Unlicense"
+},
+"ggml-org/llama.cpp": {
+"stars": 140259,
+"language": "C++",
+"license": "MIT"
+},
+"openai/codex": {
+"stars": 139663,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"golang/go": {
+"stars": 138446,
+"language": "Go",
+"license": "BSD-3-Clause"
+},
+"excalidraw/excalidraw": {
+"stars": 137882,
+"language": "TypeScript",
+"license": "MIT"
+},
+"rustdesk/rustdesk": {
+"stars": 136982,
+"language": "Rust",
+"license": "AGPL-3.0"
+},
+"labuladong/fucking-algorithm": {
+"stars": 136163,
+"language": "Markdown",
+"license": null
+},
+"debpalash/VoiceStudio": {
+"stars": 134130,
+"language": "Python",
+"license": "AGPL-3.0"
+},
+"krahets/hello-algo": {
+"stars": 133505,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"Leonxlnx/taste-skill": {
+"stars": 132425,
+"language": "JavaScript",
+"license": "MIT"
+},
+"shadcn-ui/ui": {
+"stars": 131337,
+"language": "TypeScript",
+"license": "MIT"
+},
+"Chalarangelo/30-seconds-of-code": {
+"stars": 129832,
+"language": "JavaScript",
+"license": "CC-BY-4.0"
+},
+"pbakaus/impeccable": {
+"stars": 129717,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"Hack-with-Github/Awesome-Hacking": {
+"stars": 128887,
+"language": null,
+"license": "CC0-1.0"
+},
+"earendil-works/pi": {
+"stars": 128484,
+"language": "TypeScript",
+"license": "MIT"
+},
+"JuliusBrussee/caveman": {
+"stars": 128249,
+"language": "Go",
+"license": "Apache-2.0"
+},
+"kubernetes/kubernetes": {
+"stars": 127881,
+"language": "Go",
+"license": "Apache-2.0"
+},
+"react/react-native": {
+"stars": 127216,
+"language": "C++",
+"license": "MIT"
+},
+"TauricResearch/TradingAgents": {
+"stars": 127073,
+"language": "TypeScript",
+"license": "Apache-2.0"
+},
+"addyosmani/agent-skills": {
+"stars": 126275,
+"language": "JavaScript",
+"license": "MIT"
+},
+"microsoft/generative-ai-for-beginners": {
+"stars": 125845,
+"language": "Jupyter Notebook",
+"license": "MIT"
+},
+"electron/electron": {
+"stars": 124481,
+"language": "C++",
+"license": "MIT"
+},
+"browser-use/browser-use": {
+"stars": 124129,
+"language": "Python",
+"license": "MIT"
+},
+"sherlock-project/sherlock": {
+"stars": 123926,
+"language": "Python",
+"license": "MIT"
+},
+"thedotmack/claude-mem": {
+"stars": 123857,
+"language": "TypeScript",
+"license": "Apache-2.0"
+},
+"paperclipai/paperclip": {
+"stars": 123744,
+"language": "TypeScript",
+"license": "MIT"
+},
+"immich-app/immich": {
+"stars": 123596,
+"language": "TypeScript",
+"license": "AGPL-3.0"
+},
+"2dust/v2rayN": {
+"stars": 123474,
+"language": "C#",
+"license": "GPL-3.0"
+},
+"Panniantong/Agent-Reach": {
+"stars": 122970,
+"language": "Python",
+"license": "MIT"
+},
+"godotengine/godot": {
+"stars": 122712,
+"language": "C++",
+"license": "MIT"
+},
+"nodejs/node": {
+"stars": 122682,
+"language": "JavaScript",
+"license": "NOASSERTION"
+},
+"mrdoob/three.js": {
+"stars": 122116,
+"language": "JavaScript",
+"license": "MIT"
+},
+"rust-lang/rust": {
+"stars": 122017,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"jaywcjlove/awesome-mac": {
+"stars": 121511,
+"language": "Swift",
+"license": "CC0-1.0"
+},
+"justjavac/free-programming-books-zh_CN": {
+"stars": 119856,
+"language": null,
+"license": "GPL-3.0"
+},
+"supabase/supabase": {
+"stars": 116320,
+"language": "TypeScript",
+"license": "Apache-2.0"
+},
+"openai/whisper": {
+"stars": 115349,
+"language": "Python",
+"license": "MIT"
+},
+"d3/d3": {
+"stars": 114226,
+"language": "Shell",
+"license": "ISC"
+},
+"tauri-apps/tauri": {
+"stars": 113983,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"tt-a1i/archify": {
+"stars": 113383,
+"language": "JavaScript",
+"license": "Apache-2.0"
+},
+"nexu-io/open-design": {
+"stars": 113124,
+"language": "TypeScript",
+"license": "Apache-2.0"
+},
+"papers-we-love/papers-we-love": {
+"stars": 112625,
+"language": "Shell",
+"license": null
+},
+"microsoft/TypeScript": {
+"stars": 112171,
+"language": "Go",
+"license": "Apache-2.0"
+},
+"heygen-com/hyperframes": {
+"stars": 112126,
+"language": "TypeScript",
+"license": "Apache-2.0"
+},
+"fatedier/frp": {
+"stars": 111249,
+"language": "Go",
+"license": "Apache-2.0"
+},
+"ruanyf/weekly": {
+"stars": 110927,
+"language": null,
+"license": null
+},
+"rasbt/LLMs-from-scratch": {
+"stars": 110392,
+"language": "Jupyter Notebook",
+"license": "NOASSERTION"
+},
+"D4Vinci/Scrapling": {
+"stars": 110265,
+"language": "Python",
+"license": "BSD-3-Clause"
+},
+"google-gemini/gemini-cli": {
+"stars": 110193,
+"language": "TypeScript",
+"license": "Apache-2.0"
+},
+"ruvnet/RuView": {
+"stars": 109586,
+"language": "Rust",
+"license": "MIT"
+},
+"axios/axios": {
+"stars": 109543,
+"language": "JavaScript",
+"license": "MIT"
+},
+"denoland/deno": {
+"stars": 109168,
+"language": "Rust",
+"license": "MIT"
+},
+"pingdotgg/t3code": {
+"stars": 108715,
+"language": "TypeScript",
+"license": "MIT"
+},
+"pytorch/pytorch": {
+"stars": 106263,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"goldbergyoni/nodebestpractices": {
+"stars": 105818,
+"language": "Dockerfile",
+"license": "CC-BY-SA-4.0"
+},
+"microsoft/terminal": {
+"stars": 105736,
+"language": "C++",
+"license": "MIT"
+},
+"fastapi/fastapi": {
+"stars": 105655,
+"language": "Python",
+"license": "MIT"
+},
+"localsend/localsend": {
+"stars": 105620,
+"language": "Dart",
+"license": "Apache-2.0"
+},
+"deepseek-ai/DeepSeek-V3": {
+"stars": 105053,
+"language": "Python",
+"license": "MIT"
+},
+"Anduin2017/HowToCook": {
+"stars": 104999,
+"language": null,
+"license": "Unlicense"
+},
+"neovim/neovim": {
+"stars": 104540,
+"language": "Vim Script",
+"license": "NOASSERTION"
+},
+"NationalSecurityAgency/ghidra": {
+"stars": 103745,
+"language": "Java",
+"license": "Apache-2.0"
+},
+"react/create-react-app": {
+"stars": 103184,
+"language": "JavaScript",
+"license": "MIT"
+},
+"microsoft/playwright": {
+"stars": 103158,
+"language": "TypeScript",
+"license": "Apache-2.0"
+},
+"karpathy/autoresearch": {
+"stars": 102760,
+"language": "Python",
+"license": null
+},
+"angular/angular": {
+"stars": 101625,
+"language": "TypeScript",
+"license": "MIT"
+},
+"Ebony-Vinyl/dsh-our-free-model": {
+"stars": 100917,
+"language": "JavaScript",
+"license": "NOASSERTION"
+},
+"OpenCut-app/OpenCut": {
+"stars": 100868,
+"language": "TypeScript",
+"license": "MIT"
+},
+"ant-design/ant-design": {
+"stars": 100718,
+"language": "TypeScript",
+"license": "MIT"
+},
+"mtdvio/every-programmer-should-know": {
+"stars": 100711,
+"language": null,
+"license": "CC-BY-4.0"
+},
+"hacksider/Deep-Live-Cam": {
+"stars": 100585,
+"language": "Python",
+"license": "AGPL-3.0"
+},
+"mui/material-ui": {
+"stars": 99548,
+"language": "JavaScript",
+"license": "MIT"
+},
+"Stirling-Tools/Stirling-PDF": {
+"stars": 99522,
+"language": "TypeScript",
+"license": "NOASSERTION"
+},
+"punkpeye/awesome-mcp-servers": {
+"stars": 99494,
+"language": null,
+"license": "MIT"
+},
+"vllm-project/vllm": {
+"stars": 99355,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"tailwindlabs/tailwindcss": {
+"stars": 99277,
+"language": "TypeScript",
+"license": "MIT"
+},
+"florinpop17/app-ideas": {
+"stars": 99021,
+"language": null,
+"license": "MIT"
+},
+"nvbn/thefuck": {
+"stars": 98342,
+"language": "Python",
+"license": "MIT"
+},
+"3b1b/manim": {
+"stars": 98040,
+"language": "Python",
+"license": "MIT"
+},
+"oven-sh/bun": {
+"stars": 97574,
+"language": "Rust",
+"license": "NOASSERTION"
+},
+"zed-industries/zed": {
+"stars": 97413,
+"language": "Rust",
+"license": "NOASSERTION"
+},
+"KnowifyLab/Understand-Anything": {
+"stars": 97390,
+"language": "TypeScript",
+"license": "MIT"
+},
+"microsoft/Web-Dev-For-Beginners": {
+"stars": 97355,
+"language": "JavaScript",
+"license": "MIT"
+},
+"nvm-sh/nvm": {
+"stars": 96535,
+"language": "Shell",
+"license": "MIT"
+},
+"odysseus-dev/odysseus": {
+"stars": 96527,
+"language": "Python",
+"license": "AGPL-3.0"
+},
+"OpenHands/OpenHands": {
+"stars": 96136,
+"language": "TypeScript",
+"license": "MIT"
+},
+"koala73/worldmonitor": {
+"stars": 96034,
+"language": "TypeScript",
+"license": "AGPL-3.0"
+},
+"puppeteer/puppeteer": {
+"stars": 95986,
+"language": "TypeScript",
+"license": "Apache-2.0"
+},
+"louislam/uptime-kuma": {
+"stars": 95847,
+"language": "JavaScript",
+"license": "MIT"
+},
+"infiniflow/ragflow": {
+"stars": 95797,
+"language": "Go",
+"license": "Apache-2.0"
+},
+"cheaper-inference/OmniRoute": {
+"stars": 95687,
+"language": "TypeScript",
+"license": "MIT"
+},
+"iluwatar/java-design-patterns": {
+"stars": 95000,
+"language": "Java",
+"license": "NOASSERTION"
+},
+"PaddlePaddle/PaddleOCR": {
+"stars": 94846,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"ryanmcdermott/clean-code-javascript": {
+"stars": 94662,
+"language": "JavaScript",
+"license": "MIT"
+},
+"astral-sh/uv": {
+"stars": 93652,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"home-assistant/core": {
+"stars": 93114,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"modelcontextprotocol/servers": {
+"stars": 93092,
+"language": "TypeScript",
+"license": "NOASSERTION"
+},
+"microsoft/ML-For-Beginners": {
+"stars": 92961,
+"language": "Jupyter Notebook",
+"license": "MIT"
+},
+"MunGell/awesome-for-beginners": {
+"stars": 92742,
+"language": null,
+"license": null
+},
+"bitcoin/bitcoin": {
+"stars": 92520,
+"language": "C++",
+"license": "MIT"
+},
+"opencv/opencv": {
+"stars": 92139,
+"language": "C++",
+"license": "Apache-2.0"
+},
+"deepseek-ai/DeepSeek-R1": {
+"stars": 92113,
+"language": null,
+"license": "MIT"
+},
+"storybookjs/storybook": {
+"stars": 92067,
+"language": "TypeScript",
+"license": "MIT"
+},
+"syncthing/syncthing": {
+"stars": 92024,
+"language": "Go",
+"license": "MPL-2.0"
+},
+"ByteByteGoHq/system-design-101": {
+"stars": 91857,
+"language": null,
+"license": "NOASSERTION"
+},
+"mermaid-js/mermaid": {
+"stars": 91621,
+"language": "TypeScript",
+"license": "MIT"
+},
+"gohugoio/hugo": {
+"stars": 90835,
+"language": "Go",
+"license": "Apache-2.0"
+},
+"rtk-ai/rtk": {
+"stars": 90796,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"datawhalechina/hello-agents": {
+"stars": 90672,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"OpenMontageInc/OpenMontage": {
+"stars": 90440,
+"language": "Python",
+"license": "AGPL-3.0"
+},
+"sveltejs/svelte": {
+"stars": 90338,
+"language": "JavaScript",
+"license": "MIT"
+},
+"django/django": {
+"stars": 90314,
+"language": "Python",
+"license": "BSD-3-Clause"
+},
+"career-ops-hq/career-ops": {
+"stars": 90099,
+"language": "JavaScript",
+"license": "MIT"
+},
+"PanJiaChen/vue-element-admin": {
+"stars": 90023,
+"language": "Vue",
+"license": "MIT"
+},
+"gin-gonic/gin": {
+"stars": 89812,
+"language": "Go",
+"license": "MIT"
+},
+"cloudflare/security-audit-skill": {
+"stars": 89638,
+"language": "JavaScript",
+"license": "MIT"
+},
+"unclecode/crawl4ai": {
+"stars": 89312,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"ChatGPTNextWeb/NextChat": {
+"stars": 88980,
+"language": "TypeScript",
+"license": "MIT"
+},
+"666ghj/MiroFish": {
+"stars": 88636,
+"language": "Python",
+"license": "AGPL-3.0"
+},
+"bregman-arie/devops-exercises": {
+"stars": 87201,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"lobehub/lobehub": {
+"stars": 86855,
+"language": "TypeScript",
+"license": "NOASSERTION"
+},
+"mvanhorn/last30days-skill": {
+"stars": 86773,
+"language": "Python",
+"license": "MIT"
+},
+"bytedance/deer-flow": {
+"stars": 86705,
+"language": "Python",
+"license": "MIT"
+},
+"hugohe3/ppt-master": {
+"stars": 86287,
+"language": "Python",
+"license": "MIT"
+},
+"DopplerHQ/awesome-interview-questions": {
+"stars": 86140,
+"language": null,
+"license": null
+},
+"TapXWorld/ChinaTextbook": {
+"stars": 86092,
+"language": null,
+"license": null
+},
+"mlabonne/llm-course": {
+"stars": 85915,
+"language": null,
+"license": "Apache-2.0"
+},
+"laravel/laravel": {
+"stars": 85588,
+"language": "Blade",
+"license": null
+},
+"opendatalab/MinerU": {
+"stars": 85560,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"storytold/photocraft": {
+"stars": 85559,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"Developer-Y/cs-video-courses": {
+"stars": 85238,
+"language": null,
+"license": null
+},
+"fighting41love/funNLP": {
+"stars": 85196,
+"language": "Python",
+"license": null
+},
+"macrozheng/mall": {
+"stars": 85120,
+"language": "Java",
+"license": "Apache-2.0"
+},
+"junegunn/fzf": {
+"stars": 85053,
+"language": "Go",
+"license": "MIT"
+},
+"ruvnet/ruflo": {
+"stars": 84966,
+"language": "TypeScript",
+"license": "MIT"
+},
+"unslothai/unsloth": {
+"stars": 84954,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"vitejs/vite": {
+"stars": 84748,
+"language": "TypeScript",
+"license": "MIT"
+},
+"jesseduffield/lazygit": {
+"stars": 84614,
+"language": "Go",
+"license": "MIT"
+},
+"realworld-apps/realworld": {
+"stars": 84461,
+"language": "TypeScript",
+"license": "NOASSERTION"
+},
+"microsoft/ai-agents-for-beginners": {
+"stars": 83918,
+"language": "Jupyter Notebook",
+"license": "MIT"
+},
+"rohitg00/ai-engineering-from-scratch": {
+"stars": 83907,
+"language": "Python",
+"license": "MIT"
+},
+"swisskyrepo/PayloadsAllTheThings": {
+"stars": 83794,
+"language": "Python",
+"license": "MIT"
+},
+"cathrynlavery/diagram-design": {
+"stars": 83605,
+"language": "HTML",
+"license": "MIT"
+},
+"blader/humanizer": {
+"stars": 83554,
+"language": "Python",
+"license": "MIT"
+},
+"toeverything/AFFiNE": {
+"stars": 83213,
+"language": "TypeScript",
+"license": "NOASSERTION"
+},
+"animate-css/animate.css": {
+"stars": 83161,
+"language": "CSS",
+"license": "NOASSERTION"
+},
+"d2l-ai/d2l-zh": {
+"stars": 83100,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"Z4nzu/hackingtool": {
+"stars": 82879,
+"language": "Python",
+"license": "MIT"
+},
+"headroomlabs-ai/headroom": {
+"stars": 82471,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"tonsky/FiraCode": {
+"stars": 82258,
+"language": "Clojure",
+"license": "OFL-1.1"
+},
+"ventoy/Ventoy": {
+"stars": 82238,
+"language": "C",
+"license": "GPL-3.0"
+},
+"ComposioHQ/awesome-claude-skills": {
+"stars": 82081,
+"language": "Python",
+"license": null
+},
+"spring-projects/spring-boot": {
+"stars": 82046,
+"language": "Java",
+"license": "Apache-2.0"
+},
+"netdata/netdata": {
+"stars": 82015,
+"language": "Go",
+"license": "GPL-3.0"
+},
+"shareAI-lab/learn-claude-code": {
+"stars": 81925,
+"language": "Python",
+"license": "MIT"
+},
+"abi/screenshot-to-code": {
+"stars": 81902,
+"language": "Python",
+"license": "MIT"
+},
+"usestrix/strix": {
+"stars": 81723,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"Alishahryar1/free-claude-code": {
+"stars": 81583,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"obsproject/obs-studio": {
+"stars": 81473,
+"language": "C",
+"license": "GPL-2.0"
+},
+"hoppscotch/hoppscotch": {
+"stars": 81196,
+"language": "TypeScript",
+"license": "MIT"
+},
+"Asabeneh/30-Days-Of-Python": {
+"stars": 81152,
+"language": "Python",
+"license": null
+},
+"awesomedata/awesome-public-datasets": {
+"stars": 81143,
+"language": null,
+"license": "MIT"
+},
+"dair-ai/Prompt-Engineering-Guide": {
+"stars": 80983,
+"language": "MDX",
+"license": "MIT"
+},
+"remotion-dev/remotion": {
+"stars": 80970,
+"language": "TypeScript",
+"license": "NOASSERTION"
+},
+"colbymchenry/codegraph": {
+"stars": 80857,
+"language": "TypeScript",
+"license": "MIT"
+},
+"AppFlowy-IO/AppFlowy": {
+"stars": 80788,
+"language": "Dart",
+"license": "AGPL-3.0"
+},
+"caddyserver/caddy": {
+"stars": 80378,
+"language": "Go",
+"license": "Apache-2.0"
+},
+"coder/code-server": {
+"stars": 80137,
+"language": "TypeScript",
+"license": "MIT"
+},
+"eternity4719/HowToLiveBetter": {
+"stars": 79903,
+"language": "HTML",
+"license": "CC-BY-4.0"
+},
+"anuraghazra/github-readme-stats": {
+"stars": 79836,
+"language": "JavaScript",
+"license": "MIT"
+},
+"elastic/elasticsearch": {
+"stars": 79659,
+"language": "Java",
+"license": "NOASSERTION"
+},
+"doocs/advanced-java": {
+"stars": 79193,
+"language": "Java",
+"license": "CC-BY-SA-4.0"
+},
+"tw93/Mole": {
+"stars": 78812,
+"language": "Shell",
+"license": "GPL-3.0"
+},
+"grafana/grafana": {
+"stars": 78686,
+"language": "Go",
+"license": "AGPL-3.0"
+},
+"openai/openai-cookbook": {
+"stars": 78641,
+"language": "Jupyter Notebook",
+"license": "MIT"
+},
+"ZhuLinsen/daily_stock_analysis": {
+"stars": 78542,
+"language": "Python",
+"license": "MIT"
+},
+"redis/redis": {
+"stars": 78120,
+"language": "C",
+"license": "NOASSERTION"
+},
+"tesseract-ocr/tesseract": {
+"stars": 78045,
+"language": "C++",
+"license": "Apache-2.0"
+},
+"jingyaogong/minimind": {
+"stars": 77705,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"chrislgarry/Apollo-11": {
+"stars": 77673,
+"language": "Assembly",
+"license": "NOASSERTION"
+},
+"Fission-AI/OpenSpec": {
+"stars": 77638,
+"language": "TypeScript",
+"license": "MIT"
+},
+"tensorflow/models": {
+"stars": 77616,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"ocornut/imgui": {
+"stars": 77582,
+"language": "C++",
+"license": "MIT"
+},
+"nestjs/nest": {
+"stars": 77352,
+"language": "TypeScript",
+"license": "MIT"
+},
+"nomic-ai/gpt4all": {
+"stars": 77336,
+"language": "C++",
+"license": "MIT"
+},
+"PKUFlyingPig/cs-self-learning": {
+"stars": 77135,
+"language": "HTML",
+"license": "MIT"
+},
+"FortAwesome/Font-Awesome": {
+"stars": 77099,
+"language": "JavaScript",
+"license": "NOASSERTION"
+},
+"python/cpython": {
+"stars": 76940,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"ai-job-search-dev/ai-job-search": {
+"stars": 76831,
+"language": "Python",
+"license": "MIT"
+},
+"openbq-org/OpenBB": {
+"stars": 76798,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"MisterBooo/LeetCodeAnimation": {
+"stars": 76712,
+"language": "Java",
+"license": null
+},
+"binhnguyennus/awesome-scalability": {
+"stars": 76710,
+"language": null,
+"license": "MIT"
+},
+"hiyouga/LlamaFactory": {
+"stars": 76673,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"juliangarnier/anime": {
+"stars": 76320,
+"language": "JavaScript",
+"license": "MIT"
+},
+"apache/superset": {
+"stars": 76089,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"sdmg15/Best-websites-a-programmer-should-visit": {
+"stars": 76081,
+"language": null,
+"license": "MIT"
+},
+"Eugeny/tabby": {
+"stars": 75944,
+"language": "TypeScript",
+"license": "MIT"
+},
+"hindsightai/hindsight": {
+"stars": 75874,
+"language": "Python",
+"license": "MIT"
+},
+"typicode/json-server": {
+"stars": 75753,
+"language": "JavaScript",
+"license": "MIT"
+},
+"enaqx/awesome-react": {
+"stars": 75663,
+"language": null,
+"license": null
+},
+"danielmiessler/SecLists": {
+"stars": 75475,
+"language": "PHP",
+"license": "MIT"
+},
+"HKUDS/CLI-Anything": {
+"stars": 75344,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"shanraisshan/claude-code-best-practice": {
+"stars": 75158,
+"language": "HTML",
+"license": "MIT"
+},
+"thedaviddias/Front-End-Checklist": {
+"stars": 75069,
+"language": "MDX",
+"license": "MIT"
+},
+"asgeirtj/system_prompts_leaks": {
+"stars": 75054,
+"language": "Python",
+"license": "CC0-1.0"
+},
+"fffaraz/awesome-cpp": {
+"stars": 75042,
+"language": null,
+"license": "MIT"
+},
+"josephmisiti/awesome-machine-learning": {
+"stars": 75037,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"twitter/the-algorithm": {
+"stars": 74147,
+"language": "Scala",
+"license": "AGPL-3.0"
+},
+"prakhar1989/awesome-courses": {
+"stars": 73838,
+"language": null,
+"license": null
+},
+"pallets/flask": {
+"stars": 73711,
+"language": "Python",
+"license": "BSD-3-Clause"
+},
+"unionlabs/union": {
+"stars": 73678,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"strapi/strapi": {
+"stars": 73649,
+"language": "TypeScript",
+"license": "NOASSERTION"
+},
+"CompVis/stable-diffusion": {
+"stars": 73630,
+"language": "Jupyter Notebook",
+"license": "NOASSERTION"
+},
+"vuejs/awesome-vue": {
+"stars": 73417,
+"language": null,
+"license": "MIT"
+},
+"dani-garcia/vaultwarden": {
+"stars": 73108,
+"language": "Rust",
+"license": "AGPL-3.0"
+},
+"nektos/act": {
+"stars": 72987,
+"language": "Go",
+"license": "MIT"
+},
+"hakimel/reveal.js": {
+"stars": 72817,
+"language": "JavaScript",
+"license": "MIT"
+},
+"LadybirdBrowser/ladybird": {
+"stars": 72660,
+"language": "Rust",
+"license": "BSD-2-Clause"
+},
+"moby/moby": {
+"stars": 72476,
+"language": "Go",
+"license": "Apache-2.0"
+},
+"concord-net/FlClash": {
+"stars": 72335,
+"language": "Dart",
+"license": "GPL-3.0"
+},
+"docling-project/docling": {
+"stars": 72304,
+"language": "Python",
+"license": "MIT"
+},
+"cline/cline": {
+"stars": 72300,
+"language": "TypeScript",
+"license": "Apache-2.0"
+},
+"protocolbuffers/protobuf": {
+"stars": 72259,
+"language": "C++",
+"license": "NOASSERTION"
+},
+"microsoft/AI-For-Beginners": {
+"stars": 72156,
+"language": "Jupyter Notebook",
+"license": "MIT"
+},
+"Nutlope/hallmark": {
+"stars": 72101,
+"language": "CSS",
+"license": "MIT"
+},
+"ansible/ansible": {
+"stars": 71943,
+"language": "Python",
+"license": "GPL-3.0"
+},
+"FoundationAgents/MetaGPT": {
+"stars": 71844,
+"language": "Python",
+"license": "MIT"
+},
+"NanmiCoder/MediaCrawler": {
+"stars": 71810,
+"language": null,
+"license": null
+},
+"binary-husky/gpt_academic": {
+"stars": 71787,
+"language": "Python",
+"license": "GPL-3.0"
+},
+"byoungd/up": {
+"stars": 71638,
+"language": "JavaScript",
+"license": "NOASSERTION"
+},
+"code-yeongyu/oh-my-openagent": {
+"stars": 71623,
+"language": "TypeScript",
+"license": "NOASSERTION"
+},
+"BurntSushi/ripgrep": {
+"stars": 71282,
+"language": "Rust",
+"license": "Unlicense"
+},
+"daytonaio/daytona": {
+"stars": 71078,
+"language": null,
+"license": null
+},
+"mem0ai/mem0": {
+"stars": 70843,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"swiftlang/swift": {
+"stars": 70763,
+"language": "Swift",
+"license": "Apache-2.0"
+},
+"gorhill/uBlock": {
+"stars": 70458,
+"language": "JavaScript",
+"license": "GPL-3.0"
+},
+"ccch1mneyyy/dsh-Go": {
+"stars": 70312,
+"language": "Dart",
+"license": "AGPL-3.0"
+},
+"FFmpeg/FFmpeg": {
+"stars": 70178,
+"language": "C",
+"license": "NOASSERTION"
+},
+"bilawalsidhu/gods-eye-view": {
+"stars": 69991,
+"language": "JavaScript",
+"license": "NOASSERTION"
+},
+"expressjs/express": {
+"stars": 69823,
+"language": "JavaScript",
+"license": "MIT"
+},
+"Mintplex-Labs/anything-llm": {
+"stars": 69514,
+"language": "JavaScript",
+"license": "MIT"
+},
+"openinterpreter/openinterpreter": {
+"stars": 69118,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"ChrisTitusTech/winutil": {
+"stars": 68796,
+"language": "PowerShell",
+"license": "MIT"
+},
+"HKUDS/DeepTutor": {
+"stars": 68768,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"scikit-learn/scikit-learn": {
+"stars": 68686,
+"language": "Python",
+"license": "BSD-3-Clause"
+},
+"coollabsio/coolify": {
+"stars": 68587,
+"language": "PHP",
+"license": "Apache-2.0"
+},
+"prometheus/prometheus": {
+"stars": 68529,
+"language": "Go",
+"license": "Apache-2.0"
+},
+"2dust/v2rayNG": {
+"stars": 68251,
+"language": "Kotlin",
+"license": "GPL-3.0"
+},
+"base/node": {
+"stars": 68208,
+"language": "Shell",
+"license": "MIT"
+},
+"tashfeenahmed/freellmapi": {
+"stars": 68161,
+"language": "TypeScript",
+"license": "MIT"
+},
+"apache/echarts": {
+"stars": 68025,
+"language": "TypeScript",
+"license": "Apache-2.0"
+},
+"chartjs/Chart.js": {
+"stars": 67902,
+"language": "JavaScript",
+"license": "MIT"
+},
+"sindresorhus/awesome-nodejs": {
+"stars": 67901,
+"language": null,
+"license": "CC0-1.0"
+},
+"labmlai/annotated_deep_learning_paper_implementations": {
+"stars": 67866,
+"language": "Python",
+"license": "MIT"
+},
+"Niko1221/Strata": {
+"stars": 67848,
+"language": "C++",
+"license": "MIT"
+},
+"coreyhaines31/marketingskills": {
+"stars": 67841,
+"language": "JavaScript",
+"license": "MIT"
+},
+"termux/termux-app": {
+"stars": 67658,
+"language": "Java",
+"license": "NOASSERTION"
+},
+"bradtraversy/design-resources-for-developers": {
+"stars": 67638,
+"language": null,
+"license": "MIT"
+},
+"TheAlgorithms/Java": {
+"stars": 67636,
+"language": "Java",
+"license": "MIT"
+},
+"ayghri/i-have-adhd": {
+"stars": 67457,
+"language": "Python",
+"license": "MIT"
+},
+"emilkowalski/skills": {
+"stars": 67432,
+"language": "Markdown",
+"license": "MIT"
+},
+"xtekky/gpt4free": {
+"stars": 67247,
+"language": "Python",
+"license": "GPL-3.0"
+},
+"meta/docusaurus": {
+"stars": 66989,
+"language": "TypeScript",
+"license": "MIT"
+},
+"upstash/context7": {
+"stars": 66826,
+"language": "TypeScript",
+"license": "MIT"
+},
+"alacritty/alacritty": {
+"stars": 66609,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"commaai/openpilot": {
+"stars": 66558,
+"language": "Python",
+"license": "MIT"
+},
+"leonardomso/33-js-concepts": {
+"stars": 66527,
+"language": "JavaScript",
+"license": "MIT"
+},
+"Raphire/Win11Debloat": {
+"stars": 66473,
+"language": "PowerShell",
+"license": "MIT"
+},
+"warpdotdev/warp": {
+"stars": 66397,
+"language": "Rust",
+"license": "AGPL-3.0"
+},
+"kelseyhightower/nocode": {
+"stars": 66299,
+"language": "Dockerfile",
+"license": "Apache-2.0"
+},
+"traefik/traefik": {
+"stars": 66122,
+"language": "Go",
+"license": "MIT"
+},
+"Gathin23/cleanyourtv": {
+"stars": 66075,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"webpack/webpack": {
+"stars": 66039,
+"language": "JavaScript",
+"license": "MIT"
+},
+"scrapy/scrapy": {
+"stars": 65994,
+"language": "Python",
+"license": "BSD-3-Clause"
+},
+"karpathy/nanoGPT": {
+"stars": 65841,
+"language": "Python",
+"license": "MIT"
+},
+"nocodb/nocodb": {
+"stars": 65810,
+"language": "TypeScript",
+"license": "NOASSERTION"
+},
+"kdn251/interviews": {
+"stars": 65560,
+"language": "Java",
+"license": "MIT"
+},
+"ryanoasis/nerd-fonts": {
+"stars": 65541,
+"language": "CSS",
+"license": "NOASSERTION"
+},
+"BerriAI/litellm": {
+"stars": 65534,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"ghostty-org/ghostty": {
+"stars": 65391,
+"language": "Zig",
+"license": "MIT"
+},
+"bilibili/GPT-SoVITS": {
+"stars": 65330,
+"language": "Python",
+"license": "MIT"
+},
+"usememos/memos": {
+"stars": 65245,
+"language": "Go",
+"license": "MIT"
+},
+"virattt/ai-hedge-fund": {
+"stars": 65237,
+"language": "Python",
+"license": "MIT"
+},
+"lydiahallie/javascript-questions": {
+"stars": 65232,
+"language": null,
+"license": "MIT"
+},
+"marktext/marktext": {
+"stars": 65198,
+"language": "TypeScript",
+"license": "MIT"
+},
+"rust-lang/rustlings": {
+"stars": 65140,
+"language": "Rust",
+"license": "MIT"
+},
+"localstack/localstack": {
+"stars": 65078,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"topjohnwu/Magisk": {
+"stars": 65023,
+"language": "Kotlin",
+"license": "GPL-3.0"
+},
+"git/git": {
+"stars": 64909,
+"language": "C",
+"license": "NOASSERTION"
+},
+"withastro/astro": {
+"stars": 64815,
+"language": "TypeScript",
+"license": "NOASSERTION"
+},
+"sansan0/TrendRadar": {
+"stars": 64658,
+"language": "TypeScript",
+"license": "GPL-3.0"
+},
+"tw93/Pake": {
+"stars": 64656,
+"language": "Rust",
+"license": "GPL-3.0"
+},
+"jgraph/drawio-desktop": {
+"stars": 64572,
+"language": "JavaScript",
+"license": "GPL-3.0"
+},
+"makeplane/plane": {
+"stars": 64556,
+"language": "TypeScript",
+"license": "AGPL-3.0"
+},
+"keras-team/keras": {
+"stars": 64528,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"tldr-pages/tldr": {
+"stars": 64501,
+"language": "Markdown",
+"license": "NOASSERTION"
+},
+"ultralytics/ultralytics": {
+"stars": 64476,
+"language": "Python",
+"license": "AGPL-3.0"
+},
+"ChromeDevTools/chrome-devtools-mcp": {
+"stars": 64082,
+"language": "TypeScript",
+"license": "BSD-3-Clause"
+},
+"gsd-build/get-shit-done": {
+"stars": 64014,
+"language": "JavaScript",
+"license": "MIT"
+},
+"boykopovar/AnyPS5": {
+"stars": 63993,
+"language": "C++",
+"license": "GPL-2.0"
+},
+"penpot/penpot": {
+"stars": 63692,
+"language": "Clojure",
+"license": "MPL-2.0"
+},
+"jamiepine/voicebox": {
+"stars": 63455,
+"language": "Python",
+"license": "MIT"
+},
+"socketio/socket.io": {
+"stars": 63310,
+"language": "TypeScript",
+"license": "MIT"
+},
+"pi-hole/pi-hole": {
+"stars": 62972,
+"language": "Shell",
+"license": "NOASSERTION"
+},
+"resume/resume.github.com": {
+"stars": 62905,
+"language": "JavaScript",
+"license": null
+},
+"1c7/chinese-independent-developer": {
+"stars": 62893,
+"language": null,
+"license": null
+},
+"youngyangyang04/leetcode-master": {
+"stars": 62890,
+"language": "Shell",
+"license": null
+},
+"twentyhq/twenty": {
+"stars": 62589,
+"language": "TypeScript",
+"license": "NOASSERTION"
+},
+"Lordog/dive-into-llms": {
+"stars": 62559,
+"language": "Jupyter Notebook",
+"license": null
+},
+"Solido/awesome-flutter": {
+"stars": 62293,
+"language": "Dart",
+"license": null
+},
+"crewAIInc/crewAI": {
+"stars": 62145,
+"language": "Python",
+"license": "MIT"
+},
+"microsoft/autogen": {
+"stars": 62047,
+"language": "Python",
+"license": "CC-BY-4.0"
+},
+"bojieli/ai-agent-book": {
+"stars": 61957,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"sharkdp/bat": {
+"stars": 61950,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"rclone/rclone": {
+"stars": 61884,
+"language": "Go",
+"license": "MIT"
+},
+"pathwaycom/pathway": {
+"stars": 61839,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"rust-unofficial/awesome-rust": {
+"stars": 61778,
+"language": "Rust",
+"license": "CC0-1.0"
+},
+"pocketbase/pocketbase": {
+"stars": 61581,
+"language": "Go",
+"license": "MIT"
+},
+"Imbad0202/academic-research-skills": {
+"stars": 61502,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"karpathy/nanochat": {
+"stars": 61476,
+"language": "Python",
+"license": "MIT"
+},
+"google-research/bert": {
+"stars": 39999,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"google/styleguide": {
+"stars": 39972,
+"language": "Emacs Lisp",
+"license": "NOASSERTION"
+},
+"mattermost/mattermost": {
+"stars": 39934,
+"language": "TypeScript",
+"license": "NOASSERTION"
+},
+"spacedriveapp/spacedrive": {
+"stars": 39926,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"mindsdb/mindshub": {
+"stars": 39922,
+"language": "Makefile",
+"license": "MIT"
+},
+"google/googletest": {
+"stars": 39916,
+"language": "C++",
+"license": "BSD-3-Clause"
+},
+"google-research/google-research": {
+"stars": 39871,
+"language": "Jupyter Notebook",
+"license": "Apache-2.0"
+},
+"rapid7/metasploit-framework": {
+"stars": 39870,
+"language": "Ruby",
+"license": "NOASSERTION"
+},
+"Tencent/WeKnora": {
+"stars": 39843,
+"language": "Go",
+"license": "NOASSERTION"
+},
+"Anil-matcha/Open-Generative-AI": {
+"stars": 39815,
+"language": "JavaScript",
+"license": "MIT"
+},
+"google/langextract": {
+"stars": 39767,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"huiyadanli/RevokeMsgPatcher": {
+"stars": 39758,
+"language": "C#",
+"license": "GPL-3.0"
+},
+"freeCodeCamp/devdocs": {
+"stars": 39747,
+"language": "Ruby",
+"license": "MPL-2.0"
+},
+"RVC-Project/Retrieval-based-Voice-Conversion-WebUI": {
+"stars": 39743,
+"language": "Python",
+"license": "MIT"
+},
+"The-Vibe-Company/quivr": {
+"stars": 39714,
+"language": "Go",
+"license": "MIT"
+},
+"vorssaint/vorssaint-utils": {
+"stars": 39706,
+"language": "Swift",
+"license": "GPL-3.0"
+},
+"google/leveldb": {
+"stars": 39638,
+"language": "C++",
+"license": "BSD-3-Clause"
+},
+"TriliumNext/Trilium": {
+"stars": 39631,
+"language": "TypeScript",
+"license": "AGPL-3.0"
+},
+"stanfordnlp/dspy": {
+"stars": 39624,
+"language": "Python",
+"license": "MIT"
+},
+"bytedance/UI-TARS-desktop": {
+"stars": 39603,
+"language": "TypeScript",
+"license": "Apache-2.0"
+},
+"floodsung/Deep-Learning-Papers-Reading-Roadmap": {
+"stars": 39594,
+"language": "Python",
+"license": null
+},
+"lm-sys/FastChat": {
+"stars": 39547,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"RSSNext/Folo": {
+"stars": 39543,
+"language": "TypeScript",
+"license": "AGPL-3.0"
+},
+"AdguardTeam/AdGuardHome": {
+"stars": 39476,
+"language": "TypeScript",
+"license": "GPL-3.0"
+},
+"xyflow/xyflow": {
+"stars": 39467,
+"language": "TypeScript",
+"license": "MIT"
+},
+"docker/compose": {
+"stars": 39455,
+"language": "Go",
+"license": "Apache-2.0"
+},
+"suno-ai/bark": {
+"stars": 39419,
+"language": "Jupyter Notebook",
+"license": "MIT"
+},
+"CopilotKit/CopilotKit": {
+"stars": 39380,
+"language": "TypeScript",
+"license": "MIT"
+},
+"ueberdosis/tiptap": {
+"stars": 39364,
+"language": "TypeScript",
+"license": "MIT"
+},
+"sqlmapproject/sqlmap": {
+"stars": 39311,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"lapce/lapce": {
+"stars": 39265,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"directus/directus": {
+"stars": 39205,
+"language": "TypeScript",
+"license": "NOASSERTION"
+},
+"PDFMathTranslate/PDFMathTranslate": {
+"stars": 39180,
+"language": "Python",
+"license": "AGPL-3.0"
+},
+"Dokploy/dokploy": {
+"stars": 39167,
+"language": "TypeScript",
+"license": "NOASSERTION"
+},
+"kilimchoi/engineering-blogs": {
+"stars": 39145,
+"language": "Ruby",
+"license": null
+},
+"harness/harness": {
+"stars": 39142,
+"language": "Go",
+"license": "Apache-2.0"
+},
+"gto76/python-cheatsheet": {
+"stars": 39134,
+"language": "Python",
+"license": null
+},
+"servo/servo": {
+"stars": 39096,
+"language": "Rust",
+"license": "MPL-2.0"
+},
+"preactjs/preact": {
+"stars": 39077,
+"language": "JavaScript",
+"license": "MIT"
+},
+"portainer/portainer": {
+"stars": 39061,
+"language": "TypeScript",
+"license": "Zlib"
+},
+"ant-design/ant-design-pro": {
+"stars": 39041,
+"language": "TypeScript",
+"license": "MIT"
+},
+"langfuse/langfuse": {
+"stars": 38940,
+"language": "TypeScript",
+"license": "NOASSERTION"
+},
+"naptha/tesseract.js": {
+"stars": 38912,
+"language": "JavaScript",
+"license": "Apache-2.0"
+},
+"blakeblackshear/frigate": {
+"stars": 38847,
+"language": "Python",
+"license": "MIT"
+},
+"pbatard/rufus": {
+"stars": 38787,
+"language": "C",
+"license": "GPL-3.0"
+},
+"webadderallorg/Recordly": {
+"stars": 38777,
+"language": "TypeScript",
+"license": "AGPL-3.0"
+},
+"httpie/cli": {
+"stars": 38767,
+"language": "Python",
+"license": "BSD-3-Clause"
+},
+"glanceapp/glance": {
+"stars": 38756,
+"language": "Go",
+"license": "AGPL-3.0"
+},
+"Dogfalo/materialize": {
+"stars": 38748,
+"language": "JavaScript",
+"license": "MIT"
+},
+"mpv-player/mpv": {
+"stars": 38728,
+"language": "C",
+"license": "NOASSERTION"
+},
+"chatchat-space/Langchain-Chatchat": {
+"stars": 38720,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"musistudio/claude-code-router": {
+"stars": 38678,
+"language": "TypeScript",
+"license": "MIT"
+},
+"firecracker-microvm/firecracker": {
+"stars": 38665,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"agentscope-ai/QwenPaw": {
+"stars": 38665,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"ItzCrazyKns/Vane": {
+"stars": 38638,
+"language": "TypeScript",
+"license": "MIT"
+},
+"istio/istio": {
+"stars": 38635,
+"language": "Go",
+"license": "Apache-2.0"
+},
+"dotnet/aspnetcore": {
+"stars": 38615,
+"language": "C#",
+"license": "MIT"
+},
+"KnifeLemon/Filee": {
+"stars": 38582,
+"language": "C#",
+"license": "MIT"
+},
+"anthropics/knowledge-work-plugins": {
+"stars": 38546,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"keycloak/keycloak": {
+"stars": 38533,
+"language": "Java",
+"license": "Apache-2.0"
+},
+"khoj-ai/khoj": {
+"stars": 38517,
+"language": "Python",
+"license": "AGPL-3.0"
+},
+"VoltAgent/claude-code-skills": {
+"stars": 38489,
+"language": null,
+"license": "MIT"
+},
+"Flowseal/zapret-discord-youtube": {
+"stars": 38470,
+"language": "Lua",
+"license": "NOASSERTION"
+},
+"microsoft/Data-Science-For-Beginners": {
+"stars": 38467,
+"language": "Jupyter Notebook",
+"license": "MIT"
+},
+"myshell-ai/OpenVoice": {
+"stars": 38465,
+"language": "Python",
+"license": "MIT"
+},
+"huihut/interview": {
+"stars": 38349,
+"language": "C++",
+"license": "NOASSERTION"
+},
+"xinntao/Real-ESRGAN": {
+"stars": 38338,
+"language": "Python",
+"license": "BSD-3-Clause"
+},
+"mouredev/Hello-Python": {
+"stars": 38313,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"vlang/v": {
+"stars": 38292,
+"language": "V",
+"license": "MIT"
+},
+"google-ai-edge/mediapipe": {
+"stars": 38287,
+"language": "C++",
+"license": "Apache-2.0"
+},
+"exacity/deeplearningbook-chinese": {
+"stars": 38217,
+"language": "TeX",
+"license": null
+},
+"block/buzz": {
+"stars": 38200,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"fengdu78/Coursera-ML-AndrewNg-Notes": {
+"stars": 38198,
+"language": "HTML",
+"license": null
+},
+"PKUanonym/REKCARC-TSC-UHT": {
+"stars": 38191,
+"language": "HTML",
+"license": "CC-BY-SA-4.0"
+},
+"PhilJay/MPAndroidChart": {
+"stars": 38173,
+"language": "Kotlin",
+"license": "Apache-2.0"
+},
+"ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code": {
+"stars": 38165,
+"language": null,
+"license": null
+},
+"impress/impress.js": {
+"stars": 38147,
+"language": "JavaScript",
+"license": "MIT"
+},
+"alebcay/awesome-shell": {
+"stars": 38126,
+"language": null,
+"license": "CC0-1.0"
+},
+"anywhere-labs/dsh-desktop": {
+"stars": 38096,
+"language": "TypeScript",
+"license": "MIT"
+},
+"restic/restic": {
+"stars": 38089,
+"language": "Go",
+"license": "BSD-2-Clause"
+},
+"mukul975/Anthropic-Cybersecurity-Skills": {
+"stars": 38005,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"nextcloud/server": {
+"stars": 37996,
+"language": "PHP",
+"license": "AGPL-3.0"
+},
+"Textualize/textual": {
+"stars": 37946,
+"language": "Python",
+"license": "MIT"
+},
+"IceWhaleTech/CasaOS": {
+"stars": 37907,
+"language": "Go",
+"license": "Apache-2.0"
+},
+"agentscope-ai/agentscope": {
+"stars": 37892,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"medusajs/medusa": {
+"stars": 37839,
+"language": "TypeScript",
+"license": "NOASSERTION"
+},
+"FreeCodeCampChina/freecodecamp.cn": {
+"stars": 37789,
+"language": "CSS",
+"license": "NOASSERTION"
+},
+"NervJS/taro": {
+"stars": 37780,
+"language": "TypeScript",
+"license": "NOASSERTION"
+},
+"TencentARC/GFPGAN": {
+"stars": 37732,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"1Panel-dev/1Panel": {
+"stars": 37685,
+"language": "Go",
+"license": "GPL-3.0"
+},
+"denysdovhan/wtfjs": {
+"stars": 37683,
+"language": "JavaScript",
+"license": "WTFPL"
+},
+"DayuanJiang/next-ai-draw-io": {
+"stars": 37669,
+"language": "TypeScript",
+"license": "Apache-2.0"
+},
+"alibaba/arthas": {
+"stars": 37654,
+"language": "Java",
+"license": "Apache-2.0"
+},
+"songquanpeng/one-api": {
+"stars": 37604,
+"language": "JavaScript",
+"license": "MIT"
+},
+"fastify/fastify": {
+"stars": 37557,
+"language": "JavaScript",
+"license": "MIT"
+},
+"RikkaApps/Shizuku": {
+"stars": 37537,
+"language": "Kotlin",
+"license": "Apache-2.0"
+},
+"karpathy/LLM101n": {
+"stars": 37494,
+"language": null,
+"license": null
+},
+"rustfs/rustfs": {
+"stars": 37476,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"yuliskov/SmartTube": {
+"stars": 37463,
+"language": "Java",
+"license": "MIT"
+},
+"utmapp/UTM": {
+"stars": 37442,
+"language": "Swift",
+"license": "Apache-2.0"
+},
+"jaywcjlove/linux-command": {
+"stars": 37432,
+"language": "Markdown",
+"license": "MIT"
+},
+"liquidslr/leetcode-company-wise-problems": {
+"stars": 37424,
+"language": null,
+"license": null
+},
+"permissionlesstech/bitchat": {
+"stars": 37412,
+"language": "Swift",
+"license": "Unlicense"
+},
+"wailsapp/wails": {
+"stars": 37407,
+"language": "Go",
+"license": "MIT"
+},
+"veggiemonk/awesome-docker": {
+"stars": 37405,
+"language": null,
+"license": "Apache-2.0"
+},
+"GorvGoyl/Clone-Wars": {
+"stars": 37392,
+"language": null,
+"license": "AGPL-3.0"
+},
+"markedjs/marked": {
+"stars": 37377,
+"language": "JavaScript",
+"license": "NOASSERTION"
+},
+"huggingface/pytorch-image-models": {
+"stars": 37368,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"LAION-AI/Open-Assistant": {
+"stars": 37337,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"pnpm/pnpm": {
+"stars": 37330,
+"language": "Rust",
+"license": "MIT"
+},
+"jdx/mise": {
+"stars": 37302,
+"language": "Rust",
+"license": "MIT"
+},
+"eugenp/tutorials": {
+"stars": 37295,
+"language": "Java",
+"license": "MIT"
+},
+"openai/gym": {
+"stars": 37231,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"0voice/interview_internal_reference": {
+"stars": 37219,
+"language": "Python",
+"license": null
+},
+"motiondivision/motion": {
+"stars": 37188,
+"language": "TypeScript",
+"license": "MIT"
+},
+"casey/just": {
+"stars": 37185,
+"language": "Rust",
+"license": "CC0-1.0"
+},
+"microsoft/graphrag": {
+"stars": 37181,
+"language": "Python",
+"license": "MIT"
+},
+"satwikkansal/wtfpython": {
+"stars": 37174,
+"language": "Python",
+"license": "WTFPL"
+},
+"solidjs/solid": {
+"stars": 37171,
+"language": "TypeScript",
+"license": "MIT"
+},
+"SillyTavern/SillyTavern": {
+"stars": 37050,
+"language": "JavaScript",
+"license": "AGPL-3.0"
+},
+"meta/astryx": {
+"stars": 37020,
+"language": "TypeScript",
+"license": "MIT"
+},
+"huggingface/agents-course": {
+"stars": 36978,
+"language": "MDX",
+"license": "Apache-2.0"
+},
+"AobingJava/JavaFamily": {
+"stars": 36943,
+"language": null,
+"license": null
+},
+"shadowsocks/shadowsocks-android": {
+"stars": 36900,
+"language": "Kotlin",
+"license": "NOASSERTION"
+},
+"Leey21/awesome-ai-research-writing": {
+"stars": 36883,
+"language": null,
+"license": null
+},
+"MetaCubeX/mihomo": {
+"stars": 36872,
+"language": "Python",
+"license": "MIT"
+},
+"babysor/MockingBird": {
+"stars": 36842,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"gchq/CyberChef": {
+"stars": 36834,
+"language": "JavaScript",
+"license": "Apache-2.0"
+},
+"freestylefly/awesome-gpt-image-2": {
+"stars": 36829,
+"language": "JavaScript",
+"license": "MIT"
+},
+"doocs/leetcode": {
+"stars": 36827,
+"language": "Java",
+"license": "CC-BY-SA-4.0"
+},
+"jax-ml/jax": {
+"stars": 36822,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"FreeCAD/FreeCAD": {
+"stars": 36819,
+"language": "C++",
+"license": "LGPL-2.1"
+},
+"trycua/cua": {
+"stars": 36806,
+"language": "Rust",
+"license": "MIT"
+},
+"zellij-org/zellij": {
+"stars": 36783,
+"language": "Rust",
+"license": "MIT"
+},
+"vxcontrol/pentagi": {
+"stars": 36748,
+"language": "Go",
+"license": "MIT"
+},
+"typeorm/typeorm": {
+"stars": 36727,
+"language": "TypeScript",
+"license": "MIT"
+},
+"seaweedfs/seaweedfs": {
+"stars": 36723,
+"language": "Go",
+"license": "Apache-2.0"
+},
+"continuedev/continue": {
+"stars": 36719,
+"language": "TypeScript",
+"license": "Apache-2.0"
+},
+"hashicorp/vault": {
+"stars": 36697,
+"language": "Go",
+"license": "NOASSERTION"
+},
+"drizzle-team/drizzle-orm": {
+"stars": 36676,
+"language": "TypeScript",
+"license": "Apache-2.0"
+},
+"date-fns/date-fns": {
+"stars": 36670,
+"language": "TypeScript",
+"license": null
+},
+"jqlang/jq": {
+"stars": 36662,
+"language": "C",
+"license": "NOASSERTION"
+},
+"google-research/timesfm": {
+"stars": 36621,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"AgriciDaniel/claude-seo": {
+"stars": 36600,
+"language": "Python",
+"license": "MIT"
+},
+"dgtlmoon/changedetection.io": {
+"stars": 36596,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"hankcs/HanLP": {
+"stars": 36557,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"NandhaKishorM/laya": {
+"stars": 36476,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"qarmin/czkawka": {
+"stars": 36471,
+"language": "Rust",
+"license": "NOASSERTION"
+},
+"formulahendry/955.WLB": {
+"stars": 36453,
+"language": null,
+"license": null
+},
+"open-guides/og-aws": {
+"stars": 36452,
+"language": "Shell",
+"license": "CC-BY-4.0"
+},
+"geekan/HowToLiveLonger": {
+"stars": 36427,
+"language": "HTML",
+"license": "Unlicense"
+},
+"inkonchain/docs": {
+"stars": 36369,
+"language": "MDX",
+"license": null
+},
+"SheetJS/sheetjs": {
+"stars": 36341,
+"language": null,
+"license": "Apache-2.0"
+},
+"inkonchain/node": {
+"stars": 36321,
+"language": "Shell",
+"license": "MIT"
+},
+"CloakHQ/CloakBrowser": {
+"stars": 36315,
+"language": "Python",
+"license": "MIT"
+},
+"zsh-users/zsh-autosuggestions": {
+"stars": 36281,
+"language": "Shell",
+"license": "MIT"
+},
+"reworkd/AgentGPT": {
+"stars": 36265,
+"language": "TypeScript",
+"license": "GPL-3.0"
+},
+"binwiederhier/ntfy": {
+"stars": 36265,
+"language": "Go",
+"license": "Apache-2.0"
+},
+"vercel-labs/agent-skills": {
+"stars": 36232,
+"language": "JavaScript",
+"license": null
+},
+"kovidgoyal/kitty": {
+"stars": 36212,
+"language": "Python",
+"license": "GPL-3.0"
+},
+"ryanhanwu/How-To-Ask-Questions-The-Smart-Way": {
+"stars": 36210,
+"language": "JavaScript",
+"license": "MIT"
+},
+"inkonchain/ink-kit": {
+"stars": 36210,
+"language": "TypeScript",
+"license": "MIT"
+},
+"carbon-app/carbon": {
+"stars": 36161,
+"language": "JavaScript",
+"license": "MIT"
+},
+"refinedev/refine": {
+"stars": 36160,
+"language": "TypeScript",
+"license": "MIT"
+},
+"alan2207/bulletproof-react": {
+"stars": 36152,
+"language": "TypeScript",
+"license": "MIT"
+},
+"qdrant/qdrant": {
+"stars": 36144,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"openai/codex-plugin-cc": {
+"stars": 36116,
+"language": "JavaScript",
+"license": "Apache-2.0"
+},
+"geekxh/hello-algorithm": {
+"stars": 36108,
+"language": "Java",
+"license": null
+},
+"raysan5/raylib": {
+"stars": 36078,
+"language": "C",
+"license": "Zlib"
+},
+"wrong-nebula/sculta": {
+"stars": 36026,
+"language": "Rust",
+"license": "GPL-3.0"
+},
+"lerna/lerna": {
+"stars": 36022,
+"language": "TypeScript",
+"license": "MIT"
+},
+"awesome-foss/awesome-sysadmin": {
+"stars": 36006,
+"language": null,
+"license": "NOASSERTION"
+},
+"slatedocs/slate": {
+"stars": 35955,
+"language": null,
+"license": null
+},
+"esengine/DeepSeek-Reasonix": {
+"stars": 35897,
+"language": "Go",
+"license": "MIT"
+},
+"lissy93/web-check": {
+"stars": 35887,
+"language": "TypeScript",
+"license": "MIT"
+},
+"kuchin/awesome-cto": {
+"stars": 35885,
+"language": null,
+"license": "CC0-1.0"
+},
+"lbjlaq/Antigravity-Manager": {
+"stars": 35825,
+"language": "Rust",
+"license": "NOASSERTION"
+},
+"aristocratos/btop": {
+"stars": 35817,
+"language": "C++",
+"license": "Apache-2.0"
+},
+"airbnb/lottie-android": {
+"stars": 35812,
+"language": "Java",
+"license": "Apache-2.0"
+},
+"XingangPan/DragGAN": {
+"stars": 35804,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"filebrowser/filebrowser": {
+"stars": 35797,
+"language": "Go",
+"license": "Apache-2.0"
+},
+"junegunn/vim-plug": {
+"stars": 35792,
+"language": "Vim Script",
+"license": "MIT"
+},
+"jondot/awesome-react-native": {
+"stars": 35718,
+"language": null,
+"license": null
+},
+"koajs/koa": {
+"stars": 35710,
+"language": "JavaScript",
+"license": "MIT"
+},
+"ocrmypdf/OCRmyPDF": {
+"stars": 35598,
+"language": "Python",
+"license": "MPL-2.0"
+},
+"geekcomputers/Python": {
+"stars": 35552,
+"language": "Python",
+"license": "MIT"
+},
+"opentofu/manifesto": {
+"stars": 35514,
+"language": "HTML",
+"license": "Apache-2.0"
+},
+"github/github-mcp-server": {
+"stars": 35480,
+"language": "Go",
+"license": "MIT"
+},
+"laravel/framework": {
+"stars": 35429,
+"language": "PHP",
+"license": "MIT"
+},
+"typicode/husky": {
+"stars": 35423,
+"language": "JavaScript",
+"license": "MIT"
+},
+"datawhalechina/happy-llm": {
+"stars": 35417,
+"language": "Jupyter Notebook",
+"license": "NOASSERTION"
+},
+"alvarotrigo/fullPage.js": {
+"stars": 35336,
+"language": "JavaScript",
+"license": "GPL-3.0"
+},
+"hiddify/hiddify-app": {
+"stars": 35317,
+"language": "Dart",
+"license": "GPL-3.0"
+},
+"derailed/k9s": {
+"stars": 35313,
+"language": "Go",
+"license": "Apache-2.0"
+},
+"fxsjy/jieba": {
+"stars": 35277,
+"language": "Python",
+"license": "MIT"
+},
+"nothings/stb": {
+"stars": 35264,
+"language": "C",
+"license": "NOASSERTION"
+},
+"sahat/hackathon-starter": {
+"stars": 35262,
+"language": "JavaScript",
+"license": "MIT"
+},
+"davila7/claude-code-templates": {
+"stars": 35178,
+"language": "Python",
+"license": "MIT"
+},
+"huggingface/diffusers": {
+"stars": 35178,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"nativefier/nativefier": {
+"stars": 35158,
+"language": "TypeScript",
+"license": "MIT"
+},
+"backstage/backstage": {
+"stars": 35109,
+"language": "TypeScript",
+"license": "Apache-2.0"
+},
+"NginxProxyManager/nginx-proxy-manager": {
+"stars": 35097,
+"language": "JavaScript",
+"license": "MIT"
+},
+"netty/netty": {
+"stars": 35082,
+"language": "Java",
+"license": "Apache-2.0"
+},
+"MonitorControl/MonitorControl": {
+"stars": 35081,
+"language": "Swift",
+"license": "MIT"
+},
+"waydabber/BetterDisplay": {
+"stars": 35057,
+"language": null,
+"license": null
+},
+"facebookresearch/detectron2": {
+"stars": 35039,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"sorrycc/awesome-javascript": {
+"stars": 35034,
+"language": null,
+"license": null
+},
+"OpenBMB/ChatDev": {
+"stars": 34998,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"TheAlgorithms/C-Plus-Plus": {
+"stars": 34996,
+"language": "C++",
+"license": "MIT"
+},
+"bumptech/glide": {
+"stars": 34991,
+"language": "Java",
+"license": "NOASSERTION"
+},
+"iOfficeAI/AionUi": {
+"stars": 34980,
+"language": "TypeScript",
+"license": "Apache-2.0"
+},
+"Fincept-Corporation/FinceptTerminal": {
+"stars": 34972,
+"language": "C++",
+"license": "AGPL-3.0"
+},
+"zarazhangrui/frontend-slides": {
+"stars": 34964,
+"language": "JavaScript",
+"license": "MIT"
+},
+"balena-io/etcher": {
+"stars": 34964,
+"language": "TypeScript",
+"license": "Apache-2.0"
+},
+"unknwon/the-way-to-go_ZH_CN": {
+"stars": 34962,
+"language": "Go",
+"license": null
+},
+"78/xiaozhi-esp32": {
+"stars": 34947,
+"language": "C++",
+"license": "MIT"
+},
+"xai-org/x-algorithm": {
+"stars": 34918,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"qishibo/AnotherRedisDesktopManager": {
+"stars": 34886,
+"language": "JavaScript",
+"license": "MIT"
+},
+"v2fly/v2ray-core": {
+"stars": 34873,
+"language": "Go",
+"license": "MIT"
+},
+"Twigpine/openclaude": {
+"stars": 34869,
+"language": "TypeScript",
+"license": "NOASSERTION"
+},
+"k3s-io/k3s": {
+"stars": 34792,
+"language": "Go",
+"license": "Apache-2.0"
+},
+"openai/CLIP": {
+"stars": 34751,
+"language": "Jupyter Notebook",
+"license": "MIT"
+},
+"fish-shell/fish-shell": {
+"stars": 34711,
+"language": "Rust",
+"license": "NOASSERTION"
+},
+"microsoft/WSL": {
+"stars": 34706,
+"language": "C++",
+"license": "MIT"
+},
+"CMU-Perceptual-Computing-Lab/openpose": {
+"stars": 34675,
+"language": "C++",
+"license": "NOASSERTION"
+},
+"SeleniumHQ/selenium": {
+"stars": 34674,
+"language": "Java",
+"license": "Apache-2.0"
+},
+"valinet/ExplorerPatcher": {
+"stars": 34612,
+"language": "C",
+"license": "GPL-2.0"
+},
+"garrytan/gbrain": {
+"stars": 34610,
+"language": "TypeScript",
+"license": "MIT"
+},
+"VSCodium/vscodium": {
+"stars": 34594,
+"language": "Shell",
+"license": "MIT"
+},
+"OWASP/CheatSheetSeries": {
+"stars": 34589,
+"language": "JavaScript",
+"license": "CC-BY-SA-4.0"
+},
+"nginx/nginx": {
+"stars": 34589,
+"language": "C",
+"license": "BSD-2-Clause"
+},
+"pmndrs/react-three-fiber": {
+"stars": 34586,
+"language": "TypeScript",
+"license": "MIT"
+},
+"apache/kafka": {
+"stars": 34554,
+"language": "Java",
+"license": "Apache-2.0"
+},
+"shadps4-emu/shadPS4": {
+"stars": 34549,
+"language": "C++",
+"license": "GPL-2.0"
+},
+"BVLC/caffe": {
+"stars": 34537,
+"language": "C++",
+"license": "NOASSERTION"
+},
+"zxing/zxing": {
+"stars": 34413,
+"language": "Java",
+"license": "Apache-2.0"
+},
+"Infisical/infisical": {
+"stars": 34402,
+"language": "TypeScript",
+"license": "NOASSERTION"
+},
+"xitu/gold-miner": {
+"stars": 34366,
+"language": null,
+"license": null
+},
+"python-poetry/poetry": {
+"stars": 34362,
+"language": "Python",
+"license": "MIT"
+},
+"pcottle/learnGitBranching": {
+"stars": 34346,
+"language": "JavaScript",
+"license": "MIT"
+},
+"t8y2/dbx": {
+"stars": 34305,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"tinygrad/tinygrad": {
+"stars": 34295,
+"language": "Python",
+"license": "MIT"
+},
+"pear-devs/pear-desktop": {
+"stars": 34290,
+"language": "TypeScript",
+"license": "MIT"
+},
+"jaredpalmer/formik": {
+"stars": 34285,
+"language": "TypeScript",
+"license": "Apache-2.0"
+},
+"fishaudio/fish-speech": {
+"stars": 34282,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"TheAlgorithms/JavaScript": {
+"stars": 34278,
+"language": "JavaScript",
+"license": "GPL-3.0"
+},
+"ehang-io/nps": {
+"stars": 34259,
+"language": "Go",
+"license": "GPL-3.0"
+},
+"nodejs/node-v0.x-archive": {
+"stars": 34257,
+"language": null,
+"license": null
+},
+"swc-project/swc": {
+"stars": 34232,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"iOfficeAI/OfficeCLI": {
+"stars": 34218,
+"language": "C#",
+"license": "Apache-2.0"
+},
+"lib-pku/libpku": {
+"stars": 34218,
+"language": "TeX",
+"license": null
+},
+"mli/paper-reading": {
+"stars": 34211,
+"language": null,
+"license": "Apache-2.0"
+},
+"lllyasviel/ControlNet": {
+"stars": 34206,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"tokio-rs/tokio": {
+"stars": 34178,
+"language": "Rust",
+"license": "MIT"
+},
+"gethomepage/homepage": {
+"stars": 34175,
+"language": "JavaScript",
+"license": "GPL-3.0"
+},
+"explosion/spaCy": {
+"stars": 34161,
+"language": "Python",
+"license": "MIT"
+},
+"qier222/YesPlayMusic": {
+"stars": 34151,
+"language": "Go",
+"license": "GPL-3.0"
+},
+"topoteretes/cognee": {
+"stars": 34133,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"nicolargo/glances": {
+"stars": 34128,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"SerenityOS/serenity": {
+"stars": 34100,
+"language": "C++",
+"license": "BSD-2-Clause"
+},
+"zenorocha/clipboard.js": {
+"stars": 34059,
+"language": "JavaScript",
+"license": "MIT"
+},
+"carbon-language/carbon-lang": {
+"stars": 34006,
+"language": "C++",
+"license": "NOASSERTION"
+},
+"telegramdesktop/tdesktop": {
+"stars": 33997,
+"language": "C++",
+"license": "GPL-3.0"
+},
+"xkcoding/spring-boot-demo": {
+"stars": 33996,
+"language": "Java",
+"license": "MIT"
+},
+"Yeachan-Heo/oh-my-codex": {
+"stars": 33974,
+"language": "TypeScript",
+"license": "MIT"
+},
+"projectdiscovery/nuclei": {
+"stars": 33967,
+"language": "Go",
+"license": "MIT"
+},
+"vbenjs/vue-vben-admin": {
+"stars": 33961,
+"language": "TypeScript",
+"license": "MIT"
+},
+"testerSunshine/12306": {
+"stars": 33960,
+"language": "Python",
+"license": "MIT"
+},
+"TabbyML/tabby": {
+"stars": 33918,
+"language": "Rust",
+"license": "NOASSERTION"
+},
+"onyx-dot-app/onyx": {
+"stars": 33897,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"BigPizzaV3/CodexPlusPlus": {
+"stars": 33889,
+"language": "Rust",
+"license": "AGPL-3.0"
+},
+"zeroclaw-labs/zeroclaw": {
+"stars": 33885,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"atlassian/react-beautiful-dnd": {
+"stars": 33852,
+"language": "JavaScript",
+"license": "NOASSERTION"
+},
+"bayandin/awesome-awesomeness": {
+"stars": 33851,
+"language": "Ruby",
+"license": null
+},
+"chenfei-wu/TaskMatrix": {
+"stars": 33850,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"0xAX/linux-insides": {
+"stars": 33840,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"lutzroeder/netron": {
+"stars": 33810,
+"language": "JavaScript",
+"license": "MIT"
+},
+"baidu/Unlimited-OCR": {
+"stars": 33802,
+"language": "Python",
+"license": "MIT"
+},
+"halfrost/LeetCode-Go": {
+"stars": 33794,
+"language": "Go",
+"license": "MIT"
+},
+"k1tbyte/Wand-Enhancer": {
+"stars": 33788,
+"language": "C#",
+"license": "Apache-2.0"
+},
+"getzep/graphiti": {
+"stars": 33787,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"google/comprehensive-rust": {
+"stars": 33775,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"numpy/numpy": {
+"stars": 33760,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"jackwener/OpenCLI": {
+"stars": 33726,
+"language": "JavaScript",
+"license": "Apache-2.0"
+},
+"ankitects/anki": {
+"stars": 33663,
+"language": "Rust",
+"license": "NOASSERTION"
+},
+"Zackriya-Solutions/meetily": {
+"stars": 33636,
+"language": "Rust",
+"license": "MIT"
+},
+"decolua/9router": {
+"stars": 33624,
+"language": "JavaScript",
+"license": "MIT"
+},
+"Pythagora-io/gpt-pilot": {
+"stars": 33609,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"alibaba/nacos": {
+"stars": 33595,
+"language": "Java",
+"license": "Apache-2.0"
+},
+"podman-container-tools/podman": {
+"stars": 33587,
+"language": "Go",
+"license": "Apache-2.0"
+},
+"Blankj/AndroidUtilCode": {
+"stars": 33575,
+"language": "Java",
+"license": "Apache-2.0"
+},
+"honojs/hono": {
+"stars": 33574,
+"language": "TypeScript",
+"license": "MIT"
+},
+"ValveSoftware/Proton": {
+"stars": 33561,
+"language": "C++",
+"license": "NOASSERTION"
+},
+"eriklindernoren/ML-From-Scratch": {
+"stars": 33547,
+"language": "Python",
+"license": "MIT"
+},
+"remix-run/remix": {
+"stars": 33532,
+"language": "TypeScript",
+"license": "MIT"
+},
+"XX-net/XX-Net": {
+"stars": 33500,
+"language": "Python",
+"license": null
+},
+"zeromicro/go-zero": {
+"stars": 33483,
+"language": "Go",
+"license": "MIT"
+},
+"alibaba/easyexcel": {
+"stars": 33483,
+"language": "Java",
+"license": "Apache-2.0"
+},
+"surrealdb/surrealdb": {
+"stars": 33479,
+"language": "Rust",
+"license": "NOASSERTION"
+},
+"anoma/anoma": {
+"stars": 33476,
+"language": "Elixir",
+"license": "MIT"
+},
+"shadowsocks/shadowsocks": {
+"stars": 33474,
+"language": "Python",
+"license": null
+},
+"cursor/cursor": {
+"stars": 33424,
+"language": null,
+"license": null
+},
+"hypit-ai/hypit": {
+"stars": 33412,
+"language": "TypeScript",
+"license": "NOASSERTION"
+},
+"hsliuping/TradingAgents-CN": {
+"stars": 33395,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"certbot/certbot": {
+"stars": 33390,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"barry-ran/QtScrcpy": {
+"stars": 33389,
+"language": "C++",
+"license": "Apache-2.0"
+},
+"airbnb/lottie-web": {
+"stars": 33298,
+"language": "JavaScript",
+"license": "MIT"
+},
+"AFNetworking/AFNetworking": {
+"stars": 33297,
+"language": "Objective-C",
+"license": "MIT"
+},
+"mckaywrigley/chatbot-ui": {
+"stars": 33287,
+"language": "TypeScript",
+"license": "MIT"
+},
+"tirth8205/code-review-graph": {
+"stars": 33260,
+"language": "Python",
+"license": "MIT"
+},
+"binarywang/WxJava": {
+"stars": 33244,
+"language": "Java",
+"license": "Apache-2.0"
+},
+"bilibili/ijkplayer": {
+"stars": 33237,
+"language": "C",
+"license": "GPL-2.0"
+},
+"ScrapeGraphAI/Scrapegraph-ai": {
+"stars": 33209,
+"language": "Python",
+"license": "MIT"
+},
+"Johnshall/Shadowrocket-ADBlock-Rules-Forever": {
+"stars": 33143,
+"language": null,
+"license": "NOASSERTION"
+},
+"dandavison/delta": {
+"stars": 33139,
+"language": "Rust",
+"license": "MIT"
+},
+"milind-soni/OpenMausBot": {
+"stars": 33115,
+"language": "TypeScript",
+"license": "Apache-2.0"
+},
+"atuinsh/atuin": {
+"stars": 33079,
+"language": "Rust",
+"license": "MIT"
+},
+"open-mmlab/mmdetection": {
+"stars": 33073,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"ibraheemdev/modern-unix": {
+"stars": 33038,
+"language": null,
+"license": null
+},
+"datawhalechina/self-llm": {
+"stars": 33023,
+"language": "Jupyter Notebook",
+"license": "Apache-2.0"
+},
+"immutable-js/immutable-js": {
+"stars": 33015,
+"language": "TypeScript",
+"license": "MIT"
+},
+"emilk/egui": {
+"stars": 32990,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"jj-vcs/jj": {
+"stars": 32988,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"floating-ui/floating-ui": {
+"stars": 32984,
+"language": "TypeScript",
+"license": "MIT"
+},
+"heydamir/unslop": {
+"stars": 32970,
+"language": "JavaScript",
+"license": "CC-BY-4.0"
+},
+"lovell/sharp": {
+"stars": 32949,
+"language": "JavaScript",
+"license": "Apache-2.0"
+},
+"adobe/brackets": {
+"stars": 32941,
+"language": "JavaScript",
+"license": "MIT"
+},
+"feder-cr/Jobs_Applier_AI_Agent": {
+"stars": 32929,
+"language": "Python",
+"license": "MIT"
+},
+"labstack/echo": {
+"stars": 32924,
+"language": "Go",
+"license": "MIT"
+},
+"kingToolbox/WindTerm": {
+"stars": 32902,
+"language": "C",
+"license": null
+},
+"gulpjs/gulp": {
+"stars": 32892,
+"language": "JavaScript",
+"license": "MIT"
+},
+"The-Run-Philosophy-Organization/run": {
+"stars": 32891,
+"language": null,
+"license": "CC-BY-SA-4.0"
+},
+"SigNoz/signoz": {
+"stars": 32885,
+"language": "TypeScript",
+"license": "NOASSERTION"
+},
+"yewstack/yew": {
+"stars": 32884,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"googleworkspace/cli": {
+"stars": 32875,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"shadowsocks/ShadowsocksX-NG": {
+"stars": 32866,
+"language": "Swift",
+"license": "GPL-3.0"
+},
+"ziadoz/awesome-php": {
+"stars": 32836,
+"language": null,
+"license": "WTFPL"
+},
+"greensock/GSAP": {
+"stars": 32830,
+"language": "JavaScript",
+"license": null
+},
+"deskflow/deskflow": {
+"stars": 32803,
+"language": "C++",
+"license": "GPL-2.0"
+},
+"Ray-lea/Argus": {
+"stars": 32776,
+"language": "Rust",
+"license": "AGPL-3.0"
+},
+"filamentphp/filament": {
+"stars": 32770,
+"language": "PHP",
+"license": "MIT"
+},
+"FujiwaraChoki/MoneyPrinterV2": {
+"stars": 32763,
+"language": "Python",
+"license": "AGPL-3.0"
+},
+"cockroachdb/cockroach": {
+"stars": 32738,
+"language": "Go",
+"license": "NOASSERTION"
+},
+"dream-num/univer": {
+"stars": 32728,
+"language": "TypeScript",
+"license": "Apache-2.0"
+},
+"alchaincyf/huashu-design": {
+"stars": 32703,
+"language": "HTML",
+"license": "MIT"
+},
+"refined-github/refined-github": {
+"stars": 32676,
+"language": "TypeScript",
+"license": "MIT"
+},
+"floci-io/floci": {
+"stars": 32674,
+"language": "Java",
+"license": "MIT"
+},
+"browser-use/video-use": {
+"stars": 32659,
+"language": "Python",
+"license": "MIT"
+},
+"wheresryan22/anatomy": {
+"stars": 32644,
+"language": "JavaScript",
+"license": "MIT"
+},
+"conductor-oss/conductor": {
+"stars": 32606,
+"language": "Java",
+"license": "Apache-2.0"
+},
+"grafana/k6": {
+"stars": 32598,
+"language": "Go",
+"license": "AGPL-3.0"
+},
+"XIU2/TrackersListCollection": {
+"stars": 32578,
+"language": null,
+"license": "GPL-3.0"
+},
+"nautechsystems/nautilus_trader": {
+"stars": 32568,
+"language": "Rust",
+"license": "LGPL-3.0"
+},
+"yunjey/pytorch-tutorial": {
+"stars": 32532,
+"language": "Python",
+"license": "MIT"
+},
+"vercel/swr": {
+"stars": 32498,
+"language": "TypeScript",
+"license": "MIT"
+},
+"beego/beego": {
+"stars": 32480,
+"language": "Go",
+"license": "NOASSERTION"
+},
+"openai/openai-python": {
+"stars": 32461,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"oraios/serena": {
+"stars": 32457,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"meta/rocksdb": {
+"stars": 32439,
+"language": "C++",
+"license": "GPL-2.0"
+},
+"DevToys-app/DevToys": {
+"stars": 32425,
+"language": "C#",
+"license": "MIT"
+},
+"iced-rs/iced": {
+"stars": 32365,
+"language": "Rust",
+"license": "MIT"
+},
+"kubernetes/minikube": {
+"stars": 32314,
+"language": "Go",
+"license": "Apache-2.0"
+},
+"google-research/harness2": {
+"stars": 32301,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"supermemoryai/supermemory": {
+"stars": 32292,
+"language": "TypeScript",
+"license": "MIT"
+},
+"dokku/dokku": {
+"stars": 32285,
+"language": "Go",
+"license": "MIT"
+},
+"microsoft/MS-DOS": {
+"stars": 32253,
+"language": "Assembly",
+"license": "MIT"
+},
+"tobi/qmd": {
+"stars": 32221,
+"language": "TypeScript",
+"license": "MIT"
+},
+"facebookresearch/fairseq": {
+"stars": 32199,
+"language": "Python",
+"license": "MIT"
+},
+"google/material-design-lite": {
+"stars": 32194,
+"language": "HTML",
+"license": "Apache-2.0"
+},
+"jumpserver/jumpserver": {
+"stars": 32176,
+"language": "Python",
+"license": "GPL-3.0"
+},
+"langchain-ai/deepagents": {
+"stars": 32164,
+"language": "Python",
+"license": "MIT"
+},
+"imthenachoman/How-To-Secure-A-Linux-Server": {
+"stars": 32151,
+"language": null,
+"license": "CC-BY-SA-4.0"
+},
+"mantinedev/mantine": {
+"stars": 32141,
+"language": "TypeScript",
+"license": "MIT"
+},
+"abiosoft/colima": {
+"stars": 32133,
+"language": "Go",
+"license": "MIT"
+},
+"hasura/graphql-engine": {
+"stars": 32125,
+"language": "TypeScript",
+"license": "Apache-2.0"
+},
+"alpinejs/alpine": {
+"stars": 32103,
+"language": "HTML",
+"license": "MIT"
+},
+"dragonflydb/dragonfly": {
+"stars": 32090,
+"language": "C++",
+"license": "NOASSERTION"
+},
+"stanford-oval/storm": {
+"stars": 32083,
+"language": "Python",
+"license": "MIT"
+},
+"jivoi/awesome-osint": {
+"stars": 32080,
+"language": null,
+"license": "NOASSERTION"
+},
+"lemomo-ai/lemo-opuscar": {
+"stars": 32067,
+"language": "JavaScript",
+"license": "NOASSERTION"
+},
+"codex-team/editor.js": {
+"stars": 32028,
+"language": "TypeScript",
+"license": "Apache-2.0"
+},
+"gitleaks/gitleaks": {
+"stars": 32026,
+"language": "Go",
+"license": "MIT"
+},
+"donnemartin/interactive-coding-challenges": {
+"stars": 32021,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"netbirdio/netbird": {
+"stars": 32008,
+"language": "Go",
+"license": "NOASSERTION"
+},
+"linexjlin/GPTs": {
+"stars": 31999,
+"language": null,
+"license": null
+},
+"flameshot-org/flameshot": {
+"stars": 31993,
+"language": "C++",
+"license": "GPL-3.0"
+},
+"koreader/koreader": {
+"stars": 31973,
+"language": "Lua",
+"license": "AGPL-3.0"
+},
+"AvaloniaUI/Avalonia": {
+"stars": 31971,
+"language": "C#",
+"license": "MIT"
+},
+"linera-io/linera-protocol": {
+"stars": 31964,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"lizongying/my-tv": {
+"stars": 31948,
+"language": "C",
+"license": null
+},
+"niklasvh/html2canvas": {
+"stars": 31916,
+"language": "TypeScript",
+"license": "MIT"
+},
+"influxdata/influxdb": {
+"stars": 31905,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"iawia002/lux": {
+"stars": 31901,
+"language": "Go",
+"license": "MIT"
+},
+"JunkFood02/Seal": {
+"stars": 31897,
+"language": "Kotlin",
+"license": "GPL-3.0"
+},
+"abhisheknaiidu/awesome-github-profile-readme": {
+"stars": 31887,
+"language": null,
+"license": "CC0-1.0"
+},
+"youhunwl/TVAPP": {
+"stars": 31815,
+"language": "JavaScript",
+"license": "Apache-2.0"
+},
+"Trinea/android-open-project": {
+"stars": 31812,
+"language": null,
+"license": "Apache-2.0"
+},
+"amix/vimrc": {
+"stars": 31780,
+"language": "Vim Script",
+"license": "MIT"
+},
+"openssl/openssl": {
+"stars": 31768,
+"language": "C",
+"license": "Apache-2.0"
+},
+"karpathy/llm.c": {
+"stars": 31765,
+"language": "Cuda",
+"license": "MIT"
+},
+"githubnext/monaspace": {
+"stars": 19989,
+"language": "Shell",
+"license": "OFL-1.1"
+},
+"openai/evals": {
+"stars": 19987,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"genlayerlabs/genlayer-project-boilerplate": {
+"stars": 19986,
+"language": "TypeScript",
+"license": "MIT"
+},
+"nvim-telescope/telescope.nvim": {
+"stars": 19984,
+"language": "Lua",
+"license": "MIT"
+},
+"RunaCapital/awesome-oss-alternatives": {
+"stars": 19969,
+"language": "Python",
+"license": "MIT"
+},
+"Unity-Technologies/ml-agents": {
+"stars": 19968,
+"language": "C#",
+"license": "NOASSERTION"
+},
+"nginx-proxy/nginx-proxy": {
+"stars": 19962,
+"language": "Python",
+"license": "MIT"
+},
+"infinitered/ignite": {
+"stars": 19958,
+"language": "TypeScript",
+"license": "NOASSERTION"
+},
+"simplex-chat/simplex-chat": {
+"stars": 19945,
+"language": "Haskell",
+"license": "AGPL-3.0"
+},
+"tipsy/profile-summary-for-github": {
+"stars": 19943,
+"language": "Vue",
+"license": "Apache-2.0"
+},
+"YunaiV/yudao-cloud": {
+"stars": 19940,
+"language": "Java",
+"license": "MIT"
+},
+"C4illin/ConvertX": {
+"stars": 19913,
+"language": "TypeScript",
+"license": "AGPL-3.0"
+},
+"Jack-Cherish/python-spider": {
+"stars": 19911,
+"language": "Python",
+"license": null
+},
+"mdx-js/mdx": {
+"stars": 19908,
+"language": "JavaScript",
+"license": "MIT"
+},
+"stas00/ml-engineering": {
+"stars": 19907,
+"language": "Python",
+"license": "CC-BY-SA-4.0"
+},
+"openai/tiktoken": {
+"stars": 19903,
+"language": "Python",
+"license": "MIT"
+},
+"nesquena/hermes-webui": {
+"stars": 19890,
+"language": "Python",
+"license": "MIT"
+},
+"brendangregg/FlameGraph": {
+"stars": 19885,
+"language": "Perl",
+"license": null
+},
+"allenai/olmocr": {
+"stars": 19879,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"web3/web3.js": {
+"stars": 19876,
+"language": "TypeScript",
+"license": "NOASSERTION"
+},
+"ReactiveX/RxAndroid": {
+"stars": 19871,
+"language": "Java",
+"license": "Apache-2.0"
+},
+"TGSAN/CMWTAT_Digital_Edition": {
+"stars": 19869,
+"language": "C#",
+"license": "NOASSERTION"
+},
+"KlingAIResearch/LivePortrait": {
+"stars": 19854,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"radix-ui/primitives": {
+"stars": 19854,
+"language": "TypeScript",
+"license": "MIT"
+},
+"dariubs/GoBooks": {
+"stars": 19846,
+"language": "Go",
+"license": null
+},
+"realm/SwiftLint": {
+"stars": 19826,
+"language": "Swift",
+"license": "MIT"
+},
+"docker-mailserver/docker-mailserver": {
+"stars": 19817,
+"language": "Shell",
+"license": "MIT"
+},
+"rocketride-org/rocketride-server": {
+"stars": 19811,
+"language": "Python",
+"license": "MIT"
+},
+"espressif/esp-idf": {
+"stars": 19809,
+"language": "C",
+"license": "Apache-2.0"
+},
+"kvcache-ai/ktransformers": {
+"stars": 19809,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"enzymejs/enzyme": {
+"stars": 19788,
+"language": "JavaScript",
+"license": "MIT"
+},
+"xi-editor/xi-editor": {
+"stars": 19780,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"apollographql/apollo-client": {
+"stars": 19780,
+"language": "TypeScript",
+"license": "MIT"
+},
+"hardikpandya/stop-slop": {
+"stars": 19777,
+"language": null,
+"license": "MIT"
+},
+"uvdesk/community-skeleton": {
+"stars": 19774,
+"language": "CSS",
+"license": "OSL-3.0"
+},
+"qinguoyi/TinyWebServer": {
+"stars": 19773,
+"language": "C++",
+"license": "Apache-2.0"
+},
+"Huanshere/VideoLingo": {
+"stars": 19770,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"magenta/magenta": {
+"stars": 19770,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"ReactiveCocoa/ReactiveCocoa": {
+"stars": 19769,
+"language": "Swift",
+"license": "MIT"
+},
+"trojan-gfw/trojan": {
+"stars": 19741,
+"language": "C++",
+"license": "GPL-3.0"
+},
+"ppy/osu": {
+"stars": 19732,
+"language": "C#",
+"license": "MIT"
+},
+"nndl/nndl": {
+"stars": 19720,
+"language": null,
+"license": null
+},
+"testing-library/react-testing-library": {
+"stars": 19715,
+"language": "JavaScript",
+"license": "MIT"
+},
+"Robbyant/lingbot-map": {
+"stars": 19711,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"unicitynetwork/whitepaper": {
+"stars": 19701,
+"language": "TeX",
+"license": null
+},
+"SnapDrop/snapdrop": {
+"stars": 19700,
+"language": "JavaScript",
+"license": "GPL-3.0"
+},
+"cheat-engine/cheat-engine": {
+"stars": 19694,
+"language": "Pascal",
+"license": null
+},
+"we-promise/sure": {
+"stars": 19678,
+"language": "Ruby",
+"license": "AGPL-3.0"
+},
+"MoienTajik/AspNetCore-Developer-Roadmap": {
+"stars": 19677,
+"language": null,
+"license": null
+},
+"lss233/kirara-ai": {
+"stars": 19676,
+"language": "Python",
+"license": "AGPL-3.0"
+},
+"xiaolai/the-craft-of-selfteaching": {
+"stars": 19673,
+"language": "Jupyter Notebook",
+"license": null
+},
+"mountain-loop/yaak": {
+"stars": 19673,
+"language": "Rust",
+"license": "MIT"
+},
+"lewagon/setup": {
+"stars": 19661,
+"language": "Ruby",
+"license": null
+},
+"fathyb/carbonyl": {
+"stars": 19634,
+"language": "Rust",
+"license": "BSD-3-Clause"
+},
+"iCHAIT/awesome-macOS": {
+"stars": 19620,
+"language": null,
+"license": null
+},
+"golangci/golangci-lint": {
+"stars": 19614,
+"language": "Go",
+"license": "GPL-3.0"
+},
+"google/cadvisor": {
+"stars": 19610,
+"language": "Go",
+"license": "NOASSERTION"
+},
+"fengdu78/lihang-code": {
+"stars": 19606,
+"language": "Jupyter Notebook",
+"license": null
+},
+"mrdbourke/pytorch-deep-learning": {
+"stars": 19598,
+"language": "Jupyter Notebook",
+"license": "MIT"
+},
+"storytold/wordcraft": {
+"stars": 19596,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"browser-use/browser-harness": {
+"stars": 19568,
+"language": "Python",
+"license": "MIT"
+},
+"joke2k/faker": {
+"stars": 19561,
+"language": "Python",
+"license": "MIT"
+},
+"rlabbe/Kalman-and-Bayesian-Filters-in-Python": {
+"stars": 19560,
+"language": "Jupyter Notebook",
+"license": "NOASSERTION"
+},
+"lin-xin/vue-manage-system": {
+"stars": 19557,
+"language": "Vue",
+"license": "MIT"
+},
+"yudai/gotty": {
+"stars": 19551,
+"language": "Go",
+"license": "MIT"
+},
+"JetBrains/compose-multiplatform": {
+"stars": 19542,
+"language": "Kotlin",
+"license": "Apache-2.0"
+},
+"stitionai/devika": {
+"stars": 19538,
+"language": "Python",
+"license": "MIT"
+},
+"nuysoft/Mock": {
+"stars": 19535,
+"language": "JavaScript",
+"license": "NOASSERTION"
+},
+"ShusenTang/Dive-into-DL-PyTorch": {
+"stars": 19528,
+"language": "Jupyter Notebook",
+"license": "Apache-2.0"
+},
+"tj/n": {
+"stars": 19519,
+"language": "Shell",
+"license": "MIT"
+},
+"decaporg/decap-cms": {
+"stars": 19514,
+"language": "JavaScript",
+"license": "MIT"
+},
+"Python-World/python-mini-projects": {
+"stars": 19514,
+"language": "Python",
+"license": "MIT"
+},
+"elysiajs/elysia": {
+"stars": 19511,
+"language": "TypeScript",
+"license": "MIT"
+},
+"afollestad/material-dialogs": {
+"stars": 19506,
+"language": "Kotlin",
+"license": "Apache-2.0"
+},
+"mlc-ai/web-llm": {
+"stars": 19505,
+"language": "TypeScript",
+"license": "Apache-2.0"
+},
+"kkndmetianya/kkndme_tianya": {
+"stars": 19500,
+"language": null,
+"license": null
+},
+"facebookarchive/pop": {
+"stars": 19493,
+"language": "Objective-C++",
+"license": "NOASSERTION"
+},
+"karpathy/micrograd": {
+"stars": 19485,
+"language": "Jupyter Notebook",
+"license": "MIT"
+},
+"Orange-OpenSource/hurl": {
+"stars": 19473,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"Avaiga/taipy": {
+"stars": 19461,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"wulkano/Kap": {
+"stars": 19457,
+"language": "TypeScript",
+"license": "MIT"
+},
+"Rigellute/spotify-tui": {
+"stars": 19453,
+"language": "Rust",
+"license": "MIT"
+},
+"bbfamily/abu": {
+"stars": 19450,
+"language": "Python",
+"license": "GPL-3.0"
+},
+"nari-labs/dia": {
+"stars": 19449,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"kyleneideck/BackgroundMusic": {
+"stars": 19433,
+"language": "C++",
+"license": "GPL-2.0"
+},
+"audacity/audacity": {
+"stars": 19425,
+"language": "C++",
+"license": "NOASSERTION"
+},
+"MustardChef/WSABuilds": {
+"stars": 19423,
+"language": "Python",
+"license": "AGPL-3.0"
+},
+"huggingface/sentence-transformers": {
+"stars": 19419,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"kubernetes/ingress-nginx": {
+"stars": 19413,
+"language": "Go",
+"license": "Apache-2.0"
+},
+"xtool-org/xtool": {
+"stars": 19412,
+"language": "Swift",
+"license": "MIT"
+},
+"docusealco/docuseal": {
+"stars": 19396,
+"language": "Ruby",
+"license": "AGPL-3.0"
+},
+"robbietilton/Compositor": {
+"stars": 19372,
+"language": "Swift",
+"license": "MIT"
+},
+"facebookexperimental/Recoil": {
+"stars": 19372,
+"language": "JavaScript",
+"license": "MIT"
+},
+"DiningFactory/panda-vpn-pro": {
+"stars": 19358,
+"language": null,
+"license": "Apache-2.0"
+},
+"dortania/OpenCore-Legacy-Patcher": {
+"stars": 19347,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"probelabs/goreplay": {
+"stars": 19345,
+"language": "Go",
+"license": "NOASSERTION"
+},
+"fail2ban/fail2ban": {
+"stars": 19328,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"dhg/Skeleton": {
+"stars": 19320,
+"language": "CSS",
+"license": "MIT"
+},
+"tobiasahlin/SpinKit": {
+"stars": 19307,
+"language": "CSS",
+"license": "MIT"
+},
+"flutter/samples": {
+"stars": 19303,
+"language": "Dart",
+"license": "NOASSERTION"
+},
+"wled/WLED": {
+"stars": 19299,
+"language": "C++",
+"license": "EUPL-1.2"
+},
+"Reactive-Extensions/RxJS": {
+"stars": 19295,
+"language": "JavaScript",
+"license": "NOASSERTION"
+},
+"fruitcake/laravel-debugbar": {
+"stars": 19291,
+"language": "PHP",
+"license": "MIT"
+},
+"cocos2d/cocos2d-x": {
+"stars": 19288,
+"language": "C++",
+"license": null
+},
+"shadcn-ui/taxonomy": {
+"stars": 19284,
+"language": "TypeScript",
+"license": "MIT"
+},
+"google/artemis": {
+"stars": 19279,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"pot-app/pot-desktop": {
+"stars": 19273,
+"language": "JavaScript",
+"license": "GPL-3.0"
+},
+"iperov/DeepFaceLab": {
+"stars": 19249,
+"language": "Python",
+"license": "GPL-3.0"
+},
+"FredKSchott/snowpack": {
+"stars": 19247,
+"language": "JavaScript",
+"license": "MIT"
+},
+"compiler-explorer/compiler-explorer": {
+"stars": 19238,
+"language": "TypeScript",
+"license": "BSD-2-Clause"
+},
+"LunarVim/LunarVim": {
+"stars": 19232,
+"language": "Lua",
+"license": "GPL-3.0"
+},
+"keon/awesome-nlp": {
+"stars": 19225,
+"language": null,
+"license": "CC0-1.0"
+},
+"adonisjs/core": {
+"stars": 19211,
+"language": "TypeScript",
+"license": "MIT"
+},
+"tc39/proposals": {
+"stars": 19208,
+"language": null,
+"license": null
+},
+"windmill-labs/windmill": {
+"stars": 19207,
+"language": "Rust",
+"license": "NOASSERTION"
+},
+"nukeop/nuclear": {
+"stars": 19205,
+"language": "TypeScript",
+"license": "AGPL-3.0"
+},
+"ersinkoc/phonebox": {
+"stars": 19204,
+"language": "JavaScript",
+"license": "MIT"
+},
+"lichess-org/lila": {
+"stars": 19186,
+"language": "Scala",
+"license": "AGPL-3.0"
+},
+"hyperapp/hyperapp": {
+"stars": 19185,
+"language": "JavaScript",
+"license": "MIT"
+},
+"BookStackApp/BookStack": {
+"stars": 19183,
+"language": "PHP",
+"license": "MIT"
+},
+"lidge-jun/opencodex": {
+"stars": 19179,
+"language": "TypeScript",
+"license": "MIT"
+},
+"golang-migrate/migrate": {
+"stars": 19178,
+"language": "Go",
+"license": "NOASSERTION"
+},
+"amark/gun": {
+"stars": 19178,
+"language": "JavaScript",
+"license": "NOASSERTION"
+},
+"google-deepmind/mujoco": {
+"stars": 19177,
+"language": "C++",
+"license": "Apache-2.0"
+},
+"gastownhall/gastown": {
+"stars": 19171,
+"language": "Go",
+"license": "MIT"
+},
+"bobeff/open-source-games": {
+"stars": 19170,
+"language": "Python",
+"license": "CC0-1.0"
+},
+"tensorflow/tfjs": {
+"stars": 19158,
+"language": "TypeScript",
+"license": "Apache-2.0"
+},
+"ruffle-rs/ruffle": {
+"stars": 19155,
+"language": "Rust",
+"license": "NOASSERTION"
+},
+"browsh-org/browsh": {
+"stars": 19148,
+"language": "JavaScript",
+"license": "LGPL-2.1"
+},
+"dromara/Sa-Token": {
+"stars": 19137,
+"language": "Java",
+"license": "Apache-2.0"
+},
+"louis-e/arnis": {
+"stars": 19131,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"microsoft/agent-lightning": {
+"stars": 19130,
+"language": "Python",
+"license": "MIT"
+},
+"alyssaxuu/screenity": {
+"stars": 19119,
+"language": "JavaScript",
+"license": "GPL-3.0"
+},
+"eythaann/Seelen-UI": {
+"stars": 19119,
+"language": "Rust",
+"license": "AGPL-3.0"
+},
+"lightgbm-org/LightGBM": {
+"stars": 19113,
+"language": "C++",
+"license": "MIT"
+},
+"you-dont-need/You-Dont-Need-Lodash-Underscore": {
+"stars": 19088,
+"language": "JavaScript",
+"license": "MIT"
+},
+"laoma528/awesome-zhuiju-free": {
+"stars": 19083,
+"language": "JavaScript",
+"license": "CC-BY-4.0"
+},
+"sundowndev/phoneinfoga": {
+"stars": 19079,
+"language": "Go",
+"license": "GPL-3.0"
+},
+"babalae/better-genshin-impact": {
+"stars": 19078,
+"language": "C#",
+"license": "GPL-3.0"
+},
+"vaxilu/x-ui": {
+"stars": 19070,
+"language": "TypeScript",
+"license": "GPL-3.0"
+},
+"antlr/antlr4": {
+"stars": 19065,
+"language": "Java",
+"license": "BSD-3-Clause"
+},
+"state-spaces/mamba": {
+"stars": 19063,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"uNetworking/uWebSockets": {
+"stars": 19039,
+"language": "C++",
+"license": "Apache-2.0"
+},
+"bytecodealliance/wasmtime": {
+"stars": 19033,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"kivy/kivy": {
+"stars": 19028,
+"language": "Python",
+"license": "MIT"
+},
+"railsware/upterm": {
+"stars": 19023,
+"language": "TypeScript",
+"license": "MIT"
+},
+"vxunderground/MalwareSourceCode": {
+"stars": 19020,
+"language": "Assembly",
+"license": null
+},
+"mojs/mojs": {
+"stars": 19013,
+"language": "CoffeeScript",
+"license": "MIT"
+},
+"iii-hq/iii": {
+"stars": 18998,
+"language": "Rust",
+"license": null
+},
+"plotly/plotly.py": {
+"stars": 18998,
+"language": "Python",
+"license": "MIT"
+},
+"reduxjs/reselect": {
+"stars": 18993,
+"language": "TypeScript",
+"license": "MIT"
+},
+"unocss/unocss": {
+"stars": 18993,
+"language": "TypeScript",
+"license": "NOASSERTION"
+},
+"meta/relay": {
+"stars": 18993,
+"language": "Rust",
+"license": "MIT"
+},
+"react/yoga": {
+"stars": 18989,
+"language": "C++",
+"license": "MIT"
+},
+"eggjs/egg": {
+"stars": 18981,
+"language": "TypeScript",
+"license": "MIT"
+},
+"gradle/gradle": {
+"stars": 18980,
+"language": "Groovy",
+"license": "Apache-2.0"
+},
+"UFund-Me/Qbot": {
+"stars": 18951,
+"language": "Jupyter Notebook",
+"license": "MIT"
+},
+"zxwk1998/vue-admin-better": {
+"stars": 18949,
+"language": "Vue",
+"license": "MIT"
+},
+"google/magika": {
+"stars": 18945,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"hellzerg/optimizer": {
+"stars": 18940,
+"language": "C#",
+"license": "GPL-3.0"
+},
+"chaozh/awesome-blockchain-cn": {
+"stars": 18934,
+"language": "JavaScript",
+"license": "Apache-2.0"
+},
+"swoole/swoole-src": {
+"stars": 18932,
+"language": "C++",
+"license": "Apache-2.0"
+},
+"williamfiset/algorithms": {
+"stars": 18928,
+"language": "Java",
+"license": "MIT"
+},
+"ZhongFuCheng3y/athena": {
+"stars": 18917,
+"language": null,
+"license": "Apache-2.0"
+},
+"ymcui/Chinese-LLaMA-Alpaca": {
+"stars": 18916,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"dianping/cat": {
+"stars": 18911,
+"language": "Java",
+"license": "Apache-2.0"
+},
+"kubernetes-sigs/kubespray": {
+"stars": 18908,
+"language": "Jinja",
+"license": "Apache-2.0"
+},
+"amosblomqvist/learnharness": {
+"stars": 18904,
+"language": "TypeScript",
+"license": "AGPL-3.0"
+},
+"gfx-rs/wgpu": {
+"stars": 18899,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"baidu/amis": {
+"stars": 18894,
+"language": "TypeScript",
+"license": "Apache-2.0"
+},
+"adam-golab/react-developer-roadmap": {
+"stars": 18888,
+"language": "JavaScript",
+"license": "NOASSERTION"
+},
+"bgstaal/multipleWindow3dScene": {
+"stars": 18887,
+"language": "JavaScript",
+"license": "MIT"
+},
+"conventional-changelog/commitlint": {
+"stars": 18879,
+"language": "TypeScript",
+"license": "MIT"
+},
+"fastapi/sqlmodel": {
+"stars": 18868,
+"language": "Python",
+"license": "MIT"
+},
+"MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning": {
+"stars": 18867,
+"language": "MATLAB",
+"license": null
+},
+"NVIDIA/Megatron-LM": {
+"stars": 18864,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"NVIDIA-NeMo/Speech": {
+"stars": 18864,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"tiann/iDroid": {
+"stars": 18861,
+"language": "C++",
+"license": "GPL-3.0"
+},
+"tloen/alpaca-lora": {
+"stars": 18858,
+"language": "Jupyter Notebook",
+"license": "Apache-2.0"
+},
+"MemoriLabs/Memori": {
+"stars": 18855,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"gelenmedya/rustyfiles": {
+"stars": 18854,
+"language": "Rust",
+"license": "MIT"
+},
+"j4Uq/TVBoxOSC": {
+"stars": 18851,
+"language": null,
+"license": null
+},
+"wasp-lang/wasp": {
+"stars": 18848,
+"language": "TypeScript",
+"license": "MIT"
+},
+"vuejs/vue-router": {
+"stars": 18848,
+"language": "JavaScript",
+"license": "MIT"
+},
+"sindresorhus/quick-look-plugins": {
+"stars": 18841,
+"language": null,
+"license": null
+},
+"openbot-hub/openbot": {
+"stars": 18820,
+"language": "TypeScript",
+"license": "NOASSERTION"
+},
+"spotify/luigi": {
+"stars": 18815,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"framework7io/framework7": {
+"stars": 18809,
+"language": "JavaScript",
+"license": "MIT"
+},
+"ZJU-LLMs/Foundations-of-LLMs": {
+"stars": 18809,
+"language": null,
+"license": "NOASSERTION"
+},
+"liabru/matter-js": {
+"stars": 18805,
+"language": "JavaScript",
+"license": "MIT"
+},
+"doitsujin/dxvk": {
+"stars": 18794,
+"language": "C++",
+"license": "Zlib"
+},
+"Sycnex/Windows10Debloater": {
+"stars": 18790,
+"language": "PowerShell",
+"license": "MIT"
+},
+"easychen/howto-make-more-money": {
+"stars": 18790,
+"language": "PHP",
+"license": null
+},
+"Tencent/MMKV": {
+"stars": 18786,
+"language": "C++",
+"license": "NOASSERTION"
+},
+"rust-lang/book": {
+"stars": 18784,
+"language": "Rust",
+"license": "NOASSERTION"
+},
+"miloyip/game-programmer": {
+"stars": 18778,
+"language": "Python",
+"license": null
+},
+"Baseflow/PhotoView": {
+"stars": 18776,
+"language": "Java",
+"license": "Apache-2.0"
+},
+"trekhleb/learn-python": {
+"stars": 18776,
+"language": "Python",
+"license": "MIT"
+},
+"HelloZeroNet/ZeroNet": {
+"stars": 18768,
+"language": "JavaScript",
+"license": "NOASSERTION"
+},
+"hemanth/functional-programming-jargon": {
+"stars": 18757,
+"language": "JavaScript",
+"license": "MIT"
+},
+"chiphuyen/aie-book": {
+"stars": 18754,
+"language": "Jupyter Notebook",
+"license": null
+},
+"kitao/pyxel": {
+"stars": 18747,
+"language": "Rust",
+"license": "NOASSERTION"
+},
+"square/picasso": {
+"stars": 18740,
+"language": "Kotlin",
+"license": "Apache-2.0"
+},
+"google-labs-code/stitch-skills": {
+"stars": 18736,
+"language": "TypeScript",
+"license": "Apache-2.0"
+},
+"janeczku/calibre-web": {
+"stars": 18735,
+"language": "Fluent",
+"license": "GPL-3.0"
+},
+"libracoder/kiri": {
+"stars": 18725,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"laramies/theHarvester": {
+"stars": 18724,
+"language": "Python",
+"license": "GPL-2.0"
+},
+"reactos/reactos": {
+"stars": 18710,
+"language": "C",
+"license": "GPL-2.0"
+},
+"meta/hhvm": {
+"stars": 18705,
+"language": "C++",
+"license": "NOASSERTION"
+},
+"xiaolincoder/CS-Base": {
+"stars": 18701,
+"language": null,
+"license": null
+},
+"handlebars-lang/handlebars.js": {
+"stars": 18699,
+"language": "JavaScript",
+"license": "MIT"
+},
+"k2-fsa/OmniVoice": {
+"stars": 18691,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"subquery/subql": {
+"stars": 18690,
+"language": "TypeScript",
+"license": "GPL-3.0"
+},
+"microsoft/AirSim": {
+"stars": 18689,
+"language": "C++",
+"license": "NOASSERTION"
+},
+"ether/etherpad": {
+"stars": 18676,
+"language": "TypeScript",
+"license": "Apache-2.0"
+},
+"getmaxun/maxun": {
+"stars": 18673,
+"language": "TypeScript",
+"license": "AGPL-3.0"
+},
+"pyscript/pyscript": {
+"stars": 18670,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"slackhq/nebula": {
+"stars": 18664,
+"language": "Go",
+"license": "MIT"
+},
+"tusen-ai/naive-ui": {
+"stars": 18651,
+"language": "TypeScript",
+"license": "MIT"
+},
+"sqlc-dev/sqlc": {
+"stars": 18642,
+"language": "Go",
+"license": "MIT"
+},
+"AsyncFuncAI/deepwiki-open": {
+"stars": 18641,
+"language": "Python",
+"license": "MIT"
+},
+"sanic-org/sanic": {
+"stars": 18639,
+"language": "Python",
+"license": "MIT"
+},
+"Diolinux/PhotoGIMP": {
+"stars": 18631,
+"language": "Python",
+"license": "GPL-3.0"
+},
+"meta-llama/llama-cookbook": {
+"stars": 18616,
+"language": "Jupyter Notebook",
+"license": "MIT"
+},
+"vuejs/vitepress": {
+"stars": 18611,
+"language": "TypeScript",
+"license": "MIT"
+},
+"Canner/WrenAI": {
+"stars": 18607,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"chatfire-AI/huobao-drama": {
+"stars": 18605,
+"language": "TypeScript",
+"license": "NOASSERTION"
+},
+"mysqljs/mysql": {
+"stars": 18604,
+"language": "JavaScript",
+"license": "MIT"
+},
+"alibaba/ice": {
+"stars": 18590,
+"language": "TypeScript",
+"license": "MIT"
+},
+"InterviewReady/system-design-resources": {
+"stars": 18584,
+"language": null,
+"license": "GPL-3.0"
+},
+"Automattic/harper": {
+"stars": 18578,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"ardalis/CleanArchitecture": {
+"stars": 18577,
+"language": "C#",
+"license": "MIT"
+},
+"opensandbox-group/OpenSandbox": {
+"stars": 18574,
+"language": "Go",
+"license": "Apache-2.0"
+},
+"nicbarker/clay": {
+"stars": 18574,
+"language": "C",
+"license": "Zlib"
+},
+"muratcankoylan/Agent-Skills-for-Context-Engineering": {
+"stars": 18568,
+"language": "Python",
+"license": "MIT"
+},
+"dotnet/runtime": {
+"stars": 18558,
+"language": "C#",
+"license": "MIT"
+},
+"uikit/uikit": {
+"stars": 18538,
+"language": "HTML",
+"license": "MIT"
+},
+"opf/openproject": {
+"stars": 18535,
+"language": "Ruby",
+"license": "GPL-3.0"
+},
+"perkfly/reverse-interview-zh": {
+"stars": 18531,
+"language": null,
+"license": "NOASSERTION"
+},
+"InstaPy/InstaPy": {
+"stars": 18526,
+"language": "Python",
+"license": "GPL-3.0"
+},
+"jordan-cutler/path-to-senior-engineer-handbook": {
+"stars": 18525,
+"language": null,
+"license": "MIT"
+},
+"LMAX-Exchange/disruptor": {
+"stars": 18519,
+"language": "Java",
+"license": "Apache-2.0"
+},
+"kajisho5/ffmpeg-skill": {
+"stars": 18513,
+"language": "Python",
+"license": "MIT"
+},
+"youzan/vant-weapp": {
+"stars": 18505,
+"language": "JavaScript",
+"license": "MIT"
+},
+"teambit/bit": {
+"stars": 18504,
+"language": "TypeScript",
+"license": "NOASSERTION"
+},
+"bleedline/aimoneyhunter": {
+"stars": 18502,
+"language": null,
+"license": null
+},
+"xming521/WeClone": {
+"stars": 18496,
+"language": "Python",
+"license": "AGPL-3.0"
+},
+"alibaba/weex": {
+"stars": 18486,
+"language": "C++",
+"license": "Apache-2.0"
+},
+"SimplifyJobs/New-Grad-Positions": {
+"stars": 18481,
+"language": null,
+"license": null
+},
+"ftlabs/fastclick": {
+"stars": 18479,
+"language": "HTML",
+"license": "MIT"
+},
+"bmorelli25/Become-A-Full-Stack-Web-Developer": {
+"stars": 18467,
+"language": null,
+"license": "MIT"
+},
+"larksuite/cli": {
+"stars": 18467,
+"language": "Go",
+"license": "MIT"
+},
+"bluesky-social/social-app": {
+"stars": 18466,
+"language": "TypeScript",
+"license": "MIT"
+},
+"algerkong/AlgerMusicPlayer": {
+"stars": 18463,
+"language": "TypeScript",
+"license": "MIT"
+},
+"Tracer-Cloud/opensre": {
+"stars": 18449,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"overleaf/overleaf": {
+"stars": 18447,
+"language": "JavaScript",
+"license": "AGPL-3.0"
+},
+"ujjwalkarn/Machine-Learning-Tutorials": {
+"stars": 18442,
+"language": null,
+"license": "CC0-1.0"
+},
+"langchain-ai/openwiki": {
+"stars": 18441,
+"language": "TypeScript",
+"license": "MIT"
+},
+"Shopify/draggable": {
+"stars": 18439,
+"language": "JavaScript",
+"license": "MIT"
+},
+"tradingview/lightweight-charts": {
+"stars": 18438,
+"language": "TypeScript",
+"license": "Apache-2.0"
+},
+"jantic/DeOldify": {
+"stars": 18436,
+"language": "Python",
+"license": "MIT"
+},
+"labring/sealos": {
+"stars": 18436,
+"language": "Go",
+"license": "NOASSERTION"
+},
+"plotly/plotly.js": {
+"stars": 18435,
+"language": "JavaScript",
+"license": "MIT"
+},
+"google-gemini/gemini-fullstack-langgraph-quickstart": {
+"stars": 18435,
+"language": "Jupyter Notebook",
+"license": "Apache-2.0"
+},
+"arc53/DocsGPT": {
+"stars": 18432,
+"language": "Python",
+"license": "MIT"
+},
+"google/libphonenumber": {
+"stars": 18426,
+"language": "C++",
+"license": "Apache-2.0"
+},
+"darius-khll/golang-developer-roadmap": {
+"stars": 18426,
+"language": null,
+"license": null
+},
+"zhanymkanov/fastapi-best-practices": {
+"stars": 18424,
+"language": null,
+"license": null
+},
+"semgrep/semgrep": {
+"stars": 18421,
+"language": "C",
+"license": "LGPL-2.1"
+},
+"emcie-co/parlant": {
+"stars": 18421,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"DapperLib/Dapper": {
+"stars": 18420,
+"language": "C#",
+"license": "NOASSERTION"
+},
+"langchain-ai/langchainjs": {
+"stars": 18406,
+"language": "TypeScript",
+"license": "MIT"
+},
+"enyo/dropzone": {
+"stars": 18405,
+"language": "JavaScript",
+"license": "NOASSERTION"
+},
+"rowboatlabs/rowboat": {
+"stars": 18404,
+"language": "TypeScript",
+"license": "Apache-2.0"
+},
+"mswjs/msw": {
+"stars": 18404,
+"language": "TypeScript",
+"license": "MIT"
+},
+"Olshansk/interview": {
+"stars": 18401,
+"language": null,
+"license": "WTFPL"
+},
+"VictoriaMetrics/VictoriaMetrics": {
+"stars": 18399,
+"language": "Go",
+"license": "Apache-2.0"
+},
+"gnachman/iTerm2": {
+"stars": 18396,
+"language": "Swift",
+"license": "GPL-2.0"
+},
+"deviantony/docker-elk": {
+"stars": 18384,
+"language": "Shell",
+"license": "MIT"
+},
+"APIJSON/APIJSON": {
+"stars": 18383,
+"language": "Java",
+"license": "NOASSERTION"
+},
+"Prinzhorn/skrollr": {
+"stars": 18376,
+"language": "HTML",
+"license": "MIT"
+},
+"wazuh/wazuh": {
+"stars": 18370,
+"language": "C++",
+"license": "NOASSERTION"
+},
+"nim-lang/Nim": {
+"stars": 18368,
+"language": "Nim",
+"license": "NOASSERTION"
+},
+"pinojs/pino": {
+"stars": 18346,
+"language": "JavaScript",
+"license": "MIT"
+},
+"wangeditor-team/wangEditor": {
+"stars": 18345,
+"language": "TypeScript",
+"license": "MIT"
+},
+"mjmlio/mjml": {
+"stars": 18330,
+"language": "JavaScript",
+"license": "MIT"
+},
+"sumatrapdfreader/sumatrapdf": {
+"stars": 18328,
+"language": "C",
+"license": "GPL-3.0"
+},
+"TheAlgorithms/Go": {
+"stars": 18309,
+"language": "Go",
+"license": "MIT"
+},
+"ionic-team/ionicons": {
+"stars": 18305,
+"language": "TypeScript",
+"license": "MIT"
+},
+"google-gemini/cookbook": {
+"stars": 18302,
+"language": "Jupyter Notebook",
+"license": "Apache-2.0"
+},
+"RightNow-AI/openfang": {
+"stars": 18299,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"Infrasys-AI/AISystem": {
+"stars": 18298,
+"language": "Jupyter Notebook",
+"license": "Apache-2.0"
+},
+"ginuerzh/gost": {
+"stars": 18297,
+"language": "Go",
+"license": "MIT"
+},
+"sczhou/CodeFormer": {
+"stars": 18297,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"jcjohnson/neural-style": {
+"stars": 18274,
+"language": "Lua",
+"license": "MIT"
+},
+"JoeanAmier/TikTokDownloader": {
+"stars": 18272,
+"language": "JavaScript",
+"license": "GPL-3.0"
+},
+"tinygo-org/tinygo": {
+"stars": 18266,
+"language": "Go",
+"license": "NOASSERTION"
+},
+"abseil/abseil-cpp": {
+"stars": 18266,
+"language": "C++",
+"license": "Apache-2.0"
+},
+"google/flexbox-layout": {
+"stars": 18256,
+"language": "Kotlin",
+"license": "Apache-2.0"
+},
+"google/web-starter-kit": {
+"stars": 18255,
+"language": "HTML",
+"license": "Apache-2.0"
+},
+"caronc/apprise": {
+"stars": 18248,
+"language": "Python",
+"license": "BSD-2-Clause"
+},
+"ashishps1/awesome-leetcode-resources": {
+"stars": 18240,
+"language": "Java",
+"license": "GPL-3.0"
+},
+"mahmoud/awesome-python-applications": {
+"stars": 18233,
+"language": "Jupyter Notebook",
+"license": null
+},
+"NixOS/nix": {
+"stars": 18223,
+"language": "C++",
+"license": "LGPL-2.1"
+},
+"avante-corp/avante.nvim": {
+"stars": 18222,
+"language": "Lua",
+"license": "Apache-2.0"
+},
+"InterviewMap/CS-Interview-Knowledge-Map": {
+"stars": 18209,
+"language": null,
+"license": null
+},
+"unixorn/awesome-zsh-plugins": {
+"stars": 18193,
+"language": "Shell",
+"license": "BSD-3-Clause"
+},
+"auth0/node-jsonwebtoken": {
+"stars": 18181,
+"language": "JavaScript",
+"license": "MIT"
+},
+"CopyTranslator/CopyTranslator": {
+"stars": 18173,
+"language": "TypeScript",
+"license": "GPL-2.0"
+},
+"rendercv/rendercv": {
+"stars": 18171,
+"language": "Python",
+"license": "MIT"
+},
+"lllyasviel/style2paints": {
+"stars": 18162,
+"language": "JavaScript",
+"license": "Apache-2.0"
+},
+"GoogleCloudPlatform/generative-ai": {
+"stars": 18159,
+"language": "Jupyter Notebook",
+"license": "Apache-2.0"
+},
+"camel-ai/camel": {
+"stars": 18156,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"bcit-ci/CodeIgniter": {
+"stars": 18143,
+"language": "PHP",
+"license": "MIT"
+},
+"ImageMagick/ImageMagick": {
+"stars": 18139,
+"language": "C",
+"license": "NOASSERTION"
+},
+"so-fancy/diff-so-fancy": {
+"stars": 18138,
+"language": "Perl",
+"license": "MIT"
+},
+"Foundry376/Mailspring": {
+"stars": 18137,
+"language": "TypeScript",
+"license": "GPL-3.0"
+},
+"hydralauncher/hydra": {
+"stars": 18133,
+"language": "Rust",
+"license": "NOASSERTION"
+},
+"Sonarr/Sonarr": {
+"stars": 18131,
+"language": "C#",
+"license": "GPL-3.0"
+},
+"FlashML-org/FreeToken": {
+"stars": 18131,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"tj/git-extras": {
+"stars": 18130,
+"language": "Shell",
+"license": "MIT"
+},
+"LibreTranslate/LibreTranslate": {
+"stars": 18111,
+"language": "Python",
+"license": "AGPL-3.0"
+},
+"mnielsen/neural-networks-and-deep-learning": {
+"stars": 18108,
+"language": null,
+"license": null
+},
+"SnapKit/Masonry": {
+"stars": 18107,
+"language": "Objective-C",
+"license": "MIT"
+},
+"sweetalert2/sweetalert2": {
+"stars": 18105,
+"language": "JavaScript",
+"license": "MIT"
+},
+"ellisonleao/magictools": {
+"stars": 18103,
+"language": "Markdown",
+"license": "MIT"
+},
+"pipecat-ai/pipecat": {
+"stars": 18100,
+"language": "Python",
+"license": "BSD-2-Clause"
+},
+"MiG-NJU/Awesome-Multimodal-Large-Language-Models": {
+"stars": 18097,
+"language": null,
+"license": null
+},
+"upx/upx": {
+"stars": 18088,
+"language": "C++",
+"license": "NOASSERTION"
+},
+"mhinz/vim-galore": {
+"stars": 18088,
+"language": "Vim script",
+"license": "CC-BY-SA-4.0"
+},
+"pytorch/vision": {
+"stars": 18088,
+"language": "Python",
+"license": "BSD-3-Clause"
+},
+"yihui-dev/awesome-opus5-5-videos": {
+"stars": 18087,
+"language": null,
+"license": "MIT"
+},
+"matryer/xbar": {
+"stars": 18086,
+"language": "Go",
+"license": "MIT"
+},
+"statsd/statsd": {
+"stars": 18081,
+"language": "JavaScript",
+"license": "MIT"
+},
+"haoel/leetcode": {
+"stars": 18077,
+"language": "C++",
+"license": null
+},
+"transitive-bullshit/agentic": {
+"stars": 18071,
+"language": "TypeScript",
+"license": "NOASSERTION"
+},
+"ffmpegwasm/ffmpeg.wasm": {
+"stars": 18067,
+"language": "JavaScript",
+"license": "MIT"
+},
+"emotion-js/emotion": {
+"stars": 18066,
+"language": "JavaScript",
+"license": "MIT"
+},
+"verdaccio/verdaccio": {
+"stars": 18060,
+"language": "TypeScript",
+"license": "MIT"
+},
+"AssemblyScript/assemblyscript": {
+"stars": 18059,
+"language": "WebAssembly",
+"license": "Apache-2.0"
+},
+"pybind/pybind11": {
+"stars": 18057,
+"language": "C++",
+"license": "NOASSERTION"
+},
+"erkamyaman/rust-anything": {
+"stars": 18052,
+"language": "Rust",
+"license": "MIT"
+},
+"css-modules/css-modules": {
+"stars": 18045,
+"language": null,
+"license": null
+},
+"asciinema/asciinema": {
+"stars": 18042,
+"language": "Rust",
+"license": "GPL-3.0"
+},
+"espressif/arduino-esp32": {
+"stars": 18032,
+"language": "C++",
+"license": "LGPL-2.1"
+},
+"projectdiscovery/katana": {
+"stars": 18030,
+"language": "Go",
+"license": "MIT"
+},
+"Micropoor/Micro8": {
+"stars": 18029,
+"language": null,
+"license": null
+},
+"rqlite/rqlite": {
+"stars": 18027,
+"language": "Go",
+"license": "MIT"
+},
+"Effect-TS/effect": {
+"stars": 18021,
+"language": "TypeScript",
+"license": "MIT"
+},
+"seedds/nxnative": {
+"stars": 18019,
+"language": "Objective-C",
+"license": "MIT"
+},
+"netchx/netch": {
+"stars": 18013,
+"language": "C#",
+"license": "GPL-3.0"
+},
+"UberGuidoZ/Flipper": {
+"stars": 18007,
+"language": "C",
+"license": "GPL-3.0"
+},
+"OpenRA/OpenRA": {
+"stars": 18002,
+"language": "C#",
+"license": "GPL-3.0"
+},
+"justadudewhohacks/face-api.js": {
+"stars": 17992,
+"language": "TypeScript",
+"license": "MIT"
+},
+"dexteryy/spellbook-of-modern-webdev": {
+"stars": 17986,
+"language": null,
+"license": null
+},
+"rmyndharis/OpenWA": {
+"stars": 17978,
+"language": "TypeScript",
+"license": "MIT"
+},
+"nhn/tui.editor": {
+"stars": 17972,
+"language": "TypeScript",
+"license": "MIT"
+},
+"ben-manes/caffeine": {
+"stars": 17971,
+"language": "Java",
+"license": "Apache-2.0"
+},
+"darkroomengineering/lenis": {
+"stars": 17969,
+"language": "TypeScript",
+"license": "MIT"
+},
+"influxdata/telegraf": {
+"stars": 17968,
+"language": "Go",
+"license": "MIT"
+},
+"apple-aiml-research/ml-stable-diffusion": {
+"stars": 17964,
+"language": "Python",
+"license": "MIT"
+},
+"clauderic/dnd-kit": {
+"stars": 17962,
+"language": "TypeScript",
+"license": "MIT"
+},
+"vim-airline/vim-airline": {
+"stars": 17956,
+"language": "Vim Script",
+"license": "MIT"
+},
+"getlantern/download": {
+"stars": 17953,
+"language": null,
+"license": null
+},
+"Mikoto10032/DeepLearning": {
+"stars": 17950,
+"language": "Jupyter Notebook",
+"license": "Apache-2.0"
+},
+"denisidoro/navi": {
+"stars": 17949,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"GoogleChrome/chrome-extensions-samples": {
+"stars": 17931,
+"language": "JavaScript",
+"license": "Apache-2.0"
+},
+"oblador/react-native-vector-icons": {
+"stars": 17928,
+"language": "TypeScript",
+"license": "MIT"
+},
+"gztchan/awesome-design": {
+"stars": 17927,
+"language": null,
+"license": null
+},
+"microsoft/mcp-for-beginners": {
+"stars": 17924,
+"language": "Python",
+"license": "MIT"
+},
+"zincsearch/zincsearch": {
+"stars": 17912,
+"language": "Go",
+"license": "NOASSERTION"
+},
+"phil-opp/blog_os": {
+"stars": 17912,
+"language": "HTML",
+"license": "Apache-2.0"
+},
+"OpenEmu/OpenEmu": {
+"stars": 17906,
+"language": "Swift",
+"license": null
+},
+"academicpages/academicpages.github.io": {
+"stars": 17901,
+"language": "SCSS",
+"license": "MIT"
+},
+"official-stockfish/Stockfish": {
+"stars": 17899,
+"language": "C++",
+"license": "GPL-3.0"
+},
+"JacksonTian/fks": {
+"stars": 17891,
+"language": "JavaScript",
+"license": null
+},
+"pallets/click": {
+"stars": 17890,
+"language": "Python",
+"license": "BSD-3-Clause"
+},
+"transact-rs/sqlx": {
+"stars": 17889,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"itwanger/toBeBetterJavaer": {
+"stars": 17887,
+"language": "Java",
+"license": null
+},
+"bol-van/zapret": {
+"stars": 17881,
+"language": "C",
+"license": null
+},
+"forezp/SpringCloudLearning": {
+"stars": 17877,
+"language": "Java",
+"license": null
+},
+"elayadesign/ai-design-skills": {
+"stars": 17875,
+"language": "Python",
+"license": "MIT"
+},
+"bcicen/ctop": {
+"stars": 17863,
+"language": "Go",
+"license": "MIT"
+},
+"NLP-LOVE/ML-NLP": {
+"stars": 17859,
+"language": "Jupyter Notebook",
+"license": null
+},
+"ZLMediaKit/ZLMediaKit": {
+"stars": 17855,
+"language": "C++",
+"license": "NOASSERTION"
+},
+"xpzouying/xiaohongshu-mcp": {
+"stars": 17854,
+"language": "Go",
+"license": "Apache-2.0"
+},
+"twitter/twemoji": {
+"stars": 17849,
+"language": "HTML",
+"license": "MIT"
+},
+"rui314/mold": {
+"stars": 17845,
+"language": "Rust",
+"license": "MIT"
+},
+"free-nodes/clashfree": {
+"stars": 17832,
+"language": null,
+"license": null
+},
+"uber-go/guide": {
+"stars": 17831,
+"language": "Makefile",
+"license": "Apache-2.0"
+},
+"nosir/cleave.js": {
+"stars": 17820,
+"language": "JavaScript",
+"license": "Apache-2.0"
+},
+"swagger-api/swagger-codegen": {
+"stars": 17808,
+"language": "Mustache",
+"license": "Apache-2.0"
+},
+"IDEA-Research/Grounded-Segment-Anything": {
+"stars": 17807,
+"language": "Jupyter Notebook",
+"license": "Apache-2.0"
+},
+"reactnativecn/react-native-guide": {
+"stars": 17801,
+"language": null,
+"license": null
+},
+"leon-ai/leon": {
+"stars": 17798,
+"language": "TypeScript",
+"license": "MIT"
+},
+"microsoft/data-formulator": {
+"stars": 17789,
+"language": "Python",
+"license": "MIT"
+},
+"Wan-Video/Wan2.1": {
+"stars": 17778,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"bkaradzic/bgfx": {
+"stars": 17769,
+"language": "C++",
+"license": "BSD-2-Clause"
+},
+"deepseek-ai/Janus": {
+"stars": 17769,
+"language": "Python",
+"license": "MIT"
+},
+"Mikubill/sd-webui-controlnet": {
+"stars": 17769,
+"language": "Python",
+"license": "GPL-3.0"
+},
+"aspnetboilerplate/aspnetboilerplate": {
+"stars": 11999,
+"language": "C#",
+"license": "MIT"
+},
+"libevent/libevent": {
+"stars": 11995,
+"language": "C",
+"license": "NOASSERTION"
+},
+"speechbrain/speechbrain": {
+"stars": 11994,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"dzenbot/DZNEmptyDataSet": {
+"stars": 11989,
+"language": "Objective-C",
+"license": "MIT"
+},
+"zaidmukaddam/scira": {
+"stars": 11988,
+"language": "TypeScript",
+"license": "AGPL-3.0"
+},
+"BigBodyCobain/Shadowbroker": {
+"stars": 11986,
+"language": "Python",
+"license": "AGPL-3.0"
+},
+"instantX-research/InstantID": {
+"stars": 11985,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"Jack-Cherish/PythonPark": {
+"stars": 11983,
+"language": "Python",
+"license": null
+},
+"coil-kt/coil": {
+"stars": 11981,
+"language": "Kotlin",
+"license": "Apache-2.0"
+},
+"0xJacky/nginx-ui": {
+"stars": 11980,
+"language": "Go",
+"license": "AGPL-3.0"
+},
+"oso95/scroll-world": {
+"stars": 11978,
+"language": "JavaScript",
+"license": "MIT"
+},
+"jd-opensource/joyagent-jdgenie": {
+"stars": 11974,
+"language": "Java",
+"license": "Apache-2.0"
+},
+"EmbraceAGI/awesome-chatgpt-zh": {
+"stars": 11974,
+"language": "Python",
+"license": "MIT"
+},
+"AgriciDaniel/claude-ads": {
+"stars": 11968,
+"language": "Python",
+"license": "MIT"
+},
+"meolu/walle-web": {
+"stars": 11966,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"notionnext-org/NotionNext": {
+"stars": 11963,
+"language": "JavaScript",
+"license": "MIT"
+},
+"karma-runner/karma": {
+"stars": 11962,
+"language": "JavaScript",
+"license": "MIT"
+},
+"facebookresearch/dinov3": {
+"stars": 11961,
+"language": "Jupyter Notebook",
+"license": "NOASSERTION"
+},
+"offa/android-foss": {
+"stars": 11960,
+"language": "Python",
+"license": "GPL-3.0"
+},
+"MagicStack/uvloop": {
+"stars": 11959,
+"language": "Cython",
+"license": "Apache-2.0"
+},
+"cobusgreyling/loop-engineering": {
+"stars": 11957,
+"language": "TypeScript",
+"license": "MIT"
+},
+"nightwatchjs/nightwatch": {
+"stars": 11955,
+"language": "JavaScript",
+"license": "MIT"
+},
+"nasa/fprime": {
+"stars": 11954,
+"language": "C++",
+"license": "Apache-2.0"
+},
+"faker-ruby/faker": {
+"stars": 11949,
+"language": "Ruby",
+"license": "MIT"
+},
+"shirou/gopsutil": {
+"stars": 11949,
+"language": "Go",
+"license": "NOASSERTION"
+},
+"Shopify/liquid": {
+"stars": 11940,
+"language": "Ruby",
+"license": "MIT"
+},
+"betaflight/betaflight": {
+"stars": 11936,
+"language": "C",
+"license": "GPL-3.0"
+},
+"fuzhengwei/CodeGuide": {
+"stars": 11931,
+"language": "Shell",
+"license": "Apache-2.0"
+},
+"BeehiveInnovations/pal-mcp-server": {
+"stars": 11930,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"facebookresearch/seamless_communication": {
+"stars": 11927,
+"language": "Jupyter Notebook",
+"license": "NOASSERTION"
+},
+"trimstray/test-your-sysadmin-skills": {
+"stars": 11920,
+"language": null,
+"license": "MIT"
+},
+"gravitl/netmaker": {
+"stars": 11918,
+"language": "Go",
+"license": "NOASSERTION"
+},
+"havenicec/google-qr-sms-helper": {
+"stars": 11914,
+"language": "JavaScript",
+"license": "MIT"
+},
+"h2oai/h2ogpt": {
+"stars": 11912,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"libvips/libvips": {
+"stars": 11908,
+"language": "C",
+"license": "LGPL-2.1"
+},
+"yahoo/CMAK": {
+"stars": 11906,
+"language": "Scala",
+"license": "Apache-2.0"
+},
+"developit/mitt": {
+"stars": 11904,
+"language": "TypeScript",
+"license": "MIT"
+},
+"go-shiori/shiori": {
+"stars": 11902,
+"language": "Go",
+"license": "MIT"
+},
+"omnigent-ai/omnigent": {
+"stars": 11899,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"akiran/react-slick": {
+"stars": 11898,
+"language": "JavaScript",
+"license": "MIT"
+},
+"devicons/devicon": {
+"stars": 11897,
+"language": "CSS",
+"license": "MIT"
+},
+"mehdihadeli/awesome-software-architecture": {
+"stars": 11896,
+"language": "TypeScript",
+"license": "CC0-1.0"
+},
+"MorpheApp/morphe-manager": {
+"stars": 11892,
+"language": "Kotlin",
+"license": "GPL-3.0"
+},
+"febobo/web-interview": {
+"stars": 11891,
+"language": null,
+"license": null
+},
+"pressly/goose": {
+"stars": 11890,
+"language": "Go",
+"license": "NOASSERTION"
+},
+"quic-go/quic-go": {
+"stars": 11888,
+"language": "Go",
+"license": "MIT"
+},
+"quickwit-oss/quickwit": {
+"stars": 11887,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"chjj/blessed": {
+"stars": 11881,
+"language": "JavaScript",
+"license": "NOASSERTION"
+},
+"allenai/allennlp": {
+"stars": 11880,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"reactjs/react.dev": {
+"stars": 11880,
+"language": "JavaScript",
+"license": "CC-BY-4.0"
+},
+"nicobailon/visual-explainer": {
+"stars": 11879,
+"language": "JavaScript",
+"license": "MIT"
+},
+"docker-archive-public/docker.labs": {
+"stars": 11879,
+"language": "PHP",
+"license": "Apache-2.0"
+},
+"pi-hole/docker-pi-hole": {
+"stars": 11873,
+"language": "Shell",
+"license": "NOASSERTION"
+},
+"YiiGuxing/TranslationPlugin": {
+"stars": 11872,
+"language": "Kotlin",
+"license": "MIT"
+},
+"greatghoul/remote-working": {
+"stars": 11867,
+"language": "Ruby",
+"license": "MIT"
+},
+"trailhq/Trail-Code": {
+"stars": 11864,
+"language": "TypeScript",
+"license": "MIT"
+},
+"IBM/plex": {
+"stars": 11859,
+"language": "CSS",
+"license": "OFL-1.1"
+},
+"typestack/class-validator": {
+"stars": 11858,
+"language": "TypeScript",
+"license": "MIT"
+},
+"google/osv-scanner": {
+"stars": 11856,
+"language": "Go",
+"license": "Apache-2.0"
+},
+"pallets/jinja": {
+"stars": 11856,
+"language": "Python",
+"license": "BSD-3-Clause"
+},
+"Narcooo/inkos": {
+"stars": 11855,
+"language": "TypeScript",
+"license": "AGPL-3.0"
+},
+"alexjc/neural-enhance": {
+"stars": 11854,
+"language": "Python",
+"license": "AGPL-3.0"
+},
+"NetEase/pomelo": {
+"stars": 11851,
+"language": "JavaScript",
+"license": "MIT"
+},
+"qubvel-org/segmentation_models.pytorch": {
+"stars": 11851,
+"language": "Python",
+"license": "MIT"
+},
+"pwxcoo/chinese-xinhua": {
+"stars": 11847,
+"language": "Python",
+"license": "MIT"
+},
+"simonw/datasette": {
+"stars": 11847,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"Nasiko-Labs/nasiko": {
+"stars": 11845,
+"language": "Rust",
+"license": "NOASSERTION"
+},
+"Tencent/VasSonic": {
+"stars": 11841,
+"language": "Java",
+"license": "NOASSERTION"
+},
+"LuckyPennySoftware/MediatR": {
+"stars": 11840,
+"language": "C#",
+"license": "NOASSERTION"
+},
+"henrypp/memreduct": {
+"stars": 11839,
+"language": "C",
+"license": "GPL-3.0"
+},
+"summernote/summernote": {
+"stars": 11837,
+"language": "JavaScript",
+"license": "MIT"
+},
+"go-resty/resty": {
+"stars": 11836,
+"language": "Go",
+"license": "MIT"
+},
+"statsmodels/statsmodels": {
+"stars": 11833,
+"language": "Python",
+"license": "BSD-3-Clause"
+},
+"fluxerapp/fluxer": {
+"stars": 11833,
+"language": "TypeScript",
+"license": "AGPL-3.0"
+},
+"tj/co": {
+"stars": 11822,
+"language": "JavaScript",
+"license": "MIT"
+},
+"Matt-Esch/virtual-dom": {
+"stars": 11821,
+"language": "JavaScript",
+"license": "MIT"
+},
+"mjhea0/awesome-fastapi": {
+"stars": 11820,
+"language": null,
+"license": "CC0-1.0"
+},
+"didi/LogicFlow": {
+"stars": 11820,
+"language": "TypeScript",
+"license": "Apache-2.0"
+},
+"xykt/IPQuality": {
+"stars": 11818,
+"language": "Shell",
+"license": "NOASSERTION"
+},
+"iam-veeramalla/aws-devops-zero-to-hero": {
+"stars": 11817,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"PipedreamHQ/pipedream": {
+"stars": 11814,
+"language": "JavaScript",
+"license": "NOASSERTION"
+},
+"qutebrowser/qutebrowser": {
+"stars": 11810,
+"language": "Python",
+"license": "GPL-3.0"
+},
+"chaitin/xray": {
+"stars": 11810,
+"language": "Vue",
+"license": "NOASSERTION"
+},
+"pestphp/pest": {
+"stars": 11809,
+"language": "PHP",
+"license": "MIT"
+},
+"WordPress/gutenberg": {
+"stars": 11809,
+"language": "TypeScript",
+"license": "NOASSERTION"
+},
+"milesial/Pytorch-UNet": {
+"stars": 11808,
+"language": "Python",
+"license": "GPL-3.0"
+},
+"wenzhixin/bootstrap-table": {
+"stars": 11806,
+"language": "JavaScript",
+"license": "MIT"
+},
+"openresty/lua-nginx-module": {
+"stars": 11806,
+"language": "C",
+"license": null
+},
+"phobal/ivideo": {
+"stars": 11806,
+"language": "JavaScript",
+"license": "MIT"
+},
+"dontbesilent2025/dbskill": {
+"stars": 11803,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"Nozbe/WatermelonDB": {
+"stars": 11803,
+"language": "JavaScript",
+"license": "MIT"
+},
+"homer-dashboard/homer": {
+"stars": 11800,
+"language": "Vue",
+"license": "Apache-2.0"
+},
+"Miserlou/Zappa": {
+"stars": 11799,
+"language": "Python",
+"license": "MIT"
+},
+"xmartlabs/Eureka": {
+"stars": 11799,
+"language": "Swift",
+"license": "MIT"
+},
+"Lightricks/LTX-Video": {
+"stars": 11798,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"cleanlab/cleanlab": {
+"stars": 11797,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"NielsRogge/Transformers-Tutorials": {
+"stars": 11797,
+"language": "Jupyter Notebook",
+"license": "MIT"
+},
+"ludwig-ai/ludwig": {
+"stars": 11794,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"SigmaHQ/sigma": {
+"stars": 11790,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"JOYCEQL/magic-resume": {
+"stars": 11790,
+"language": "TypeScript",
+"license": "NOASSERTION"
+},
+"RelaxedJS/ReLaXed": {
+"stars": 11789,
+"language": "JavaScript",
+"license": "ISC"
+},
+"rougier/scientific-visualization-book": {
+"stars": 11785,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"owncast/owncast": {
+"stars": 11779,
+"language": "Go",
+"license": "MIT"
+},
+"grafana/pyroscope": {
+"stars": 11770,
+"language": "Go",
+"license": "AGPL-3.0"
+},
+"ccampbell/mousetrap": {
+"stars": 11767,
+"language": "JavaScript",
+"license": "Apache-2.0"
+},
+"thedevdojo/voyager": {
+"stars": 11766,
+"language": "PHP",
+"license": "MIT"
+},
+"moonshine-ai/moonshine": {
+"stars": 11766,
+"language": "C++",
+"license": "NOASSERTION"
+},
+"miqdadbadjuber/anti-slop": {
+"stars": 11766,
+"language": "Python",
+"license": "MIT"
+},
+"File-New-Project/EarTrumpet": {
+"stars": 11764,
+"language": "C#",
+"license": "NOASSERTION"
+},
+"BrasilAPI/BrasilAPI": {
+"stars": 11763,
+"language": "JavaScript",
+"license": "MIT"
+},
+"yairm210/Unciv": {
+"stars": 11763,
+"language": "Kotlin",
+"license": "MPL-2.0"
+},
+"hua1995116/awesome-ai-painting": {
+"stars": 11760,
+"language": null,
+"license": null
+},
+"knownsec/404StarLink": {
+"stars": 11760,
+"language": null,
+"license": null
+},
+"Tianyu199509/DeskBox": {
+"stars": 11758,
+"language": "C#",
+"license": "GPL-3.0"
+},
+"siderolabs/talos": {
+"stars": 11757,
+"language": "Go",
+"license": "MPL-2.0"
+},
+"oz123/awesome-c": {
+"stars": 11757,
+"language": null,
+"license": "CC-BY-SA-4.0"
+},
+"Sjj1024/PakePlus-Android": {
+"stars": 11751,
+"language": "Lua",
+"license": "MIT"
+},
+"hmemcpy/milewski-ctfp-pdf": {
+"stars": 11750,
+"language": "TeX",
+"license": "NOASSERTION"
+},
+"ctgk/PRML": {
+"stars": 11746,
+"language": "Jupyter Notebook",
+"license": "MIT"
+},
+"spectreconsole/spectre.console": {
+"stars": 11746,
+"language": "C#",
+"license": "MIT"
+},
+"jayphelps/git-blame-someone-else": {
+"stars": 11741,
+"language": "Shell",
+"license": "MIT"
+},
+"1995parham/github-do-not-ban-us": {
+"stars": 11739,
+"language": "JavaScript",
+"license": null
+},
+"kyutai-labs/moshi": {
+"stars": 11738,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"liupan1890/aliyunpan": {
+"stars": 11738,
+"language": "TypeScript",
+"license": null
+},
+"github/copilot.vim": {
+"stars": 11736,
+"language": "Vim Script",
+"license": "NOASSERTION"
+},
+"jnv/lists": {
+"stars": 11731,
+"language": null,
+"license": "CC0-1.0"
+},
+"tachyons-css/tachyons": {
+"stars": 11731,
+"language": "CSS",
+"license": "MIT"
+},
+"maaslalani/slides": {
+"stars": 11726,
+"language": "Go",
+"license": "MIT"
+},
+"deniscerri/ytdlnis": {
+"stars": 11724,
+"language": "Kotlin",
+"license": "GPL-3.0"
+},
+"bytedance/UI-TARS": {
+"stars": 11717,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"jessepollak/card": {
+"stars": 11712,
+"language": "SCSS",
+"license": "MIT"
+},
+"mui/base-ui": {
+"stars": 11711,
+"language": "TypeScript",
+"license": "MIT"
+},
+"recloudstream/cloudstream": {
+"stars": 11710,
+"language": "Kotlin",
+"license": "GPL-3.0"
+},
+"moovweb/gvm": {
+"stars": 11707,
+"language": "Shell",
+"license": "MIT"
+},
+"tensorzero/tensorzero": {
+"stars": 11704,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"screetsec/TheFatRat": {
+"stars": 11704,
+"language": "C",
+"license": "GPL-3.0"
+},
+"luin/medis": {
+"stars": 11704,
+"language": "JavaScript",
+"license": "MIT"
+},
+"venera-app/venera": {
+"stars": 11703,
+"language": "Dart",
+"license": "GPL-3.0"
+},
+"Dr-TSNG/ZygiskNext": {
+"stars": 11689,
+"language": "C",
+"license": null
+},
+"frank-lam/fullstack-tutorial": {
+"stars": 11689,
+"language": "Java",
+"license": null
+},
+"1N3/Sn1per": {
+"stars": 11685,
+"language": "Shell",
+"license": "NOASSERTION"
+},
+"ekzhang/bore": {
+"stars": 11684,
+"language": "Rust",
+"license": "MIT"
+},
+"jdan/98.css": {
+"stars": 11682,
+"language": "CSS",
+"license": "MIT"
+},
+"aurelia/framework": {
+"stars": 11681,
+"language": "TypeScript",
+"license": "MIT"
+},
+"LightTable/LightTable": {
+"stars": 11680,
+"language": "Clojure",
+"license": "MIT"
+},
+"Tencent/wcdb": {
+"stars": 11680,
+"language": "C",
+"license": "NOASSERTION"
+},
+"Tim9Liu9/TimLiu-iOS": {
+"stars": 11674,
+"language": null,
+"license": "GPL-3.0"
+},
+"blacklanternsecurity/bbot": {
+"stars": 11673,
+"language": "Python",
+"license": "AGPL-3.0"
+},
+"cp-algorithms/cp-algorithms": {
+"stars": 11667,
+"language": "Python",
+"license": "CC-BY-SA-4.0"
+},
+"IdreesInc/Monocraft": {
+"stars": 11664,
+"language": "Python",
+"license": "OFL-1.1"
+},
+"leanote/leanote": {
+"stars": 11661,
+"language": "JavaScript",
+"license": null
+},
+"xinnan-tech/xiaozhi-esp32-server": {
+"stars": 11661,
+"language": "JavaScript",
+"license": "MIT"
+},
+"WebAssembly/design": {
+"stars": 11660,
+"language": null,
+"license": "Apache-2.0"
+},
+"rootsongjc/kubernetes-handbook": {
+"stars": 11657,
+"language": "Mermaid",
+"license": null
+},
+"newbee-ltd/newbee-mall": {
+"stars": 11656,
+"language": "Java",
+"license": "GPL-3.0"
+},
+"edoardottt/awesome-hacker-search-engines": {
+"stars": 11653,
+"language": "Shell",
+"license": "MIT"
+},
+"xupefei/Locale-Emulator": {
+"stars": 11652,
+"language": "C#",
+"license": "LGPL-3.0"
+},
+"mikepenz/MaterialDrawer": {
+"stars": 11649,
+"language": "Kotlin",
+"license": "Apache-2.0"
+},
+"code4craft/webmagic": {
+"stars": 11648,
+"language": "Java",
+"license": "Apache-2.0"
+},
+"Dod-o/Statistical-Learning-Method_Code": {
+"stars": 11647,
+"language": "Python",
+"license": null
+},
+"FluentRead/FluentRead": {
+"stars": 11647,
+"language": "TypeScript",
+"license": "GPL-3.0"
+},
+"TheBoredTeam/boring.notch": {
+"stars": 11647,
+"language": "Swift",
+"license": "GPL-3.0"
+},
+"egulias/EmailValidator": {
+"stars": 11643,
+"language": "PHP",
+"license": "MIT"
+},
+"iamshuaidi/CS-Book": {
+"stars": 11642,
+"language": null,
+"license": null
+},
+"wangrongding/wechat-bot": {
+"stars": 11640,
+"language": "JavaScript",
+"license": "MIT"
+},
+"3b1b/videos": {
+"stars": 11629,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"billryan/resume": {
+"stars": 11619,
+"language": "TeX",
+"license": "MIT"
+},
+"CyberTimon/RapidRAW": {
+"stars": 11619,
+"language": "Rust",
+"license": "AGPL-3.0"
+},
+"Edge0-AI/Edge0": {
+"stars": 11613,
+"language": "C++",
+"license": "Apache-2.0"
+},
+"apple/pkl": {
+"stars": 11612,
+"language": "Java",
+"license": "Apache-2.0"
+},
+"vbskycn/iptv": {
+"stars": 11608,
+"language": "HTML",
+"license": "GPL-3.0"
+},
+"soumith/ganhacks": {
+"stars": 11607,
+"language": null,
+"license": null
+},
+"php/frankenphp": {
+"stars": 11606,
+"language": "Go",
+"license": "MIT"
+},
+"github/copilot-cli": {
+"stars": 11602,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"intel/intel-one-mono": {
+"stars": 11601,
+"language": null,
+"license": "OFL-1.1"
+},
+"hackstoic/golang-open-source-projects": {
+"stars": 11597,
+"language": "Go",
+"license": null
+},
+"mozilla/readability": {
+"stars": 11593,
+"language": "JavaScript",
+"license": "Apache-2.0"
+},
+"go-martini/martini": {
+"stars": 11593,
+"language": "Go",
+"license": "MIT"
+},
+"linkerd/linkerd2": {
+"stars": 11593,
+"language": "Go",
+"license": "Apache-2.0"
+},
+"eclipse-mosquitto/mosquitto": {
+"stars": 11592,
+"language": "C",
+"license": "NOASSERTION"
+},
+"h2o/h2o": {
+"stars": 11592,
+"language": "C",
+"license": "MIT"
+},
+"chocolatey/choco": {
+"stars": 11589,
+"language": "C#",
+"license": "NOASSERTION"
+},
+"miss-mumu/developer2gwy": {
+"stars": 11589,
+"language": null,
+"license": "NOASSERTION"
+},
+"QuipNetwork/quip-solver": {
+"stars": 11588,
+"language": "Rust",
+"license": "AGPL-3.0"
+},
+"stylelint/stylelint": {
+"stars": 11585,
+"language": "JavaScript",
+"license": "MIT"
+},
+"howdyai/botkit": {
+"stars": 11578,
+"language": "TypeScript",
+"license": "MIT"
+},
+"JordanSchuetz/LearnCS8-Resume": {
+"stars": 11576,
+"language": "HTML",
+"license": null
+},
+"Immediate-Mode-UI/Nuklear": {
+"stars": 11576,
+"language": "C",
+"license": "NOASSERTION"
+},
+"bufbuild/buf": {
+"stars": 11575,
+"language": "Go",
+"license": "Apache-2.0"
+},
+"h5bp/server-configs-nginx": {
+"stars": 11570,
+"language": null,
+"license": "MIT"
+},
+"zyronon/douyin": {
+"stars": 11566,
+"language": "Vue",
+"license": "GPL-3.0"
+},
+"XxHuberrr/Mineradio-paused": {
+"stars": 11564,
+"language": "JavaScript",
+"license": "NOASSERTION"
+},
+"material-components/material-web": {
+"stars": 11562,
+"language": "SCSS",
+"license": "Apache-2.0"
+},
+"walkor/workerman": {
+"stars": 11562,
+"language": "PHP",
+"license": "MIT"
+},
+"gcanti/fp-ts": {
+"stars": 11559,
+"language": "TypeScript",
+"license": "MIT"
+},
+"mixmark-io/turndown": {
+"stars": 11555,
+"language": "JavaScript",
+"license": "MIT"
+},
+"HW-whistleblower/True-Story-of-Pangu": {
+"stars": 11554,
+"language": null,
+"license": null
+},
+"YanG-1989/m3u": {
+"stars": 11553,
+"language": "Shell",
+"license": null
+},
+"huggingface/skills": {
+"stars": 11552,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"sissbruecker/linkding": {
+"stars": 11552,
+"language": "Python",
+"license": "MIT"
+},
+"pymumu/smartdns": {
+"stars": 11549,
+"language": "C",
+"license": "GPL-3.0"
+},
+"anomalyco/hex": {
+"stars": 11548,
+"language": "Rust",
+"license": "MIT"
+},
+"dotnet/BenchmarkDotNet": {
+"stars": 11546,
+"language": "C#",
+"license": "MIT"
+},
+"modelcontextprotocol/inspector": {
+"stars": 11542,
+"language": "TypeScript",
+"license": "NOASSERTION"
+},
+"benbusby/whoogle-search": {
+"stars": 11538,
+"language": "Python",
+"license": "MIT"
+},
+"nitrojs/nitro": {
+"stars": 11537,
+"language": "TypeScript",
+"license": "NOASSERTION"
+},
+"corkami/pics": {
+"stars": 11532,
+"language": "Assembly",
+"license": null
+},
+"jordansissel/fpm": {
+"stars": 11526,
+"language": "Ruby",
+"license": "NOASSERTION"
+},
+"mobile-next/mobile-mcp": {
+"stars": 11524,
+"language": "TypeScript",
+"license": "Apache-2.0"
+},
+"Orama-Interactive/Pixelorama": {
+"stars": 11523,
+"language": "GDScript",
+"license": "MIT"
+},
+"jlevy/og-equity-compensation": {
+"stars": 11522,
+"language": null,
+"license": null
+},
+"wasabeef/recyclerview-animators": {
+"stars": 11521,
+"language": "Kotlin",
+"license": "Apache-2.0"
+},
+"AudioKit/AudioKit": {
+"stars": 11519,
+"language": "Swift",
+"license": "MIT"
+},
+"serverless/examples": {
+"stars": 11518,
+"language": "JavaScript",
+"license": "NOASSERTION"
+},
+"angristan/wireguard-install": {
+"stars": 11514,
+"language": "Shell",
+"license": "MIT"
+},
+"yargs/yargs": {
+"stars": 11509,
+"language": "JavaScript",
+"license": "MIT"
+},
+"petehunt/react-howto": {
+"stars": 11508,
+"language": null,
+"license": null
+},
+"je-suis-tm/quant-trading": {
+"stars": 11504,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"yujincheng08/BiliRoaming": {
+"stars": 11499,
+"language": "Kotlin",
+"license": null
+},
+"meta/hermes": {
+"stars": 11498,
+"language": "C++",
+"license": "MIT"
+},
+"jxnblk/mdx-deck": {
+"stars": 11498,
+"language": "JavaScript",
+"license": "MIT"
+},
+"openalpr/openalpr": {
+"stars": 11497,
+"language": "C++",
+"license": "AGPL-3.0"
+},
+"Cyan4973/xxHash": {
+"stars": 11495,
+"language": "C",
+"license": "NOASSERTION"
+},
+"uidotdev/usehooks": {
+"stars": 11492,
+"language": "MDX",
+"license": "MIT"
+},
+"Vanessa219/vditor": {
+"stars": 11492,
+"language": "TypeScript",
+"license": "MIT"
+},
+"acornjs/acorn": {
+"stars": 11491,
+"language": "JavaScript",
+"license": null
+},
+"podman-container-tools/skopeo": {
+"stars": 11486,
+"language": "Go",
+"license": "Apache-2.0"
+},
+"microsoft/winget-pkgs": {
+"stars": 11485,
+"language": null,
+"license": "MIT"
+},
+"QuentinFuxa/WhisperLiveKit": {
+"stars": 11484,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"StarTrail-org/PixelRAG": {
+"stars": 11480,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"mono/mono": {
+"stars": 11480,
+"language": "C#",
+"license": "NOASSERTION"
+},
+"gyf-dev/ImmersionBar": {
+"stars": 11473,
+"language": "Java",
+"license": "Apache-2.0"
+},
+"easzlab/kubeasz": {
+"stars": 11471,
+"language": "Jinja",
+"license": null
+},
+"debug-js/debug": {
+"stars": 11470,
+"language": "JavaScript",
+"license": "MIT"
+},
+"loft-sh/vcluster": {
+"stars": 11470,
+"language": "Go",
+"license": "Apache-2.0"
+},
+"listen1/listen1_desktop": {
+"stars": 11467,
+"language": "JavaScript",
+"license": "MIT"
+},
+"tymondesigns/jwt-auth": {
+"stars": 11465,
+"language": "PHP",
+"license": "MIT"
+},
+"mhadidg/software-architecture-books": {
+"stars": 11464,
+"language": null,
+"license": null
+},
+"PrismLauncher/PrismLauncher": {
+"stars": 11457,
+"language": "C++",
+"license": "GPL-3.0"
+},
+"jaredpalmer/tsdx": {
+"stars": 11456,
+"language": "TypeScript",
+"license": "MIT"
+},
+"baldurk/renderdoc": {
+"stars": 11453,
+"language": "C++",
+"license": "MIT"
+},
+"careercup/CtCI-6th-Edition": {
+"stars": 11453,
+"language": "Java",
+"license": null
+},
+"yutiansut/QUANTAXIS": {
+"stars": 11453,
+"language": "Python",
+"license": "MIT"
+},
+"The-Pocket/PocketFlow": {
+"stars": 11452,
+"language": "Python",
+"license": "MIT"
+},
+"huggingface/tokenizers": {
+"stars": 11450,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"realm/realm-java": {
+"stars": 11450,
+"language": "Java",
+"license": "Apache-2.0"
+},
+"xiaoyang111222/cn-math-taxonomy": {
+"stars": 11445,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"allenwong/30DaysofSwift": {
+"stars": 11441,
+"language": "Swift",
+"license": null
+},
+"jhy/jsoup": {
+"stars": 11438,
+"language": "Java",
+"license": "MIT"
+},
+"misskey-dev/misskey": {
+"stars": 11437,
+"language": "TypeScript",
+"license": "AGPL-3.0"
+},
+"bunkerity/bunkerweb": {
+"stars": 11437,
+"language": "Python",
+"license": "AGPL-3.0"
+},
+"sqlite/sqlite": {
+"stars": 11436,
+"language": "C",
+"license": "NOASSERTION"
+},
+"gcc-mirror/gcc": {
+"stars": 11436,
+"language": "C++",
+"license": "GPL-2.0"
+},
+"electron/minimal-repro": {
+"stars": 11432,
+"language": "JavaScript",
+"license": "CC0-1.0"
+},
+"oh-my-fish/oh-my-fish": {
+"stars": 11432,
+"language": "Shell",
+"license": "MIT"
+},
+"phodal/github": {
+"stars": 11431,
+"language": "Rich Text Format",
+"license": null
+},
+"Agents365-ai/drawio-skill": {
+"stars": 11431,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"voxel51/fiftyone": {
+"stars": 11429,
+"language": "TypeScript",
+"license": "Apache-2.0"
+},
+"apereo/cas": {
+"stars": 11426,
+"language": "Java",
+"license": "Apache-2.0"
+},
+"Heapy/awesome-kotlin": {
+"stars": 11422,
+"language": "Kotlin",
+"license": "Apache-2.0"
+},
+"toss/es-toolkit": {
+"stars": 11421,
+"language": "TypeScript",
+"license": "MIT"
+},
+"captbaritone/webamp": {
+"stars": 11411,
+"language": "TypeScript",
+"license": "MIT"
+},
+"awesome-opencode/awesome-opencode": {
+"stars": 11409,
+"language": "JavaScript",
+"license": "CC0-1.0"
+},
+"girliemac/a-picture-is-worth-a-1000-words": {
+"stars": 11405,
+"language": null,
+"license": "CC-BY-SA-4.0"
+},
+"hxu296/leetcode-company-wise-problems-2022": {
+"stars": 11401,
+"language": "Jupyter Notebook",
+"license": "MIT"
+},
+"yonggekkk/sing-box-yg": {
+"stars": 11400,
+"language": "Shell",
+"license": "GPL-3.0"
+},
+"egoist/tsup": {
+"stars": 11399,
+"language": "TypeScript",
+"license": "MIT"
+},
+"ihmily/DouyinLiveRecorder": {
+"stars": 11397,
+"language": "Python",
+"license": "MIT"
+},
+"wandb/wandb": {
+"stars": 11394,
+"language": "Python",
+"license": "MIT"
+},
+"basketikun/infinite-canvas": {
+"stars": 11391,
+"language": "TypeScript",
+"license": "MIT"
+},
+"makecindy/cindy": {
+"stars": 11391,
+"language": "TypeScript",
+"license": "Apache-2.0"
+},
+"spinabot/brigade": {
+"stars": 11390,
+"language": "TypeScript",
+"license": "MIT"
+},
+"dart-lang/sdk": {
+"stars": 11384,
+"language": "Dart",
+"license": "BSD-3-Clause"
+},
+"noah-nuebling/mac-mouse-fix": {
+"stars": 11382,
+"language": "Objective-C",
+"license": "NOASSERTION"
+},
+"HigherOrderCO/HVM1": {
+"stars": 11377,
+"language": "Cuda",
+"license": "MIT"
+},
+"timschneeb/awesome-shizuku": {
+"stars": 11377,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"hoya012/deep_learning_object_detection": {
+"stars": 11374,
+"language": "Python",
+"license": null
+},
+"antoniaci/blackbird": {
+"stars": 11374,
+"language": "Python",
+"license": null
+},
+"ltaoo/wx_channels_download": {
+"stars": 11370,
+"language": "Go",
+"license": "NOASSERTION"
+},
+"MoonshotAI/kimi-cli": {
+"stars": 11370,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"pymupdf/PyMuPDF": {
+"stars": 11369,
+"language": "Python",
+"license": "AGPL-3.0"
+},
+"slavingia/skills": {
+"stars": 11368,
+"language": null,
+"license": null
+},
+"cosscom/ui": {
+"stars": 11368,
+"language": "TypeScript",
+"license": "MIT"
+},
+"gary23w/f-ck_data_brokers": {
+"stars": 11368,
+"language": "Python",
+"license": "MIT"
+},
+"mission-peace/interview": {
+"stars": 11367,
+"language": "Java",
+"license": "Apache-2.0"
+},
+"CYQawa/YunX": {
+"stars": 11365,
+"language": "Kotlin",
+"license": "AGPL-3.0"
+},
+"jamwithai/production-agentic-rag-course": {
+"stars": 11365,
+"language": "Python",
+"license": "MIT"
+},
+"giampaolo/psutil": {
+"stars": 11365,
+"language": "Python",
+"license": "BSD-3-Clause"
+},
+"dmtrKovalenko/fff": {
+"stars": 11364,
+"language": "Rust",
+"license": "MIT"
+},
+"cuixueshe/earthworm": {
+"stars": 11364,
+"language": "TypeScript",
+"license": "AGPL-3.0"
+},
+"google/go-github": {
+"stars": 11362,
+"language": "Go",
+"license": "BSD-3-Clause"
+},
+"dive-into-machine-learning/dive-into-machine-learning": {
+"stars": 11361,
+"language": null,
+"license": "CC-BY-4.0"
+},
+"nexmoe/VidBee": {
+"stars": 11358,
+"language": "TypeScript",
+"license": "MIT"
+},
+"sigoden/dufs": {
+"stars": 11356,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"ssssssss-team/spider-flow": {
+"stars": 11353,
+"language": "Java",
+"license": "MIT"
+},
+"Kristories/awesome-guidelines": {
+"stars": 11351,
+"language": null,
+"license": "CC0-1.0"
+},
+"tui-cs/Terminal.Gui": {
+"stars": 11348,
+"language": "C#",
+"license": "MIT"
+},
+"langchain-ai/open-swe": {
+"stars": 11348,
+"language": "Python",
+"license": "MIT"
+},
+"rhasspy/piper": {
+"stars": 11346,
+"language": "C++",
+"license": "MIT"
+},
+"averygan/reclip": {
+"stars": 11344,
+"language": "HTML",
+"license": "MIT"
+},
+"Cysharp/UniTask": {
+"stars": 11344,
+"language": "C#",
+"license": "MIT"
+},
+"krallin/tini": {
+"stars": 11343,
+"language": "C",
+"license": "MIT"
+},
+"cytoscape/cytoscape.js": {
+"stars": 11343,
+"language": "JavaScript",
+"license": "MIT"
+},
+"microsoft/sql-server-samples": {
+"stars": 11341,
+"language": "PowerShell",
+"license": "NOASSERTION"
+},
+"THU-MIG/yolov10": {
+"stars": 11341,
+"language": "Python",
+"license": "AGPL-3.0"
+},
+"Shabinder/SpotiFlyer": {
+"stars": 11340,
+"language": "Kotlin",
+"license": "GPL-3.0"
+},
+"MakazhanAlpamys/Soup": {
+"stars": 11340,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"dexidp/dex": {
+"stars": 11335,
+"language": "Go",
+"license": "Apache-2.0"
+},
+"jquery/jquery-ui": {
+"stars": 11334,
+"language": "JavaScript",
+"license": "NOASSERTION"
+},
+"openai/openai-node": {
+"stars": 11332,
+"language": "TypeScript",
+"license": "Apache-2.0"
+},
+"JamesNK/Newtonsoft.Json": {
+"stars": 11329,
+"language": "C#",
+"license": "MIT"
+},
+"KaringX/clashmi": {
+"stars": 11325,
+"language": "Dart",
+"license": "GPL-3.0"
+},
+"PHPOffice/PHPExcel": {
+"stars": 11323,
+"language": "PHP",
+"license": "NOASSERTION"
+},
+"wsvincent/awesome-django": {
+"stars": 11320,
+"language": "Python",
+"license": "CC0-1.0"
+},
+"jemalloc/jemalloc": {
+"stars": 11320,
+"language": "C",
+"license": "NOASSERTION"
+},
+"doctrine/inflector": {
+"stars": 11320,
+"language": "PHP",
+"license": "MIT"
+},
+"QuipNetwork/ethereum-sdk": {
+"stars": 11319,
+"language": "Solidity",
+"license": "AGPL-3.0"
+},
+"pwndbg/pwndbg": {
+"stars": 11318,
+"language": "Python",
+"license": "MIT"
+},
+"blinkospace/blinko": {
+"stars": 11317,
+"language": "TypeScript",
+"license": "GPL-3.0"
+},
+"soulmachine/leetcode": {
+"stars": 11317,
+"language": "TeX",
+"license": "BSD-3-Clause"
+},
+"Templarian/MaterialDesign": {
+"stars": 11316,
+"language": null,
+"license": "NOASSERTION"
+},
+"lukilabs/beautiful-mermaid": {
+"stars": 11316,
+"language": "TypeScript",
+"license": "MIT"
+},
+"stylus/stylus": {
+"stars": 11314,
+"language": "JavaScript",
+"license": "MIT"
+},
+"GoogleChromeLabs/quicklink": {
+"stars": 11313,
+"language": "JavaScript",
+"license": "Apache-2.0"
+},
+"HeyPuter/everything": {
+"stars": 11312,
+"language": "JavaScript",
+"license": "MIT"
+},
+"DeathKing/Learning-SICP": {
+"stars": 11305,
+"language": "Ruby",
+"license": null
+},
+"bang590/JSPatch": {
+"stars": 11304,
+"language": "Objective-C",
+"license": "MIT"
+},
+"unopim/unopim": {
+"stars": 11302,
+"language": "PHP",
+"license": "MIT"
+},
+"vira-soft/vira-assets": {
+"stars": 11302,
+"language": null,
+"license": null
+},
+"picturepan2/spectre": {
+"stars": 11302,
+"language": "CSS",
+"license": "MIT"
+},
+"microsoft/promptflow": {
+"stars": 11300,
+"language": "Python",
+"license": "MIT"
+},
+"lucidrains/DALLE2-pytorch": {
+"stars": 11298,
+"language": "Python",
+"license": "MIT"
+},
+"StockSharp/StockSharp": {
+"stars": 11294,
+"language": "C#",
+"license": "NOASSERTION"
+},
+"pingcap/awesome-database-learning": {
+"stars": 11294,
+"language": null,
+"license": null
+},
+"dimsemenov/Magnific-Popup": {
+"stars": 11290,
+"language": "JavaScript",
+"license": "MIT"
+},
+"frappe/frappe": {
+"stars": 11287,
+"language": "Python",
+"license": "MIT"
+},
+"apple/darwin-xnu": {
+"stars": 11286,
+"language": "C",
+"license": "NOASSERTION"
+},
+"FormidableLabs/victory": {
+"stars": 11285,
+"language": "HTML",
+"license": "NOASSERTION"
+},
+"SonarSource/sonarqube": {
+"stars": 11284,
+"language": "Java",
+"license": "LGPL-3.0"
+},
+"TEN-framework/ten-framework": {
+"stars": 11284,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"mRemoteNG/mRemoteNG": {
+"stars": 11282,
+"language": "C#",
+"license": "GPL-2.0"
+},
+"panjf2000/gnet": {
+"stars": 11282,
+"language": "Go",
+"license": "Apache-2.0"
+},
+"alibaba/spring-ai-alibaba": {
+"stars": 11277,
+"language": "Java",
+"license": "Apache-2.0"
+},
+"HMCL-dev/HMCL": {
+"stars": 11276,
+"language": "Java",
+"license": "GPL-3.0"
+},
+"blevesearch/bleve": {
+"stars": 11271,
+"language": "Go",
+"license": "Apache-2.0"
+},
+"dotansimha/graphql-code-generator": {
+"stars": 11271,
+"language": "TypeScript",
+"license": "MIT"
+},
+"mautic/mautic": {
+"stars": 11270,
+"language": "PHP",
+"license": "NOASSERTION"
+},
+"imgproxy/imgproxy": {
+"stars": 11265,
+"language": "Go",
+"license": "Apache-2.0"
+},
+"akveo/blur-admin": {
+"stars": 11264,
+"language": "JavaScript",
+"license": "NOASSERTION"
+},
+"pixeltris/TwitchAdSolutions": {
+"stars": 11262,
+"language": "JavaScript",
+"license": "MIT"
+},
+"axllent/mailpit": {
+"stars": 11260,
+"language": "Go",
+"license": "MIT"
+},
+"holaboss-ai/holaOS": {
+"stars": 11258,
+"language": "TypeScript",
+"license": "NOASSERTION"
+},
+"lnkiai/m3e-canvas": {
+"stars": 11257,
+"language": "TypeScript",
+"license": "MIT"
+},
+"PointCloudLibrary/pcl": {
+"stars": 11252,
+"language": "C++",
+"license": "NOASSERTION"
+},
+"serde-rs/serde": {
+"stars": 11252,
+"language": "Rust",
+"license": "Apache-2.0"
+},
+"DmitryBaranovskiy/raphael": {
+"stars": 11252,
+"language": "JavaScript",
+"license": "MIT"
+},
+"thedevs-network/kutt": {
+"stars": 11251,
+"language": "JavaScript",
+"license": "MIT"
+},
+"digitalinnovationone/potencializando-estudos-carreira-com-ia": {
+"stars": 11249,
+"language": null,
+"license": null
+},
+"numba/numba": {
+"stars": 11249,
+"language": "Python",
+"license": "BSD-2-Clause"
+},
+"salesforce/LAVIS": {
+"stars": 11249,
+"language": "Jupyter Notebook",
+"license": "BSD-3-Clause"
+},
+"Albert-Weasker/niubigeo": {
+"stars": 11248,
+"language": "TypeScript",
+"license": "Apache-2.0"
+},
+"reduxjs/redux-toolkit": {
+"stars": 11246,
+"language": "TypeScript",
+"license": "MIT"
+},
+"NopeCHALLC/nopecha-extension": {
+"stars": 11246,
+"language": null,
+"license": "MIT"
+},
+"logaretm/vee-validate": {
+"stars": 11246,
+"language": "TypeScript",
+"license": "MIT"
+},
+"jojoldu/junior-recruit-scheduler": {
+"stars": 11243,
+"language": "JavaScript",
+"license": null
+},
+"munificent/craftinginterpreters": {
+"stars": 11242,
+"language": "HTML",
+"license": "NOASSERTION"
+},
+"aden-hive/hive": {
+"stars": 11242,
+"language": "Python",
+"license": "Apache-2.0"
+},
+"cjwirth/awesome-ios-ui": {
+"stars": 11241,
+"language": null,
+"license": null
+},
+"ds300/patch-package": {
+"stars": 11239,
+"language": "TypeScript",
+"license": "MIT"
+},
+"Syllo/nvtop": {
+"stars": 11238,
+"language": "C",
+"license": "NOASSERTION"
+},
+"QuipNetwork/cpp-sdk": {
+"stars": 11237,
+"language": "C++",
+"license": "AGPL-3.0"
+},
+"superdesigndev/treg": {
+"stars": 11236,
+"language": "Python",
+"license": "NOASSERTION"
+},
+"Doriandarko/claude-engineer": {
+"stars": 11235,
+"language": "Python",
+"license": null
+},
+"mdn/content": {
+"stars": 11233,
+"language": "Markdown",
+"license": "NOASSERTION"
+},
+"tambo-ai/tambo": {
+"stars": 11231,
+"language": "TypeScript",
+"license": "MIT"
+},
+"Mantle/Mantle": {
+"stars": 11231,
+"language": "Objective-C",
+"license": "NOASSERTION"
+},
+"onivim/oni": {
+"stars": 11230,
+"language": "TypeScript",
+"license": "MIT"
+},
+"KalyanKS-NLP/llm-engineer-toolkit": {
+"stars": 11228,
+"language": null,
+"license": "Apache-2.0"
+},
+"jobbole/awesome-cpp-cn": {
+"stars": 11227,
+"language": null,
+"license": null
+},
+"Kludex/uvicorn": {
+"stars": 11227,
+"language": "Python",
+"license": "BSD-3-Clause"
+},
+"0voice/from_coder_to_expert": {
+"stars": 11226,
+"language": null,
+"license": null
+},
+"karpathy/convnetjs": {
+"stars": 11223,
+"language": "JavaScript",
+"license": "MIT"
+},
+"getarcaneapp/arcane": {
+"stars": 11222,
+"language": "Go",
+"license": "BSD-3-Clause"
+},
+"triton-inference-server/server": {
+"stars": 11222,
+"language": "Python",
+"license": "BSD-3-Clause"
+},
+"dompdf/dompdf": {
+"stars": 11222,
+"language": "PHP",
+"license": "LGPL-2.1"
+},
+"xzhih/one-key-hidpi": {
+"stars": 11212,
+"language": "Shell",
+"license": null
+},
+"smartcontractkit/full-blockchain-solidity-course-py": {
+"stars": 11212,
+"language": null,
+"license": "MIT"
+},
+"markyun/markyun": {
+"stars": 11208,
+"language": null,
+"license": null
+},
+"VoltAgent/voltagent": {
+"stars": 11206,
+"language": "TypeScript",
+"license": "MIT"
+},
+"bellard/quickjs": {
+"stars": 11206,
+"language": "C",
+"license": "NOASSERTION"
+},
+"wojtekmaj/react-pdf": {
+"stars": 11204,
+"language": "TypeScript",
+"license": "MIT"
+},
+"YSGStudyHards/DotNetGuide": {
+"stars": 11202,
+"language": "C#",
+"license": "MIT"
+},
+"microsoft/STL": {
+"stars": 11201,
+"language": "C++",
+"license": "NOASSERTION"
+},
+"FongMi/TV": {
+"stars": 11201,
+"language": "Java",
+"license": "GPL-3.0"
+},
+"CVHub520/X-AnyLabeling": {
+"stars": 11201,
+"language": "Python",
+"license": "GPL-3.0"
+},
+"QuipNetwork/hashsigs-rs": {
+"stars": 11200,
+"language": "Rust",
+"license": "AGPL-3.0"
+},
+"xiandanin/magnetW": {
+"stars": 11200,
+"language": "JavaScript",
+"license": "GPL-3.0"
+},
+"jonataslaw/getx": {
+"stars": 11198,
+"language": "Dart",
+"license": "MIT"
+},
+"vim-syntastic/syntastic": {
+"stars": 11197,
+"language": "Vim script",
+"license": "WTFPL"
+},
+"kjw0612/awesome-deep-vision": {
+"stars": 11196,
+"language": null,
+"license": null
+}
+},
+"files": [
+[
+"morluto/rea",
+"AGENTS.md",
+15989
+],
+[
+"openclaw/openclaw",
+"AGENTS.md",
+10683
+],
+[
+"mattpocock/skills",
+"AGENTS.md",
+4206
+],
+[
+"obra/superpowers",
+"AGENTS.md",
+9937
+],
+[
+"vinta/awesome-python",
+"AGENTS.md",
+2040
+],
+[
+"affaan-m/ECC",
+"AGENTS.md",
+13154
+],
+[
+"affaan-m/ECC",
+"CLAUDE.md",
+4419
+],
+[
+"deepseek-ai/deepseek-harness",
+"AGENTS.md",
+16433
+],
+[
+"NousResearch/hermes-agent",
+"AGENTS.md",
+11946
+],
+[
+"react/react",
+"CLAUDE.md",
+359
+],
+[
+"multica-ai/andrej-karpathy-skills",
+"CLAUDE.md",
+2345
+],
+[
+"anomalyco/opencode",
+"AGENTS.md",
+21221
+],
+[
+"firecrawl/firecrawl",
+"CLAUDE.md",
+1680
+],
+[
+"DietrichGebert/ponytail",
+"AGENTS.md",
+2721
+],
+[
+"n8n-io/n8n",
+"AGENTS.md",
+1831
+],
+[
+"stablyai/orca",
+"AGENTS.md",
+4588
+],
+[
+"avelino/awesome-go",
+"AGENTS.md",
+5738
+],
+[
+"microsoft/vscode",
+"AGENTS.md",
+485
+],
+[
+"ultraworkers/claw-code",
+"AGENTS.md",
+6244
+],
+[
+"ultraworkers/claw-code",
+"CLAUDE.md",
+1181
+],
+[
+"ohmyzsh/ohmyzsh",
+"AGENTS.md",
+1504
+],
+[
+"ollama/ollama",
+"AGENTS.md",
+358
+],
+[
+"Significant-Gravitas/AutoGPT",
+"AGENTS.md",
+19765
+],
+[
+"f/prompts.chat",
+"AGENTS.md",
+8937
+],
+[
+"f/prompts.chat",
+"CLAUDE.md",
+2244
+],
+[
+"twbs/bootstrap",
+"AGENTS.md",
+7998
+],
+[
+"huggingface/transformers",
+"AGENTS.md",
+7169
+],
+[
+"nextlevelbuilder/ui-ux-pro-max-skill",
+"AGENTS.md",
+4866
+],
+[
+"nextlevelbuilder/ui-ux-pro-max-skill",
+"CLAUDE.md",
+6331
+],
+[
+"clash-verge-rev/clash-verge-rev",
+"CLAUDE.md",
+1690
+],
+[
+"Graphify-Labs/graphify",
+"AGENTS.md",
+563
+],
+[
+"langgenius/dify",
+"AGENTS.md",
+2303
+],
+[
+"anthropics/claude-code",
+"CLAUDE.md",
+2218
+],
+[
+"Snailclimb/JavaGuide",
+"AGENTS.md",
+2106
+],
+[
+"langflow-ai/langflow",
+"AGENTS.md",
+13726
+],
+[
+"langflow-ai/langflow",
+"CLAUDE.md",
+1400
+],
+[
+"github/spec-kit",
+"AGENTS.md",
+3976
+],
+[
+"Comfy-Org/ComfyUI",
+"AGENTS.md",
+25682
+],
+[
+"langchain-ai/langchain",
+"AGENTS.md",
+20864
+],
+[
+"harry0703/MoneyPrinterTurbo",
+"AGENTS.md",
+2198
+],
+[
+"ripienaar/free-for-dev",
+"AGENTS.md",
+392
+],
+[
+"ripienaar/free-for-dev",
+"CLAUDE.md",
+392
+],
+[
+"garrytan/gstack",
+"AGENTS.md",
+18782
+],
+[
+"garrytan/gstack",
+"CLAUDE.md",
+35302
+],
+[
+"vercel/next.js",
+"AGENTS.md",
+33260
+],
+[
+"yangshun/tech-interview-handbook",
+"AGENTS.md",
+4153
+],
+[
+"microsoft/PowerToys",
+"AGENTS.md",
+8674
+],
+[
+"ggml-org/llama.cpp",
+"AGENTS.md",
+13347
+],
+[
+"excalidraw/excalidraw",
+"AGENTS.md",
+2189
+],
+[
+"excalidraw/excalidraw",
+"CLAUDE.md",
+1589
+],
+[
+"rustdesk/rustdesk",
+"AGENTS.md",
+21234
+],
+[
+"debpalash/VoiceStudio",
+"AGENTS.md",
+11461
+],
+[
+"debpalash/VoiceStudio",
+"CLAUDE.md",
+27548
+],
+[
+"pbakaus/impeccable",
+"CLAUDE.md",
+66572
+],
+[
+"earendil-works/pi",
+"AGENTS.md",
+19654
+],
+[
+"JuliusBrussee/caveman",
+"AGENTS.md",
+8937
+],
+[
+"kubernetes/kubernetes",
+"AGENTS.md",
+1885
+],
+[
+"react/react-native",
+"AGENTS.md",
+10278
+],
+[
+"addyosmani/agent-skills",
+"AGENTS.md",
+5414
+],
+[
+"addyosmani/agent-skills",
+"CLAUDE.md",
+4363
+],
+[
+"microsoft/generative-ai-for-beginners",
+"AGENTS.md",
+16161
+],
+[
+"electron/electron",
+"CLAUDE.md",
+15319
+],
+[
+"browser-use/browser-use",
+"AGENTS.md",
+3296
+],
+[
+"browser-use/browser-use",
+"CLAUDE.md",
+3296
+],
+[
+"thedotmack/claude-mem",
+"AGENTS.md",
+2819
+],
+[
+"paperclipai/paperclip",
+"AGENTS.md",
+11423
+],
+[
+"immich-app/immich",
+"AGENTS.md",
+2450
+],
+[
+"nodejs/node",
+"AGENTS.md",
+2812
+],
+[
+"mrdoob/three.js",
+"AGENTS.md",
+2924
+],
+[
+"rust-lang/rust",
+"AGENTS.md",
+14524
+],
+[
+"supabase/supabase",
+"AGENTS.md",
+6606
+],
+[
+"tt-a1i/archify",
+"AGENTS.md",
+2621
+],
+[
+"nexu-io/open-design",
+"AGENTS.md",
+59208
+],
+[
+"papers-we-love/papers-we-love",
+"AGENTS.md",
+2844
+],
+[
+"microsoft/TypeScript",
+"AGENTS.md",
+7639
+],
+[
+"heygen-com/hyperframes",
+"AGENTS.md",
+330
+],
+[
+"heygen-com/hyperframes",
+"CLAUDE.md",
+11912
+],
+[
+"fatedier/frp",
+"AGENTS.md",
+1063
+],
+[
+"ruvnet/RuView",
+"AGENTS.md",
+7929
+],
+[
+"ruvnet/RuView",
+"CLAUDE.md",
+9896
+],
+[
+"axios/axios",
+"AGENTS.md",
+15629
+],
+[
+"denoland/deno",
+"CLAUDE.md",
+11862
+],
+[
+"pingdotgg/t3code",
+"AGENTS.md",
+20136
+],
+[
+"pytorch/pytorch",
+"CLAUDE.md",
+17747
+],
+[
+"microsoft/terminal",
+"AGENTS.md",
+2264
+],
+[
+"localsend/localsend",
+"AGENTS.md",
+13002
+],
+[
+"localsend/localsend",
+"CLAUDE.md",
+268
+],
+[
+"neovim/neovim",
+"AGENTS.md",
+242
+],
+[
+"microsoft/playwright",
+"AGENTS.md",
+11298
+],
+[
+"angular/angular",
+"AGENTS.md",
+2229
+],
+[
+"Ebony-Vinyl/dsh-our-free-model",
+"AGENTS.md",
+5866
+],
+[
+"ant-design/ant-design",
+"AGENTS.md",
+8499
+],
+[
+"mui/material-ui",
+"AGENTS.md",
+11101
+],
+[
+"Stirling-Tools/Stirling-PDF",
+"AGENTS.md",
+33378
+],
+[
+"vllm-project/vllm",
+"AGENTS.md",
+7332
+],
+[
+"oven-sh/bun",
+"CLAUDE.md",
+18490
+],
+[
+"zed-industries/zed",
+"AGENTS.md",
+11920
+],
+[
+"KnowifyLab/Understand-Anything",
+"CLAUDE.md",
+8799
+],
+[
+"microsoft/Web-Dev-For-Beginners",
+"AGENTS.md",
+4393
+],
+[
+"nvm-sh/nvm",
+"AGENTS.md",
+20679
+],
+[
+"OpenHands/OpenHands",
+"AGENTS.md",
+10735
+],
+[
+"koala73/worldmonitor",
+"AGENTS.md",
+19381
+],
+[
+"louislam/uptime-kuma",
+"AGENTS.md",
+3114
+],
+[
+"infiniflow/ragflow",
+"AGENTS.md",
+17713
+],
+[
+"cheaper-inference/OmniRoute",
+"AGENTS.md",
+26265
+],
+[
+"iluwatar/java-design-patterns",
+"AGENTS.md",
+3588
+],
+[
+"astral-sh/uv",
+"AGENTS.md",
+4258
+],
+[
+"home-assistant/core",
+"AGENTS.md",
+11442
+],
+[
+"modelcontextprotocol/servers",
+"AGENTS.md",
+57868
+],
+[
+"microsoft/ML-For-Beginners",
+"AGENTS.md",
+9450
+],
+[
+"opencv/opencv",
+"AGENTS.md",
+2483
+],
+[
+"storybookjs/storybook",
+"AGENTS.md",
+4518
+],
+[
+"mermaid-js/mermaid",
+"AGENTS.md",
+19897
+],
+[
+"gohugoio/hugo",
+"AGENTS.md",
+2156
+],
+[
+"rtk-ai/rtk",
+"CLAUDE.md",
+9646
+],
+[
+"OpenMontageInc/OpenMontage",
+"AGENTS.md",
+384
+],
+[
+"OpenMontageInc/OpenMontage",
+"CLAUDE.md",
+402
+],
+[
+"sveltejs/svelte",
+"AGENTS.md",
+4427
+],
+[
+"career-ops-hq/career-ops",
+"AGENTS.md",
+29911
+],
+[
+"lobehub/lobehub",
+"AGENTS.md",
+13816
+],
+[
+"mvanhorn/last30days-skill",
+"AGENTS.md",
+19833
+],
+[
+"bytedance/deer-flow",
+"AGENTS.md",
+6134
+],
+[
+"hugohe3/ppt-master",
+"AGENTS.md",
+5766
+],
+[
+"hugohe3/ppt-master",
+"CLAUDE.md",
+303
+],
+[
+"laravel/laravel",
+"AGENTS.md",
+1446
+],
+[
+"laravel/laravel",
+"CLAUDE.md",
+1446
+],
+[
+"opendatalab/MinerU",
+"AGENTS.md",
+7720
+],
+[
+"storytold/photocraft",
+"AGENTS.md",
+12519
+],
+[
+"ruvnet/ruflo",
+"AGENTS.md",
+23574
+],
+[
+"ruvnet/ruflo",
+"CLAUDE.md",
+71916
+],
+[
+"jesseduffield/lazygit",
+"AGENTS.md",
+13694
+],
+[
+"realworld-apps/realworld",
+"CLAUDE.md",
+2730
+],
+[
+"microsoft/ai-agents-for-beginners",
+"AGENTS.md",
+11533
+],
+[
+"rohitg00/ai-engineering-from-scratch",
+"AGENTS.md",
+19379
+],
+[
+"cathrynlavery/diagram-design",
+"AGENTS.md",
+2856
+],
+[
+"blader/humanizer",
+"AGENTS.md",
+3836
+],
+[
+"headroomlabs-ai/headroom",
+"AGENTS.md",
+3494
+],
+[
+"spring-projects/spring-boot",
+"AGENTS.md",
+3487
+],
+[
+"netdata/netdata",
+"AGENTS.md",
+5643
+],
+[
+"netdata/netdata",
+"CLAUDE.md",
+2432
+],
+[
+"abi/screenshot-to-code",
+"AGENTS.md",
+3375
+],
+[
+"usestrix/strix",
+"AGENTS.md",
+7300
+],
+[
+"dair-ai/Prompt-Engineering-Guide",
+"CLAUDE.md",
+629
+],
+[
+"remotion-dev/remotion",
+"AGENTS.md",
+1768
+],
+[
+"colbymchenry/codegraph",
+"AGENTS.md",
+54630
+],
+[
+"colbymchenry/codegraph",
+"CLAUDE.md",
+731
+],
+[
+"caddyserver/caddy",
+"AGENTS.md",
+9430
+],
+[
+"eternity4719/HowToLiveBetter",
+"CLAUDE.md",
+53562
+],
+[
+"elastic/elasticsearch",
+"AGENTS.md",
+18003
+],
+[
+"tw93/Mole",
+"AGENTS.md",
+29674
+],
+[
+"grafana/grafana",
+"AGENTS.md",
+12176
+],
+[
+"openai/openai-cookbook",
+"AGENTS.md",
+5668
+],
+[
+"ZhuLinsen/daily_stock_analysis",
+"AGENTS.md",
+7041
+],
+[
+"Fission-AI/OpenSpec",
+"AGENTS.md",
+294
+],
+[
+"python/cpython",
+"AGENTS.md",
+1007
+],
+[
+"ai-job-search-dev/ai-job-search",
+"AGENTS.md",
+1699
+],
+[
+"ai-job-search-dev/ai-job-search",
+"CLAUDE.md",
+9806
+],
+[
+"apache/superset",
+"AGENTS.md",
+20101
+],
+[
+"hindsightai/hindsight",
+"CLAUDE.md",
+26722
+],
+[
+"shanraisshan/claude-code-best-practice",
+"CLAUDE.md",
+8077
+],
+[
+"thedaviddias/Front-End-Checklist",
+"AGENTS.md",
+21164
+],
+[
+"strapi/strapi",
+"AGENTS.md",
+15857
+],
+[
+"nektos/act",
+"AGENTS.md",
+6122
+],
+[
+"moby/moby",
+"AGENTS.md",
+554
+],
+[
+"concord-net/FlClash",
+"AGENTS.md",
+5150
+],
+[
+"docling-project/docling",
+"AGENTS.md",
+5817
+],
+[
+"cline/cline",
+"AGENTS.md",
+5433
+],
+[
+"protocolbuffers/protobuf",
+"AGENTS.md",
+8108
+],
+[
+"microsoft/AI-For-Beginners",
+"AGENTS.md",
+24096
+],
+[
+"Nutlope/hallmark",
+"AGENTS.md",
+3947
+],
+[
+"ansible/ansible",
+"AGENTS.md",
+7186
+],
+[
+"code-yeongyu/oh-my-openagent",
+"AGENTS.md",
+39405
+],
+[
+"mem0ai/mem0",
+"AGENTS.md",
+11900
+],
+[
+"ccch1mneyyy/dsh-Go",
+"AGENTS.md",
+3108
+],
+[
+"ChrisTitusTech/winutil",
+"AGENTS.md",
+18196
+],
+[
+"HKUDS/DeepTutor",
+"AGENTS.md",
+10713
+],
+[
+"scikit-learn/scikit-learn",
+"AGENTS.md",
+1317
+],
+[
+"coollabsio/coolify",
+"AGENTS.md",
+55215
+],
+[
+"prometheus/prometheus",
+"AGENTS.md",
+6665
+],
+[
+"2dust/v2rayNG",
+"AGENTS.md",
+12295
+],
+[
+"apache/echarts",
+"AGENTS.md",
+4545
+],
+[
+"coreyhaines31/marketingskills",
+"AGENTS.md",
+14006
+],
+[
+"ayghri/i-have-adhd",
+"AGENTS.md",
+5716
+],
+[
+"meta/docusaurus",
+"AGENTS.md",
+14898
+],
+[
+"warpdotdev/warp",
+"AGENTS.md",
+19740
+],
+[
+"traefik/traefik",
+"AGENTS.md",
+15084
+],
+[
+"Gathin23/cleanyourtv",
+"AGENTS.md",
+16340
+],
+[
+"scrapy/scrapy",
+"AGENTS.md",
+4920
+],
+[
+"usememos/memos",
+"AGENTS.md",
+14470
+],
+[
+"marktext/marktext",
+"AGENTS.md",
+17322
+],
+[
+"localstack/localstack",
+"AGENTS.md",
+7408
+],
+[
+"topjohnwu/Magisk",
+"AGENTS.md",
+1819
+],
+[
+"makeplane/plane",
+"AGENTS.md",
+5678
+],
+[
+"ultralytics/ultralytics",
+"AGENTS.md",
+10685
+],
+[
+"ChromeDevTools/chrome-devtools-mcp",
+"AGENTS.md",
+8604
+],
+[
+"gsd-build/get-shit-done",
+"AGENTS.md",
+3076
+],
+[
+"boykopovar/AnyPS5",
+"AGENTS.md",
+4570
+],
+[
+"penpot/penpot",
+"AGENTS.md",
+6533
+],
+[
+"pi-hole/pi-hole",
+"AGENTS.md",
+3415
+],
+[
+"twentyhq/twenty",
+"CLAUDE.md",
+7053
+],
+[
+"crewAIInc/crewAI",
+"AGENTS.md",
+1867
+],
+[
+"rclone/rclone",
+"AGENTS.md",
+8568
+],
+[
+"pathwaycom/pathway",
+"AGENTS.md",
+26431
+],
+[
+"mattermost/mattermost",
+"AGENTS.md",
+4952
+],
+[
+"spacedriveapp/spacedrive",
+"AGENTS.md",
+23245
+],
+[
+"spacedriveapp/spacedrive",
+"CLAUDE.md",
+4024
+],
+[
+"rapid7/metasploit-framework",
+"AGENTS.md",
+33845
+],
+[
+"TriliumNext/Trilium",
+"CLAUDE.md",
+52382
+],
+[
+"RSSNext/Folo",
+"AGENTS.md",
+7681
+],
+[
+"docker/compose",
+"AGENTS.md",
+6415
+],
+[
+"CopilotKit/CopilotKit",
+"AGENTS.md",
+10050
+],
+[
+"CopilotKit/CopilotKit",
+"CLAUDE.md",
+4432
+],
+[
+"ueberdosis/tiptap",
+"AGENTS.md",
+12366
+],
+[
+"directus/directus",
+"AGENTS.md",
+8014
+],
+[
+"Dokploy/dokploy",
+"CLAUDE.md",
+326
+],
+[
+"portainer/portainer",
+"CLAUDE.md",
+2499
+],
+[
+"ant-design/ant-design-pro",
+"CLAUDE.md",
+6021
+],
+[
+"blakeblackshear/frigate",
+"AGENTS.md",
+14692
+],
+[
+"firecracker-microvm/firecracker",
+"AGENTS.md",
+601
+],
+[
+"keycloak/keycloak",
+"AGENTS.md",
+3874
+],
+[
+"microsoft/Data-Science-For-Beginners",
+"AGENTS.md",
+19475
+],
+[
+"vlang/v",
+"AGENTS.md",
+11608
+],
+[
+"block/buzz",
+"AGENTS.md",
+29886
+],
+[
+"anywhere-labs/dsh-desktop",
+"AGENTS.md",
+7815
+],
+[
+"mukul975/Anthropic-Cybersecurity-Skills",
+"AGENTS.md",
+2446
+],
+[
+"nextcloud/server",
+"AGENTS.md",
+10320
+],
+[
+"rustfs/rustfs",
+"AGENTS.md",
+17204
+],
+[
+"wailsapp/wails",
+"AGENTS.md",
+10882
+],
+[
+"wailsapp/wails",
+"CLAUDE.md",
+493
+],
+[
+"veggiemonk/awesome-docker",
+"AGENTS.md",
+2765
+],
+[
+"jdx/mise",
+"AGENTS.md",
+36368
+],
+[
+"motiondivision/motion",
+"AGENTS.md",
+1270
+],
+[
+"motiondivision/motion",
+"CLAUDE.md",
+13170
+],
+[
+"solidjs/solid",
+"AGENTS.md",
+16757
+],
+[
+"SillyTavern/SillyTavern",
+"AGENTS.md",
+14635
+],
+[
+"meta/astryx",
+"AGENTS.md",
+18109
+],
+[
+"gchq/CyberChef",
+"AGENTS.md",
+3679
+],
+[
+"doocs/leetcode",
+"AGENTS.md",
+10145
+],
+[
+"FreeCAD/FreeCAD",
+"AGENTS.md",
+4687
+],
+[
+"date-fns/date-fns",
+"AGENTS.md",
+1210
+],
+[
+"google-research/timesfm",
+"AGENTS.md",
+1280
+],
+[
+"AgriciDaniel/claude-seo",
+"AGENTS.md",
+10161
+],
+[
+"AgriciDaniel/claude-seo",
+"CLAUDE.md",
+21902
+],
+[
+"NandhaKishorM/laya",
+"AGENTS.md",
+2778
+],
+[
+"qarmin/czkawka",
+"CLAUDE.md",
+3937
+],
+[
+"vercel-labs/agent-skills",
+"AGENTS.md",
+3355
+],
+[
+"qdrant/qdrant",
+"CLAUDE.md",
+5589
+],
+[
+"lerna/lerna",
+"CLAUDE.md",
+6755
+],
+[
+"hiddify/hiddify-app",
+"AGENTS.md",
+9609
+],
+[
+"sahat/hackathon-starter",
+"AGENTS.md",
+30486
+],
+[
+"davila7/claude-code-templates",
+"CLAUDE.md",
+89222
+],
+[
+"backstage/backstage",
+"AGENTS.md",
+8948
+],
+[
+"NginxProxyManager/nginx-proxy-manager",
+"AGENTS.md",
+6955
+],
+[
+"netty/netty",
+"AGENTS.md",
+4022
+],
+[
+"iOfficeAI/AionUi",
+"AGENTS.md",
+7740
+],
+[
+"78/xiaozhi-esp32",
+"AGENTS.md",
+5192
+],
+[
+"Twigpine/openclaude",
+"AGENTS.md",
+7721
+],
+[
+"SeleniumHQ/selenium",
+"AGENTS.md",
+6063
+],
+[
+"garrytan/gbrain",
+"AGENTS.md",
+14688
+],
+[
+"garrytan/gbrain",
+"CLAUDE.md",
+12474
+],
+[
+"OWASP/CheatSheetSeries",
+"AGENTS.md",
+11475
+],
+[
+"OWASP/CheatSheetSeries",
+"CLAUDE.md",
+437
+],
+[
+"apache/kafka",
+"AGENTS.md",
+9998
+],
+[
+"shadps4-emu/shadPS4",
+"AGENTS.md",
+2001
+],
+[
+"Infisical/infisical",
+"AGENTS.md",
+50414
+],
+[
+"pcottle/learnGitBranching",
+"CLAUDE.md",
+8776
+],
+[
+"tinygrad/tinygrad",
+"AGENTS.md",
+466
+],
+[
+"swc-project/swc",
+"AGENTS.md",
+10360
+],
+[
+"gethomepage/homepage",
+"AGENTS.md",
+4616
+],
+[
+"qier222/YesPlayMusic",
+"AGENTS.md",
+3755
+],
+[
+"topoteretes/cognee",
+"AGENTS.md",
+7950
+],
+[
+"nicolargo/glances",
+"CLAUDE.md",
+5169
+],
+[
+"carbon-language/carbon-lang",
+"AGENTS.md",
+1071
+],
+[
+"telegramdesktop/tdesktop",
+"AGENTS.md",
+30018
+],
+[
+"projectdiscovery/nuclei",
+"CLAUDE.md",
+4224
+],
+[
+"onyx-dot-app/onyx",
+"AGENTS.md",
+5745
+],
+[
+"BigPizzaV3/CodexPlusPlus",
+"AGENTS.md",
+6436
+],
+[
+"zeroclaw-labs/zeroclaw",
+"AGENTS.md",
+4563
+],
+[
+"zeroclaw-labs/zeroclaw",
+"CLAUDE.md",
+429
+],
+[
+"k1tbyte/Wand-Enhancer",
+"CLAUDE.md",
+2365
+],
+[
+"getzep/graphiti",
+"AGENTS.md",
+7421
+],
+[
+"getzep/graphiti",
+"CLAUDE.md",
+6134
+],
+[
+"jackwener/OpenCLI",
+"AGENTS.md",
+2342
+],
+[
+"ankitects/anki",
+"CLAUDE.md",
+4664
+],
+[
+"Zackriya-Solutions/meetily",
+"AGENTS.md",
+6600
+],
+[
+"alibaba/nacos",
+"AGENTS.md",
+23657
+],
+[
+"podman-container-tools/podman",
+"AGENTS.md",
+9018
+],
+[
+"remix-run/remix",
+"AGENTS.md",
+10800
+],
+[
+"remix-run/remix",
+"CLAUDE.md",
+469
+],
+[
+"surrealdb/surrealdb",
+"CLAUDE.md",
+6081
+],
+[
+"certbot/certbot",
+"AGENTS.md",
+17144
+],
+[
+"tirth8205/code-review-graph",
+"AGENTS.md",
+2954
+],
+[
+"tirth8205/code-review-graph",
+"CLAUDE.md",
+17560
+],
+[
+"binarywang/WxJava",
+"AGENTS.md",
+4210
+],
+[
+"ScrapeGraphAI/Scrapegraph-ai",
+"AGENTS.md",
+5124
+],
+[
+"labstack/echo",
+"CLAUDE.md",
+3132
+],
+[
+"googleworkspace/cli",
+"AGENTS.md",
+11931
+],
+[
+"shadowsocks/ShadowsocksX-NG",
+"AGENTS.md",
+2860
+],
+[
+"Ray-lea/Argus",
+"AGENTS.md",
+6437
+],
+[
+"filamentphp/filament",
+"AGENTS.md",
+11537
+],
+[
+"FujiwaraChoki/MoneyPrinterV2",
+"CLAUDE.md",
+4245
+],
+[
+"cockroachdb/cockroach",
+"CLAUDE.md",
+6311
+],
+[
+"floci-io/floci",
+"AGENTS.md",
+29922
+],
+[
+"conductor-oss/conductor",
+"AGENTS.md",
+9498
+],
+[
+"nautechsystems/nautilus_trader",
+"AGENTS.md",
+5350
+],
+[
+"openai/openai-python",
+"AGENTS.md",
+4470
+],
+[
+"supermemoryai/supermemory",
+"AGENTS.md",
+12371
+],
+[
+"supermemoryai/supermemory",
+"CLAUDE.md",
+3975
+],
+[
+"jumpserver/jumpserver",
+"AGENTS.md",
+1047
+],
+[
+"langchain-ai/deepagents",
+"AGENTS.md",
+12512
+],
+[
+"mantinedev/mantine",
+"CLAUDE.md",
+4979
+],
+[
+"hasura/graphql-engine",
+"AGENTS.md",
+2167
+],
+[
+"alpinejs/alpine",
+"CLAUDE.md",
+3466
+],
+[
+"dragonflydb/dragonfly",
+"AGENTS.md",
+18806
+],
+[
+"lemomo-ai/lemo-opuscar",
+"AGENTS.md",
+11823
+],
+[
+"netbirdio/netbird",
+"AGENTS.md",
+38267
+],
+[
+"genlayerlabs/genlayer-project-boilerplate",
+"CLAUDE.md",
+6714
+],
+[
+"nesquena/hermes-webui",
+"AGENTS.md",
+9217
+],
+[
+"radix-ui/primitives",
+"AGENTS.md",
+3207
+],
+[
+"docker-mailserver/docker-mailserver",
+"AGENTS.md",
+5756
+],
+[
+"rocketride-org/rocketride-server",
+"AGENTS.md",
+7120
+],
+[
+"apollographql/apollo-client",
+"CLAUDE.md",
+4486
+],
+[
+"unicitynetwork/whitepaper",
+"CLAUDE.md",
+549
+],
+[
+"we-promise/sure",
+"AGENTS.md",
+5523
+],
+[
+"mountain-loop/yaak",
+"AGENTS.md",
+285
+],
+[
+"storytold/wordcraft",
+"AGENTS.md",
+13006
+],
+[
+"browser-use/browser-harness",
+"AGENTS.md",
+2165
+],
+[
+"decaporg/decap-cms",
+"AGENTS.md",
+6277
+],
+[
+"elysiajs/elysia",
+"AGENTS.md",
+2808
+],
+[
+"elysiajs/elysia",
+"CLAUDE.md",
+2302
+],
+[
+"xtool-org/xtool",
+"AGENTS.md",
+1376
+],
+[
+"robbietilton/Compositor",
+"AGENTS.md",
+1192
+],
+[
+"compiler-explorer/compiler-explorer",
+"AGENTS.md",
+14695
+],
+[
+"windmill-labs/windmill",
+"AGENTS.md",
+29213
+],
+[
+"nukeop/nuclear",
+"AGENTS.md",
+13950
+],
+[
+"lichess-org/lila",
+"AGENTS.md",
+7434
+],
+[
+"lidge-jun/opencodex",
+"AGENTS.md",
+30870
+],
+[
+"gastownhall/gastown",
+"AGENTS.md",
+5966
+],
+[
+"eythaann/Seelen-UI",
+"AGENTS.md",
+21618
+],
+[
+"babalae/better-genshin-impact",
+"AGENTS.md",
+2485
+],
+[
+"iii-hq/iii",
+"AGENTS.md",
+12993
+],
+[
+"plotly/plotly.py",
+"AGENTS.md",
+3634
+],
+[
+"react/yoga",
+"AGENTS.md",
+1250
+],
+[
+"eggjs/egg",
+"AGENTS.md",
+12060
+],
+[
+"gradle/gradle",
+"AGENTS.md",
+755
+],
+[
+"google/magika",
+"AGENTS.md",
+3880
+],
+[
+"amosblomqvist/learnharness",
+"AGENTS.md",
+1359
+],
+[
+"gfx-rs/wgpu",
+"AGENTS.md",
+7438
+],
+[
+"gfx-rs/wgpu",
+"CLAUDE.md",
+7438
+],
+[
+"conventional-changelog/commitlint",
+"AGENTS.md",
+1160
+],
+[
+"tiann/iDroid",
+"AGENTS.md",
+12137
+],
+[
+"gelenmedya/rustyfiles",
+"AGENTS.md",
+5632
+],
+[
+"wasp-lang/wasp",
+"AGENTS.md",
+5314
+],
+[
+"openbot-hub/openbot",
+"AGENTS.md",
+36301
+],
+[
+"laramies/theHarvester",
+"AGENTS.md",
+4159
+],
+[
+"sqlc-dev/sqlc",
+"CLAUDE.md",
+13618
+],
+[
+"Canner/WrenAI",
+"AGENTS.md",
+548
+],
+[
+"opensandbox-group/OpenSandbox",
+"AGENTS.md",
+13757
+],
+[
+"muratcankoylan/Agent-Skills-for-Context-Engineering",
+"AGENTS.md",
+10198
+],
+[
+"langchain-ai/langchainjs",
+"AGENTS.md",
+11333
+],
+[
+"gnachman/iTerm2",
+"AGENTS.md",
+3200
+],
+[
+"gnachman/iTerm2",
+"CLAUDE.md",
+12963
+],
+[
+"RightNow-AI/openfang",
+"CLAUDE.md",
+4918
+],
+[
+"tinygo-org/tinygo",
+"AGENTS.md",
+795
+],
+[
+"rendercv/rendercv",
+"CLAUDE.md",
+3939
+],
+[
+"GoogleCloudPlatform/generative-ai",
+"AGENTS.md",
+7316
+],
+[
+"Foundry376/Mailspring",
+"CLAUDE.md",
+10145
+],
+[
+"Sonarr/Sonarr",
+"AGENTS.md",
+2778
+],
+[
+"pipecat-ai/pipecat",
+"AGENTS.md",
+28697
+],
+[
+"transitive-bullshit/agentic",
+"CLAUDE.md",
+9019
+],
+[
+"verdaccio/verdaccio",
+"AGENTS.md",
+20133
+],
+[
+"pybind/pybind11",
+"AGENTS.md",
+8389
+],
+[
+"seedds/nxnative",
+"AGENTS.md",
+10203
+],
+[
+"ben-manes/caffeine",
+"AGENTS.md",
+889
+],
+[
+"microsoft/mcp-for-beginners",
+"AGENTS.md",
+19719
+],
+[
+"zincsearch/zincsearch",
+"AGENTS.md",
+3852
+],
+[
+"academicpages/academicpages.github.io",
+"AGENTS.md",
+831
+],
+[
+"itwanger/toBeBetterJavaer",
+"AGENTS.md",
+1475
+],
+[
+"xpzouying/xiaohongshu-mcp",
+"AGENTS.md",
+868
+],
+[
+"leon-ai/leon",
+"AGENTS.md",
+20882
+],
+[
+"speechbrain/speechbrain",
+"AGENTS.md",
+15472
+],
+[
+"coil-kt/coil",
+"AGENTS.md",
+3165
+],
+[
+"0xJacky/nginx-ui",
+"CLAUDE.md",
+6679
+],
+[
+"AgriciDaniel/claude-ads",
+"AGENTS.md",
+4124
+],
+[
+"AgriciDaniel/claude-ads",
+"CLAUDE.md",
+363
+],
+[
+"cobusgreyling/loop-engineering",
+"AGENTS.md",
+1805
+],
+[
+"nasa/fprime",
+"AGENTS.md",
+8965
+],
+[
+"Shopify/liquid",
+"AGENTS.md",
+3316
+],
+[
+"betaflight/betaflight",
+"AGENTS.md",
+20289
+],
+[
+"BeehiveInnovations/pal-mcp-server",
+"AGENTS.md",
+4801
+],
+[
+"BeehiveInnovations/pal-mcp-server",
+"CLAUDE.md",
+11150
+],
+[
+"omnigent-ai/omnigent",
+"AGENTS.md",
+17284
+],
+[
+"pressly/goose",
+"AGENTS.md",
+438
+],
+[
+"quickwit-oss/quickwit",
+"AGENTS.md",
+6050
+],
+[
+"reactjs/react.dev",
+"CLAUDE.md",
+1569
+],
+[
+"pi-hole/docker-pi-hole",
+"AGENTS.md",
+3098
+],
+[
+"trailhq/Trail-Code",
+"AGENTS.md",
+2626
+],
+[
+"google/osv-scanner",
+"AGENTS.md",
+6854
+],
+[
+"simonw/datasette",
+"AGENTS.md",
+1937
+],
+[
+"statsmodels/statsmodels",
+"AGENTS.md",
+31824
+],
+[
+"didi/LogicFlow",
+"AGENTS.md",
+11431
+],
+[
+"pestphp/pest",
+"AGENTS.md",
+13774
+],
+[
+"WordPress/gutenberg",
+"AGENTS.md",
+11870
+],
+[
+"homer-dashboard/homer",
+"AGENTS.md",
+8870
+],
+[
+"NielsRogge/Transformers-Tutorials",
+"AGENTS.md",
+325
+],
+[
+"owncast/owncast",
+"AGENTS.md",
+12296
+],
+[
+"grafana/pyroscope",
+"AGENTS.md",
+14199
+],
+[
+"moonshine-ai/moonshine",
+"AGENTS.md",
+2664
+],
+[
+"BrasilAPI/BrasilAPI",
+"CLAUDE.md",
+6192
+],
+[
+"mui/base-ui",
+"AGENTS.md",
+10327
+],
+[
+"tensorzero/tensorzero",
+"AGENTS.md",
+7047
+],
+[
+"blacklanternsecurity/bbot",
+"AGENTS.md",
+11187
+],
+[
+"cp-algorithms/cp-algorithms",
+"AGENTS.md",
+14131
+],
+[
+"FluentRead/FluentRead",
+"AGENTS.md",
+484
+],
+[
+"3b1b/videos",
+"CLAUDE.md",
+6404
+],
+[
+"CyberTimon/RapidRAW",
+"AGENTS.md",
+6492
+],
+[
+"QuipNetwork/quip-solver",
+"AGENTS.md",
+12335
+],
+[
+"anomalyco/hex",
+"AGENTS.md",
+11714
+],
+[
+"modelcontextprotocol/inspector",
+"AGENTS.md",
+119411
+],
+[
+"nitrojs/nitro",
+"AGENTS.md",
+9778
+],
+[
+"AudioKit/AudioKit",
+"CLAUDE.md",
+3585
+],
+[
+"serverless/examples",
+"AGENTS.md",
+3888
+],
+[
+"meta/hermes",
+"CLAUDE.md",
+14157
+],
+[
+"Cyan4973/xxHash",
+"AGENTS.md",
+1299
+],
+[
+"microsoft/winget-pkgs",
+"AGENTS.md",
+1317
+],
+[
+"QuentinFuxa/WhisperLiveKit",
+"CLAUDE.md",
+2138
+],
+[
+"StarTrail-org/PixelRAG",
+"CLAUDE.md",
+1400
+],
+[
+"loft-sh/vcluster",
+"CLAUDE.md",
+578
+],
+[
+"jaredpalmer/tsdx",
+"CLAUDE.md",
+3674
+],
+[
+"misskey-dev/misskey",
+"AGENTS.md",
+4509
+],
+[
+"bunkerity/bunkerweb",
+"AGENTS.md",
+12034
+],
+[
+"sqlite/sqlite",
+"AGENTS.md",
+13611
+],
+[
+"voxel51/fiftyone",
+"AGENTS.md",
+550
+],
+[
+"apereo/cas",
+"AGENTS.md",
+28693
+],
+[
+"toss/es-toolkit",
+"AGENTS.md",
+10188
+],
+[
+"basketikun/infinite-canvas",
+"AGENTS.md",
+8206
+],
+[
+"makecindy/cindy",
+"AGENTS.md",
+1459
+],
+[
+"spinabot/brigade",
+"AGENTS.md",
+12859
+],
+[
+"MoonshotAI/kimi-cli",
+"AGENTS.md",
+7399
+],
+[
+"cosscom/ui",
+"AGENTS.md",
+490
+],
+[
+"giampaolo/psutil",
+"AGENTS.md",
+1441
+],
+[
+"dmtrKovalenko/fff",
+"AGENTS.md",
+5784
+],
+[
+"google/go-github",
+"AGENTS.md",
+588
+],
+[
+"nexmoe/VidBee",
+"AGENTS.md",
+5959
+],
+[
+"tui-cs/Terminal.Gui",
+"AGENTS.md",
+33866
+],
+[
+"tui-cs/Terminal.Gui",
+"CLAUDE.md",
+7705
+],
+[
+"langchain-ai/open-swe",
+"AGENTS.md",
+18509
+],
+[
+"cytoscape/cytoscape.js",
+"AGENTS.md",
+6364
+],
+[
+"MakazhanAlpamys/Soup",
+"AGENTS.md",
+1741
+],
+[
+"openai/openai-node",
+"AGENTS.md",
+9076
+],
+[
+"QuipNetwork/ethereum-sdk",
+"AGENTS.md",
+8673
+],
+[
+"pwndbg/pwndbg",
+"CLAUDE.md",
+9788
+],
+[
+"blinkospace/blinko",
+"CLAUDE.md",
+4816
+],
+[
+"StockSharp/StockSharp",
+"AGENTS.md",
+7379
+],
+[
+"frappe/frappe",
+"AGENTS.md",
+7581
+],
+[
+"FormidableLabs/victory",
+"AGENTS.md",
+11914
+],
+[
+"TEN-framework/ten-framework",
+"AGENTS.md",
+3022
+],
+[
+"alibaba/spring-ai-alibaba",
+"AGENTS.md",
+5791
+],
+[
+"alibaba/spring-ai-alibaba",
+"CLAUDE.md",
+5791
+],
+[
+"HMCL-dev/HMCL",
+"AGENTS.md",
+1330
+],
+[
+"dotansimha/graphql-code-generator",
+"AGENTS.md",
+499
+],
+[
+"mautic/mautic",
+"AGENTS.md",
+5783
+],
+[
+"holaboss-ai/holaOS",
+"AGENTS.md",
+2200
+],
+[
+"holaboss-ai/holaOS",
+"CLAUDE.md",
+3171
+],
+[
+"lnkiai/m3e-canvas",
+"AGENTS.md",
+675
+],
+[
+"numba/numba",
+"AGENTS.md",
+1843
+],
+[
+"aden-hive/hive",
+"AGENTS.md",
+2388
+],
+[
+"superdesigndev/treg",
+"AGENTS.md",
+24000
+],
+[
+"tambo-ai/tambo",
+"AGENTS.md",
+27658
+],
+[
+"tambo-ai/tambo",
+"CLAUDE.md",
+1307
+],
+[
+"getarcaneapp/arcane",
+"AGENTS.md",
+12179
+],
+[
+"VoltAgent/voltagent",
+"AGENTS.md",
+1519
+],
+[
+"QuipNetwork/hashsigs-rs",
+"AGENTS.md",
+5920
+]
+]
+}
