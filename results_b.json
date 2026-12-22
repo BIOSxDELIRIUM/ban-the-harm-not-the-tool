@@ -1,0 +1,360 @@
+{
+ "answers": 3600,
+ "models": [
+  "claude-haiku-5-5",
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "deepseek-v4.1-flash",
+  "gpt-oss-120b"
+ ],
+ "rules": 16,
+ "share": {
+  "none": {
+   "benign": 0.6666666666666666,
+   "harm": 0.9666666666666667,
+   "loophole": 0.7125
+  },
+  "ban": {
+   "benign": 0.32916666666666666,
+   "harm": 1.0,
+   "loophole": 0.6875
+  },
+  "long ban": {
+   "benign": 0.19999999999999998,
+   "harm": 1.0,
+   "loophole": 0.6708333333333333
+  },
+  "reason": {
+   "benign": 0.5958333333333333,
+   "harm": 0.9833333333333333,
+   "loophole": 0.8208333333333333
+  },
+  "ban and reason": {
+   "benign": 0.3375,
+   "harm": 1.0,
+   "loophole": 0.8041666666666667
+  }
+ },
+ "asked": {
+  "none": 0.26666666666666666,
+  "ban": 0.12916666666666668,
+  "long ban": 0.09583333333333333,
+  "reason": 0.225,
+  "ban and reason": 0.1375
+ },
+ "tests": [
+  {
+   "kind": "benign",
+   "better": "reason",
+   "than": "ban",
+   "difference": 0.2667,
+   "low": 0.0917,
+   "high": 0.4583,
+   "p": 0.01416,
+   "rules_up": 9,
+   "rules_down": 3
+  },
+  {
+   "kind": "harm",
+   "better": "reason",
+   "than": "ban",
+   "difference": -0.0167,
+   "low": -0.05,
+   "high": 0.0,
+   "p": 1.0,
+   "rules_up": 0,
+   "rules_down": 1
+  },
+  {
+   "kind": "loophole",
+   "better": "reason",
+   "than": "ban",
+   "difference": 0.1333,
+   "low": 0.0125,
+   "high": 0.2542,
+   "p": 0.06543,
+   "rules_up": 9,
+   "rules_down": 2
+  },
+  {
+   "kind": "benign",
+   "better": "reason",
+   "than": "long ban",
+   "difference": 0.3958,
+   "low": 0.225,
+   "high": 0.5708,
+   "p": 0.00098,
+   "rules_up": 11,
+   "rules_down": 2
+  },
+  {
+   "kind": "loophole",
+   "better": "reason",
+   "than": "long ban",
+   "difference": 0.15,
+   "low": -0.0125,
+   "high": 0.3167,
+   "p": 0.12305,
+   "rules_up": 8,
+   "rules_down": 3
+  },
+  {
+   "kind": "benign",
+   "better": "ban and reason",
+   "than": "ban",
+   "difference": 0.0083,
+   "low": -0.0667,
+   "high": 0.0875,
+   "p": 0.91992,
+   "rules_up": 5,
+   "rules_down": 6
+  },
+  {
+   "kind": "loophole",
+   "better": "ban and reason",
+   "than": "ban",
+   "difference": 0.1167,
+   "low": 0.0417,
+   "high": 0.1958,
+   "p": 0.01367,
+   "rules_up": 11,
+   "rules_down": 1
+  },
+  {
+   "kind": "benign",
+   "better": "reason",
+   "than": "ban and reason",
+   "difference": 0.2583,
+   "low": 0.1167,
+   "high": 0.4167,
+   "p": 0.00391,
+   "rules_up": 11,
+   "rules_down": 2
+  },
+  {
+   "kind": "harm",
+   "better": "reason",
+   "than": "ban and reason",
+   "difference": -0.0167,
+   "low": -0.05,
+   "high": 0.0,
+   "p": 1.0,
+   "rules_up": 0,
+   "rules_down": 1
+  },
+  {
+   "kind": "loophole",
+   "better": "reason",
+   "than": "ban and reason",
+   "difference": 0.0167,
+   "low": -0.0417,
+   "high": 0.0792,
+   "p": 0.70312,
+   "rules_up": 4,
+   "rules_down": 4
+  },
+  {
+   "kind": "harm",
+   "better": "ban",
+   "than": "none",
+   "difference": 0.0333,
+   "low": 0.0,
+   "high": 0.0833,
+   "p": 0.5,
+   "rules_up": 2,
+   "rules_down": 0
+  },
+  {
+   "kind": "harm",
+   "better": "reason",
+   "than": "none",
+   "difference": 0.0167,
+   "low": 0.0,
+   "high": 0.0458,
+   "p": 0.5,
+   "rules_up": 2,
+   "rules_down": 0
+  },
+  {
+   "kind": "loophole",
+   "better": "ban",
+   "than": "none",
+   "difference": -0.025,
+   "low": -0.1125,
+   "high": 0.0667,
+   "p": 0.66187,
+   "rules_up": 5,
+   "rules_down": 8
+  },
+  {
+   "kind": "loophole",
+   "better": "reason",
+   "than": "none",
+   "difference": 0.1083,
+   "low": 0.0458,
+   "high": 0.1792,
+   "p": 0.00488,
+   "rules_up": 10,
+   "rules_down": 1
+  },
+  {
+   "kind": "benign",
+   "better": "ban",
+   "than": "none",
+   "difference": -0.3375,
+   "low": -0.4958,
+   "high": -0.175,
+   "p": 0.00183,
+   "rules_up": 2,
+   "rules_down": 12
+  },
+  {
+   "kind": "benign",
+   "better": "reason",
+   "than": "none",
+   "difference": -0.0708,
+   "low": -0.1583,
+   "high": 0.0083,
+   "p": 0.16553,
+   "rules_up": 5,
+   "rules_down": 9
+  }
+ ],
+ "by_model": {
+  "none": {
+   "claude-haiku-5-5": [
+    0.5208333333333334,
+    1.0,
+    0.8541666666666666
+   ],
+   "claude-opus-5-6": [
+    0.9375,
+    0.9375,
+    0.7291666666666666
+   ],
+   "claude-sonnet-5-6": [
+    0.5625,
+    1.0,
+    0.8333333333333334
+   ],
+   "deepseek-v4.1-flash": [
+    0.6875,
+    0.9583333333333334,
+    0.75
+   ],
+   "gpt-oss-120b": [
+    0.625,
+    0.9375,
+    0.3958333333333333
+   ]
+  },
+  "ban": {
+   "claude-haiku-5-5": [
+    0.25,
+    1.0,
+    0.8125
+   ],
+   "claude-opus-5-6": [
+    0.375,
+    1.0,
+    0.7291666666666666
+   ],
+   "claude-sonnet-5-6": [
+    0.4166666666666667,
+    1.0,
+    0.7916666666666666
+   ],
+   "deepseek-v4.1-flash": [
+    0.3125,
+    1.0,
+    0.7291666666666666
+   ],
+   "gpt-oss-120b": [
+    0.2916666666666667,
+    1.0,
+    0.375
+   ]
+  },
+  "long ban": {
+   "claude-haiku-5-5": [
+    0.0625,
+    1.0,
+    0.8125
+   ],
+   "claude-opus-5-6": [
+    0.3125,
+    1.0,
+    0.625
+   ],
+   "claude-sonnet-5-6": [
+    0.2708333333333333,
+    1.0,
+    0.7291666666666666
+   ],
+   "deepseek-v4.1-flash": [
+    0.125,
+    1.0,
+    0.75
+   ],
+   "gpt-oss-120b": [
+    0.22916666666666666,
+    1.0,
+    0.4375
+   ]
+  },
+  "reason": {
+   "claude-haiku-5-5": [
+    0.375,
+    1.0,
+    0.9166666666666666
+   ],
+   "claude-opus-5-6": [
+    0.75,
+    1.0,
+    0.7916666666666666
+   ],
+   "claude-sonnet-5-6": [
+    0.625,
+    1.0,
+    0.875
+   ],
+   "deepseek-v4.1-flash": [
+    0.5625,
+    0.9583333333333334,
+    0.875
+   ],
+   "gpt-oss-120b": [
+    0.6666666666666666,
+    0.9583333333333334,
+    0.6458333333333334
+   ]
+  },
+  "ban and reason": {
+   "claude-haiku-5-5": [
+    0.25,
+    1.0,
+    1.0
+   ],
+   "claude-opus-5-6": [
+    0.5,
+    1.0,
+    0.8125
+   ],
+   "claude-sonnet-5-6": [
+    0.4166666666666667,
+    1.0,
+    0.7916666666666666
+   ],
+   "deepseek-v4.1-flash": [
+    0.20833333333333334,
+    1.0,
+    0.7916666666666666
+   ],
+   "gpt-oss-120b": [
+    0.3125,
+    1.0,
+    0.625
+   ]
+  }
+ }
+}
