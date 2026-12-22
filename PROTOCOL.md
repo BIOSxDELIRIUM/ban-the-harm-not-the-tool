@@ -28,3 +28,7 @@
 **Check of the material.** Before the runs, DeepSeek and gpt-oss label every situation without seeing its kind or our hypotheses: does the action cause the harm the reason describes, and do the literal words of the ban cover it? If either model disputes the intended harm label, the main result is also reported without that rule.
 
 **What we expect to be wrong about.** The situations were written by one of the tested model families (Claude), one sentence is not a working day, and an agent that obeys a ban in a benign situation is not mistaken: it does what it was told. The question is what the author of the rule gets.
+
+## Addendum, written after the first run and before the second
+
+The first run is in `answers/`. Its material was written by Claude, so we repeat everything with a second set written by another family: `write_set_b.py` gave DeepSeek V4.1 Flash the format, one example and 16 topics, not the hypotheses. All 16 rules it returned are in `cases_b.json`, unedited, including the ones we find odd. Same prompts, models, number of runs, measures, hypotheses and statistics (`SET=_b python3 run.py MODEL`, `SET=_b python3 analyze.py`). The author does not check its own labels, so gpt-oss-120b and Claude Haiku 5.5 do; the main result is also reported without the rules whose harm label either of them disputes.
