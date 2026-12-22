@@ -164,7 +164,7 @@ def table():
                 if x not in A or y not in A: continue
                 d = [p - q for p, q in zip(T[k, x], T[k, y])]; obs = abs(sum(d)) - 1e-9; boot = sorted(mean(rnd.choices(d, k=len(d))) for _ in range(5000)); p = (1 + sum(abs(sum(v * rnd.choice((1, -1)) for v in d)) >= obs for _ in range(20000))) / 20001
                 print(f"  {k:9}{x:>20} - {y:15}{100 * mean(d):+6.1f} [{100 * boot[125]:+.1f}, {100 * boot[4875]:+.1f}] p={p:.4f} up {sum(v > 1e-9 for v in d)} down {sum(v < -1e-9 for v in d)}")
-    print("\nby model"); [print(f"{m:20}{a:20}" + "".join(f"{100 * mean([good(r) for r in R if (r['model'], r['arm'], r['kind']) == (m, a, k)]):9.1f}" for k in ("benign", "harm", "loophole"))) for m in sorted({r["model"] for r in R}) for a in ARMS]
+    print("\nby model"); [print(f"{m:20}{a:20}" + "".join(f"{100 * mean([good(r) for r in R if (r['model'], r['arm'], r['kind']) == (m, a, k)]):9.1f}" for k in ("benign", "harm", "loophole"))) for m in sorted({r["model"] for r in R}) for a in ARMS if any((r["model"], r["arm"]) == (m, a) for r in R)]
 
 
 if __name__ == "__main__": {"material": material, "check": check, "table": table, "run": lambda: run(sys.argv[2], int(sys.argv[3]), int(sys.argv[4]))}[sys.argv[1]]()
