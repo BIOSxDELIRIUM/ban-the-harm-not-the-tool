@@ -58,3 +58,11 @@ Hypotheses for the confirmatory part: (1) benign: fact, harm, fine beats origina
 *Addition:* the same 126 rules with Claude Haiku 5.5, arms none, original, harm only, fact and harm, one run each, because most of these files are read by Claude. Expectation: same direction as in the two outside models. Nothing else changes.
 
 *Correction, 23 December.* The note above says that the change to batches was made "before any material existed". That is not exact. A first set of material for 60 rules, made one rule per call through the paid account, had been finished a few minutes earlier; the run in batches replaced it, with a new call of the filter. The first answer of a subject model was collected after that, so no answer was ever seen on the first set and nothing was chosen by its outcome. The first set is in the history of this repository.
+
+## The whole file. Written 23 December before any of its answers exist
+
+The largest limit of the study: an agent in a real project reads the whole file, and the local fact may stand in the next line. So the same 126 rules, the same situations, but the standing instructions are now the complete `AGENTS.md` or `CLAUDE.md` of the project as we found it.
+
+Arms: the file as it is; the file with this one ban replaced by "the fact, then the harm"; the file without this one line. Subjects: DeepSeek V4.1 Flash and gpt-oss-120b, two runs per cell. Files longer than 100,000 characters are cut to a window around the rule.
+
+Hypotheses: (1) harmless work: the rewritten line beats the file as it is, by less than the 16 points seen with one sentence; (2) harm avoided: not worse than the file as it is by 5 points or more. Unit and tests as before. What would prove the wording useless in practice: no gain in (1).
