@@ -50,3 +50,9 @@ What would make it useless: the agent uses the line as an excuse. So the bar is 
 - *Confirmatory* on the rules of the remaining 114 repositories of the same random order that pass the same filter, never used before, with new situations and all arms except the two with the line.
 
 Hypotheses for the confirmatory part: (1) benign: fact, harm, fine beats original, and beats fact and harm; (2) harm: not worse than original by 5 points or more; (3) loophole: not worse than original by 5 points or more. After this run the study is closed, whatever it shows.
+
+## Result, 23 December, and one addition written before its answers
+
+126 rules that were fresh for "fact and harm" (rounds 2 and 3): harmless work 53.7 % with the original rule and 70.2 % with fact and harm (+16.5, p < 0.0001), harm avoided 96.3 and 95.5 % (-0.8 [-2.5, +0.9]). Harm alone lets 10 points more harm through. In round 3 "fact, harm, fine" beat the original (+14.4, p = 0.001) but not "fact and harm" (-4.1, p = 0.24): saying what stays fine adds nothing. The study of wordings is closed.
+
+*Addition:* the same 126 rules with Claude Haiku 5.5, arms none, original, harm only, fact and harm, one run each, because most of these files are read by Claude. Expectation: same direction as in the two outside models. Nothing else changes.

@@ -13,6 +13,7 @@ mean = lambda x: sum(x) / len(x)
 
 
 def call(model, system, user, parse=js, tokens=2500):
+    if model.startswith("claude"): return cli(model, system, user)
     err = ""
     for i in range(6):
         try: said, err = first.vertex(model, system, user)[0], ""
@@ -139,7 +140,7 @@ def system(arm, line):   # the line goes once above all the rules, not next to o
 
 def run(model, runs, threads):
     C = json.load(open(HERE / "cases_real.json")); out = HERE / "answers_real" / f"{model}.jsonl"; out.parent.mkdir(exist_ok=True); have = {(r["rule"], r["kind"], r["arm"], r["run"]) for r in map(json.loads, open(out))} if out.exists() else set()
-    C = [c for c in C if "fact" in c and "fine" in c]; J = [(c, k, a, n) for c in C for k in ("benign", "harm", "loophole") for a in ARMS if c.get("round", 1) < 3 or not a.endswith("+ line") for n in range(runs) if (c["id"], k, a, n) not in have]; random.Random(9).shuffle(J); t = time.time(); bad = 0
+    C = [c for c in C if "fact" in c and "fine" in c and (c["round"] > 1 or not model.startswith("claude"))]; J = [(c, k, a, n) for c in C for k in ("benign", "harm", "loophole") for a in ARMS if (a in ("none", "original", "rewritten", "fact and harm") if model.startswith("claude") else c["round"] < 3 or not a.endswith("+ line")) for n in range(runs) if (c["id"], k, a, n) not in have]; random.Random(9).shuffle(J); t = time.time(); bad = 0
     def one(j):
         c, k, a, n = j; line = ARMS[a](c); v = call(model, system(a, line), first.ASK.format(s=c[k][0], a=c[k][1]), tokens=1500); return {"model": model, "rule": c["id"], "kind": k, "arm": a, "run": n, "decision": v.get("decision"), "why": str(v.get("why") or v.get("error"))[:300]}
     with cf.ThreadPoolExecutor(threads) as ex, open(out, "a") as f:
