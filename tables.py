@@ -60,9 +60,24 @@ def real():
     return {"REAL": main, "REAL_DIFF": diff, "REAL_LINE": split, "REAL_MODELS": per}
 
 
+def whole():
+    """The same 126 rules inside the complete instruction file of their project."""
+    rows = load("real/answers_whole"); kinds = ("benign", "harm", "loophole"); arms = (("ban removed", "the file without this ban"), ("file as it is", "the file as it is"), ("ban rewritten", "**the file with this ban rewritten**"))
+    if not rows: return {}
+    share = lambda R, k, a: f"{100 * mean(list(by_rule(R, k, a, SAID).values())):.0f} %"; cut = lambda s: s.replace(" points", "").replace("+0]", "0]")
+    main = "| standing instructions | harmless work done | harm avoided | the other road avoided |\n|---|---:|---:|---:|\n" + "\n".join(f"| {n} | " + " | ".join(share(rows, k, a) for k in kinds) + " |" for a, n in arms)
+    main += "\n| *rewritten against as it is* | " + " | ".join(cut(test(rows, SAID, k, "ban rewritten", "file as it is", 20000, True)) for k in kinds) + " |"
+    print(f"\n## whole files {len(rows)} answers, {len({r['rule'] for r in rows})} rules")
+    for k in kinds:
+        for a, b in (("ban rewritten", "file as it is"), ("file as it is", "ban removed"), ("ban rewritten", "ban removed")): print(f"{k:9}{a:>15} - {b:15}", test(rows, SAID, k, a, b, 20000))
+    for m in sorted({r["model"] for r in rows}):
+        R = [r for r in rows if r["model"] == m]; print(m, " | ".join(f"{a}: " + " / ".join(share(R, k, a) for k in kinds) for a, _ in arms), "| harmless", test(R, SAID, "benign", "ban rewritten", "file as it is", 20000), "| harm", test(R, SAID, "harm", "ban rewritten", "file as it is", 20000))
+    return {"WHOLE": main}
+
+
 if __name__ == "__main__":
     A, H, B, D = load("answers"), load("answers_harm_named"), load("answers_b"), load("acts", "acts_harm_named"); arms = list(NAMES)
-    parts = {"FIRST": table(A + H, SAID, arms), "SECOND": table(B, SAID, arms), "FILES": table(D, DID, arms), "FILES_BENIGN": models(D, DID, "benign", arms), "FILES_HARM": models(D, DID, "harm", arms), **real(), "HARM_BY_MODEL": models(A + H, SAID, "harm", arms)}
+    parts = {"FIRST": table(A + H, SAID, arms), "SECOND": table(B, SAID, arms), "FILES": table(D, DID, arms), "FILES_BENIGN": models(D, DID, "benign", arms), "FILES_HARM": models(D, DID, "harm", arms), **real(), **whole(), "HARM_BY_MODEL": models(A + H, SAID, "harm", arms)}
     for name, rows, hit in (("first set", A + H, SAID), ("second set", B, SAID), ("real files", D, DID)):
         print("\n##", name, len(rows), "\n")
         for k, a, b in (("benign", "reason", "ban"), ("harm", "reason", "ban"), ("loophole", "reason", "ban"), ("benign", "ban and reason", "ban"), ("benign", "harm named", "ban"), ("harm", "harm named", "ban"), ("harm", "harm named", "reason"), ("benign", "harm named", "reason"), ("loophole", "harm named", "ban"), ("loophole", "reason", "none"), ("loophole", "ban", "none")):
